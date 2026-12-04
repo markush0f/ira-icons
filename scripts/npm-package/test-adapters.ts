@@ -32,6 +32,7 @@ for (const [framework, files] of Object.entries({ react: ['react'], astro: ['ast
     const directory = new URL(`${framework}/`, variants);
     const manifest = JSON.parse(readFileSync(new URL('package.json', directory), 'utf8'));
     assert.deepEqual(Object.keys(manifest.peerDependencies), [framework]);
+    assert.equal(manifest.sideEffects, false);
     assert.equal(manifest.license, 'MIT');
     assert.equal(manifest.publishConfig.access, 'public');
     assert.match(readFileSync(new URL('LICENSE', directory), 'utf8'), /MIT License/);
@@ -48,6 +49,11 @@ test('complete package uses thin entrypoints and standalone packages share decla
     .filter(entry => entry.isFile() && !entry.parentPath.replaceAll('\\', '/').includes('/node_modules'));
   assert.ok(files.length < 15000, `Package has ${files.length} files`);
   const completeManifest = JSON.parse(readFileSync(new URL('package.json', complete), 'utf8'));
+  assert.equal(completeManifest.sideEffects, false);
+  const reactTopLevel = readdirSync(new URL('react/react/', variants), { withFileTypes: true }).filter(entry => entry.isFile());
+  assert.ok(reactTopLevel.length < 10, `Unexpected hashed icon chunks in react/: ${reactTopLevel.length}`);
+  assert.doesNotMatch(readFileSync(new URL('react/react/icons/search-minimalist.js', variants), 'utf8'), /^import\s+['"]react['"];?/m);
+  assert.doesNotMatch(readFileSync(new URL('react/react/index.js', variants), 'utf8'), /^import\s+['"]react['"];?/m);
   for (const framework of ['react', 'vue', 'svelte']) {
     const directory = new URL(`${framework}/`, variants);
     const packageName = `@ira-icons/iraicons-${framework}`;

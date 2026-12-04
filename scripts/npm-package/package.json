@@ -3,6 +3,7 @@
   "version": "0.3.0",
   "description": "Outline and animated SVG icons for React, Next.js, Astro, Vue, and Svelte.",
   "type": "module",
+  "sideEffects": false,
   "license": "MIT",
   "publishConfig": { "access": "public" },
   "repository": {

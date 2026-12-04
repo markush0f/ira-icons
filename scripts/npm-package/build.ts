@@ -30,16 +30,30 @@ for (const dir of directories) {
 }
 
 const entry = 'virtual:ira-react';
+const dynamicEntry = `${entry}/Icon`;
 const individualEntries = new Map(components.map((icon) => [`${entry}/${icon.name}`, icon]));
 const virtualEntries: Plugin = {
   name: 'ira-package-entries',
   resolveId(id) {
-    if (id === entry || individualEntries.has(id)) return `\0${id}`;
+    if (id === entry || id === dynamicEntry || individualEntries.has(id)) return `\0${id}`;
   },
   load(id) {
     if (id === `\0${entry}`) return [
-      `export { default, Icon } from ${JSON.stringify(fileURLToPath(new URL('./react/Icon.tsx', import.meta.url)))};`,
+      `export { default, Icon } from ${JSON.stringify(dynamicEntry)};`,
       ...components.map(({ name, identifier }) => `export { default as ${identifier} } from ${JSON.stringify(`${entry}/${name}`)};`),
+    ].join('\n');
+    if (id === `\0${dynamicEntry}`) return [
+      `import { createElement, forwardRef } from 'react';`,
+      ...components.map(({ name, identifier }) => `import ${identifier} from ${JSON.stringify(`${entry}/${name}`)};`),
+      `const icons = Object.assign(Object.create(null), {`,
+      ...components.map(({ name, identifier }) => `  ${JSON.stringify(name)}: ${identifier},`),
+      `});`,
+      `export const Icon = /* @__PURE__ */ forwardRef(function Icon({ name, ...props }, ref) {`,
+      `  const Component = icons[name];`,
+      `  if (!Component) throw new Error(\`Unknown Ira Icons icon: \${String(name)}\`);`,
+      `  return createElement(Component, { ...props, ref });`,
+      `});`,
+      `export default Icon;`,
     ].join('\n');
     const icon = individualEntries.get(id.slice(1));
     if (!icon || !id.startsWith('\0')) return;
@@ -73,8 +87,11 @@ await build({
       fileName: (_format, name) => `${name}.js`,
     },
     rollupOptions: {
-      input: { index: entry, ...Object.fromEntries(components.map(({ name }) => [`icons/${name}`, `${entry}/${name}`])) },
+      input: { index: entry, Icon: dynamicEntry, ...Object.fromEntries(components.map(({ name }) => [`icons/${name}`, `${entry}/${name}`])) },
       external: /^react(?:\/|$)/,
+      output: {
+        hoistTransitiveImports: false,
+      },
     },
   },
 });
