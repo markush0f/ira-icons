@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-scuba-mask-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.6667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="scuba-mask"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-scuba-mask-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-scuba-mask-1 { 0%, 15.6667% { stroke-dashoffset: 1; opacity: 0; } 16.0667% { opacity: 1; } 31.3333%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="scuba-mask"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-scuba-mask-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-scuba-mask-2 { 0%, 31.3333% { stroke-dashoffset: 1; opacity: 0; } 31.7333% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="scuba-mask"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-scuba-mask-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-scuba-mask-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 28.6484%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="scuba-mask"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-scuba-mask-0 2.65s linear infinite; }
+            @keyframes ira-stroke-scuba-mask-1 { 0%, 28.6484% { stroke-dashoffset: 1; opacity: 0; } 29.0484% { opacity: 1; } 45.7918%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="scuba-mask"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-scuba-mask-1 2.65s linear infinite; }
+            @keyframes ira-stroke-scuba-mask-2 { 0%, 45.7918% { stroke-dashoffset: 1; opacity: 0; } 46.0939% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="scuba-mask"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-scuba-mask-2 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="scuba-mask"><path data-ira-line="0" pathLength="1" d="M4 10A2 2 0 0 1 6 8L15 8A2 2 0 0 1 17 10L17 13A2 2 0 0 1 15 15L13 15L11.5 13L10 15L6 15A2 2 0 0 1 4 13z"/><path data-ira-line="1" pathLength="1" d="M20 5L20 16A4 4 0 0 1 16 20L12 20"/><path data-ira-line="2" pathLength="1" d="M10.5 11L10.51 11"/></g>

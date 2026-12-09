@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-currency-riyal-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 9.4%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-riyal"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-riyal-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-currency-riyal-1 { 0%, 9.4% { stroke-dashoffset: 1; opacity: 0; } 9.8% { opacity: 1; } 18.8%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-riyal"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-riyal-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-currency-riyal-2 { 0%, 18.8% { stroke-dashoffset: 1; opacity: 0; } 19.2% { opacity: 1; } 28.2%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-riyal"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-riyal-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-currency-riyal-3 { 0%, 28.2% { stroke-dashoffset: 1; opacity: 0; } 28.6% { opacity: 1; } 37.6%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-riyal"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-riyal-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-currency-riyal-4 { 0%, 37.6% { stroke-dashoffset: 1; opacity: 0; } 38% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-riyal"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-riyal-4 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-currency-riyal-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.2775%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-riyal"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-riyal-0 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-riyal-1 { 0%, 15.2775% { stroke-dashoffset: 1; opacity: 0; } 15.6775% { opacity: 1; } 22.5523%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-riyal"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-riyal-1 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-riyal-2 { 0%, 22.5523% { stroke-dashoffset: 1; opacity: 0; } 22.9523% { opacity: 1; } 27.6456%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-riyal"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-riyal-2 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-riyal-3 { 0%, 27.6456% { stroke-dashoffset: 1; opacity: 0; } 28.0456% { opacity: 1; } 32.7389%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-riyal"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-riyal-3 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-riyal-4 { 0%, 32.7389% { stroke-dashoffset: 1; opacity: 0; } 33.1389% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-riyal"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-riyal-4 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="currency-riyal"><path data-ira-line="0" pathLength="1" d="M17 6L17 13A3.5 3.5 0 0 1 13.5 16.5L11 16.5"/><path data-ira-line="1" pathLength="1" d="M7 9L7 13A2 2 0 0 1 5 15"/><path data-ira-line="2" pathLength="1" d="M11 8L11 13"/><path data-ira-line="3" pathLength="1" d="M14 8L14 13"/><path data-ira-line="4" pathLength="1" d="M5 18L19 18"/></g>

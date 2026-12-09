@@ -3,24 +3,24 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-building-mosque-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 5.2222%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-building-mosque-1 { 0%, 5.2222% { stroke-dashoffset: 1; opacity: 0; } 5.6222% { opacity: 1; } 10.4444%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-building-mosque-2 { 0%, 10.4444% { stroke-dashoffset: 1; opacity: 0; } 10.8444% { opacity: 1; } 15.6667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-building-mosque-3 { 0%, 15.6667% { stroke-dashoffset: 1; opacity: 0; } 16.0667% { opacity: 1; } 20.8889%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-building-mosque-4 { 0%, 20.8889% { stroke-dashoffset: 1; opacity: 0; } 21.2889% { opacity: 1; } 26.1111%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-4 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-building-mosque-5 { 0%, 26.1111% { stroke-dashoffset: 1; opacity: 0; } 26.5111% { opacity: 1; } 31.3333%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-5 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-building-mosque-6 { 0%, 31.3333% { stroke-dashoffset: 1; opacity: 0; } 31.7333% { opacity: 1; } 36.5556%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-6 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-building-mosque-7 { 0%, 36.5556% { stroke-dashoffset: 1; opacity: 0; } 36.9556% { opacity: 1; } 41.7778%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="7"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-7 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-building-mosque-8 { 0%, 41.7778% { stroke-dashoffset: 1; opacity: 0; } 42.1778% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="8"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-8 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-building-mosque-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 6.0968%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-0 2.65s linear infinite; }
+            @keyframes ira-stroke-building-mosque-1 { 0%, 6.0968% { stroke-dashoffset: 1; opacity: 0; } 6.4968% { opacity: 1; } 13.5485%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-1 2.65s linear infinite; }
+            @keyframes ira-stroke-building-mosque-2 { 0%, 13.5485% { stroke-dashoffset: 1; opacity: 0; } 13.9485% { opacity: 1; } 21.0002%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-2 2.65s linear infinite; }
+            @keyframes ira-stroke-building-mosque-3 { 0%, 21.0002% { stroke-dashoffset: 1; opacity: 0; } 21.4002% { opacity: 1; } 29.1293%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-3 2.65s linear infinite; }
+            @keyframes ira-stroke-building-mosque-4 { 0%, 29.1293% { stroke-dashoffset: 1; opacity: 0; } 29.5293% { opacity: 1; } 35.8484%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-4 2.65s linear infinite; }
+            @keyframes ira-stroke-building-mosque-5 { 0%, 35.8484% { stroke-dashoffset: 1; opacity: 0; } 36.0177% { opacity: 1; } 36.5258%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-5 2.65s linear infinite; }
+            @keyframes ira-stroke-building-mosque-6 { 0%, 36.5258% { stroke-dashoffset: 1; opacity: 0; } 36.9258% { opacity: 1; } 39.7793%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-6 2.65s linear infinite; }
+            @keyframes ira-stroke-building-mosque-7 { 0%, 39.7793% { stroke-dashoffset: 1; opacity: 0; } 40.1793% { opacity: 1; } 43.0329%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="7"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-7 2.65s linear infinite; }
+            @keyframes ira-stroke-building-mosque-8 { 0%, 43.0329% { stroke-dashoffset: 1; opacity: 0; } 43.4329% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-mosque"] [data-ira-line="8"] { stroke-dasharray: 1 1; animation: ira-stroke-building-mosque-8 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="building-mosque"><path data-ira-line="0" pathLength="1" d="M3 21L21 21"/><path data-ira-line="1" pathLength="1" d="M4 21L4 11L6 11L6 21"/><path data-ira-line="2" pathLength="1" d="M18 21L18 11L20 11L20 21"/><path data-ira-line="3" pathLength="1" d="M7 21L7 14L17 14L17 21"/><path data-ira-line="4" pathLength="1" d="M7 14C7 10 9.5 8 12 6C14.5 8 17 10 17 14"/><path data-ira-line="5" pathLength="1" d="M12 6L12 4"/><path data-ira-line="6" pathLength="1" d="M5 11L5 8L6 6.5L7 8L7 11"/><path data-ira-line="7" pathLength="1" d="M19 11L19 8L18 6.5L17 8L17 11"/><path data-ira-line="8" pathLength="1" d="M10.5 21L10.5 17.5A1.5 1.5 0 0 1 13.5 17.5L13.5 21"/></g>

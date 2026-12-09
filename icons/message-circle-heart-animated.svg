@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-message-circle-heart-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-circle-heart"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-heart-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-message-circle-heart-1 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-circle-heart"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-heart-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-message-circle-heart-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 33.5552%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-circle-heart"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-heart-0 2.65s linear infinite; }
+            @keyframes ira-stroke-message-circle-heart-1 { 0%, 33.5552% { stroke-dashoffset: 1; opacity: 0; } 33.9552% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-circle-heart"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-heart-1 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="message-circle-heart"><path data-ira-line="0" pathLength="1" d="M12.2 19.5A8 8 0 0 1 8.5 18.7L4 20L4.8 16.5A8 8 0 1 1 20 11.5"/><path data-ira-line="1" pathLength="1" d="M17.5 20.4L14.9 17.9A1.8 1.8 0 0 1 17.5 15.399999999999999A1.8 1.8 0 0 1 20.1 17.9z"/></g>

@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-meeple-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="meeple"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-meeple-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-meeple-1 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="meeple"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-meeple-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-meeple-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 44.0179%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="meeple"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-meeple-0 2.65s linear infinite; }
+            @keyframes ira-stroke-meeple-1 { 0%, 44.0179% { stroke-dashoffset: 1; opacity: 0; } 44.4179% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="meeple"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-meeple-1 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="meeple"><path data-ira-line="0" pathLength="1" d="M12 4A2.5 2.5 0 0 1 14 8L18 10.2A1.5 1.5 0 0 1 17.6 13L15.000000000000002 13.5L16.8 18.7A1 1 0 0 1 15.8 20L13.5 20L12 17L10.5 20L8.2 20A1 1 0 0 1 7.199999999999999 18.7L9 13.5L6.4 13A1.5 1.5 0 0 1 6 10.2L10 8A2.5 2.5 0 0 1 12 4z"/><path data-ira-line="1" pathLength="1" d="M12 9.5L12 13.5"/></g>

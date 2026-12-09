@@ -4,7 +4,7 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             @keyframes ira-stroke-label-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="label"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-label-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            [data-ira-stroke-reveal="label"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-label-0 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="label"><path data-ira-line="0" pathLength="1" d="M4 7L15.5 7A2 2 0 0 1 17.1 7.8L20 12L17.1 16.2A2 2 0 0 1 15.500000000000002 17L4 17L4 7z"/></g>

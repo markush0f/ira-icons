@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-locator-bakery-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="locator-bakery"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-locator-bakery-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-locator-bakery-1 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="locator-bakery"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-locator-bakery-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-locator-bakery-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 28.8834%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="locator-bakery"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-locator-bakery-0 2.65s linear infinite; }
+            @keyframes ira-stroke-locator-bakery-1 { 0%, 28.8834% { stroke-dashoffset: 1; opacity: 0; } 29.2834% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="locator-bakery"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-locator-bakery-1 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="locator-bakery"><path data-ira-line="0" pathLength="1" d="M20 10C20 15 12 22 12 22S4 15 4 10A8 8 0 1 1 20 10z"/><g transform="translate(12 10) scale(0.88)"><g stroke-width="1.55"><path data-ira-line="1" pathLength="1" d="M-4 4L-4 -1Q-7 -3 -4 -5Q-2 -6 0 -5Q2 -6 4 -5Q7 -3 4 -1L4 4z"/></g></g></g>

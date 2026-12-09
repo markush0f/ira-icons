@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-metronome-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.6667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="metronome"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-metronome-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-metronome-1 { 0%, 15.6667% { stroke-dashoffset: 1; opacity: 0; } 16.0667% { opacity: 1; } 31.3333%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="metronome"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-metronome-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-metronome-2 { 0%, 31.3333% { stroke-dashoffset: 1; opacity: 0; } 31.7333% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="metronome"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-metronome-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-metronome-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 33.8666%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="metronome"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-metronome-0 2.65s linear infinite; }
+            @keyframes ira-stroke-metronome-1 { 0%, 33.8666% { stroke-dashoffset: 1; opacity: 0; } 34.2666% { opacity: 1; } 40.8742%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="metronome"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-metronome-1 2.65s linear infinite; }
+            @keyframes ira-stroke-metronome-2 { 0%, 40.8742% { stroke-dashoffset: 1; opacity: 0; } 41.2742% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="metronome"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-metronome-2 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="metronome"><path data-ira-line="0" pathLength="1" d="M6 20L9.5 4L14.5 4L18 20L6 20z"/><path data-ira-line="1" pathLength="1" d="M12 16L17 7"/><path data-ira-line="2" pathLength="1" d="M7.5 16L16.5 16"/></g>

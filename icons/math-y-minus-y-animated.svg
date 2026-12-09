@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-math-y-minus-y-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 9.4%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-y-minus-y"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-math-y-minus-y-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-math-y-minus-y-1 { 0%, 9.4% { stroke-dashoffset: 1; opacity: 0; } 9.8% { opacity: 1; } 18.8%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-y-minus-y"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-math-y-minus-y-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-math-y-minus-y-2 { 0%, 18.8% { stroke-dashoffset: 1; opacity: 0; } 19.2% { opacity: 1; } 28.2%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-y-minus-y"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-math-y-minus-y-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-math-y-minus-y-3 { 0%, 28.2% { stroke-dashoffset: 1; opacity: 0; } 28.6% { opacity: 1; } 37.6%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-y-minus-y"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-math-y-minus-y-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-math-y-minus-y-4 { 0%, 37.6% { stroke-dashoffset: 1; opacity: 0; } 38% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-y-minus-y"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-math-y-minus-y-4 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-math-y-minus-y-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 7.1028%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-y-minus-y"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-math-y-minus-y-0 2.65s linear infinite; }
+            @keyframes ira-stroke-math-y-minus-y-1 { 0%, 7.1028% { stroke-dashoffset: 1; opacity: 0; } 7.5028% { opacity: 1; } 19.4505%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-y-minus-y"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-math-y-minus-y-1 2.65s linear infinite; }
+            @keyframes ira-stroke-math-y-minus-y-2 { 0%, 19.4505% { stroke-dashoffset: 1; opacity: 0; } 19.8505% { opacity: 1; } 26.5533%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-y-minus-y"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-math-y-minus-y-2 2.65s linear infinite; }
+            @keyframes ira-stroke-math-y-minus-y-3 { 0%, 26.5533% { stroke-dashoffset: 1; opacity: 0; } 26.9533% { opacity: 1; } 38.901%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-y-minus-y"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-math-y-minus-y-3 2.65s linear infinite; }
+            @keyframes ira-stroke-math-y-minus-y-4 { 0%, 38.901% { stroke-dashoffset: 1; opacity: 0; } 39.301% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-y-minus-y"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-math-y-minus-y-4 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="math-y-minus-y"><path data-ira-line="0" pathLength="1" d="M3.5 9L5.5 12.3"/><path data-ira-line="1" pathLength="1" d="M7.5 9L4.5 15"/><path data-ira-line="2" pathLength="1" d="M16.5 9L18.5 12.3"/><path data-ira-line="3" pathLength="1" d="M20.5 9L17.5 15"/><path data-ira-line="4" pathLength="1" d="M9.8 12L14.200000000000001 12"/></g>

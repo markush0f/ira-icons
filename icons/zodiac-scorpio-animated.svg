@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-zodiac-scorpio-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 11.75%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="zodiac-scorpio"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-scorpio-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-zodiac-scorpio-1 { 0%, 11.75% { stroke-dashoffset: 1; opacity: 0; } 12.15% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="zodiac-scorpio"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-scorpio-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-zodiac-scorpio-2 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 35.25%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="zodiac-scorpio"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-scorpio-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-zodiac-scorpio-3 { 0%, 35.25% { stroke-dashoffset: 1; opacity: 0; } 35.65% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="zodiac-scorpio"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-scorpio-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-zodiac-scorpio-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 9.5346%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="zodiac-scorpio"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-scorpio-0 2.65s linear infinite; }
+            @keyframes ira-stroke-zodiac-scorpio-1 { 0%, 9.5346% { stroke-dashoffset: 1; opacity: 0; } 9.9346% { opacity: 1; } 23.3794%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="zodiac-scorpio"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-scorpio-1 2.65s linear infinite; }
+            @keyframes ira-stroke-zodiac-scorpio-2 { 0%, 23.3794% { stroke-dashoffset: 1; opacity: 0; } 23.7794% { opacity: 1; } 41.6226%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="zodiac-scorpio"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-scorpio-2 2.65s linear infinite; }
+            @keyframes ira-stroke-zodiac-scorpio-3 { 0%, 41.6226% { stroke-dashoffset: 1; opacity: 0; } 42.0226% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="zodiac-scorpio"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-scorpio-3 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="zodiac-scorpio"><path data-ira-line="0" pathLength="1" d="M4 5L4 17"/><path data-ira-line="1" pathLength="1" d="M4 9A3 3 0 0 1 10 9L10 17"/><path data-ira-line="2" pathLength="1" d="M10 9A3 3 0 0 1 16 9L16 17A2.5 2.5 0 0 0 20 19"/><path data-ira-line="3" pathLength="1" d="M18 16L20 19L17 20"/></g>

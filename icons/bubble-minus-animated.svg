@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-bubble-minus-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="bubble-minus"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-bubble-minus-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-bubble-minus-1 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="bubble-minus"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-bubble-minus-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-bubble-minus-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 41.0225%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="bubble-minus"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-bubble-minus-0 2.65s linear infinite; }
+            @keyframes ira-stroke-bubble-minus-1 { 0%, 41.0225% { stroke-dashoffset: 1; opacity: 0; } 41.4225% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="bubble-minus"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-bubble-minus-1 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="bubble-minus"><path data-ira-line="0" pathLength="1" d="M12.4 18.2C10.8 18.2 9.3 17.9 8 17.3L4 19.2L5.1 15.799999999999999C4.1 14.499999999999998 3.4999999999999996 12.899999999999999 3.4999999999999996 11.2C3.4999999999999996 7.299999999999999 7.299999999999999 4.199999999999999 12 4.199999999999999C16.4 4.199999999999999 20 6.8999999999999995 20.4 10.399999999999999"/><path data-ira-line="1" pathLength="1" d="M14.5 17.5L20.5 17.5"/></g>

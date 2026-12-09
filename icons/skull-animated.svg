@@ -3,20 +3,20 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-skull-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 6.7143%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="skull"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-skull-1 { 0%, 6.7143% { stroke-dashoffset: 1; opacity: 0; } 7.1143% { opacity: 1; } 13.4286%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="skull"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-skull-2 { 0%, 13.4286% { stroke-dashoffset: 1; opacity: 0; } 13.8286% { opacity: 1; } 20.1429%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="skull"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-skull-3 { 0%, 20.1429% { stroke-dashoffset: 1; opacity: 0; } 20.5429% { opacity: 1; } 26.8571%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="skull"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-skull-4 { 0%, 26.8571% { stroke-dashoffset: 1; opacity: 0; } 27.2571% { opacity: 1; } 33.5714%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="skull"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-4 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-skull-5 { 0%, 33.5714% { stroke-dashoffset: 1; opacity: 0; } 33.9714% { opacity: 1; } 40.2857%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="skull"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-5 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-skull-6 { 0%, 40.2857% { stroke-dashoffset: 1; opacity: 0; } 40.6857% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="skull"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-6 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-skull-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 31.1234%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="skull"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-0 2.65s linear infinite; }
+            @keyframes ira-stroke-skull-1 { 0%, 31.1234% { stroke-dashoffset: 1; opacity: 0; } 31.5234% { opacity: 1; } 36.689%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="skull"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-1 2.65s linear infinite; }
+            @keyframes ira-stroke-skull-2 { 0%, 36.689% { stroke-dashoffset: 1; opacity: 0; } 37.089% { opacity: 1; } 42.2547%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="skull"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-2 2.65s linear infinite; }
+            @keyframes ira-stroke-skull-3 { 0%, 42.2547% { stroke-dashoffset: 1; opacity: 0; } 42.492% { opacity: 1; } 43.2037%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="skull"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-3 2.65s linear infinite; }
+            @keyframes ira-stroke-skull-4 { 0%, 43.2037% { stroke-dashoffset: 1; opacity: 0; } 43.52% { opacity: 1; } 44.4691%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="skull"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-4 2.65s linear infinite; }
+            @keyframes ira-stroke-skull-5 { 0%, 44.4691% { stroke-dashoffset: 1; opacity: 0; } 44.7855% { opacity: 1; } 45.7346%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="skull"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-5 2.65s linear infinite; }
+            @keyframes ira-stroke-skull-6 { 0%, 45.7346% { stroke-dashoffset: 1; opacity: 0; } 46.051% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="skull"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-skull-6 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="skull"><path data-ira-line="0" pathLength="1" d="M12 4A7 7 0 0 0 5 11C5 13.6 6.3 15.8 8 16.8L8 19A1 1 0 0 0 9 20L15 20A1 1 0 0 0 16 19L16 16.8C17.7 15.8 19 13.600000000000001 19 11A7 7 0 0 0 12 4z"/><path data-ira-line="1" pathLength="1" d="M9.5 10.1A1.4 1.4 0 1 1 9.5 12.899999999999999A1.4 1.4 0 1 1 9.5 10.099999999999998z"/><path data-ira-line="2" pathLength="1" d="M14.5 10.1A1.4 1.4 0 1 1 14.5 12.899999999999999A1.4 1.4 0 1 1 14.5 10.099999999999998z"/><path data-ira-line="3" pathLength="1" d="M12 14.5L12 16"/><path data-ira-line="4" pathLength="1" d="M10 20L10 18"/><path data-ira-line="5" pathLength="1" d="M12 20L12 18"/><path data-ira-line="6" pathLength="1" d="M14 20L14 18"/></g>

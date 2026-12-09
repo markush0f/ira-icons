@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-ball-basketball-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 9.4%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-basketball"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-basketball-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-ball-basketball-1 { 0%, 9.4% { stroke-dashoffset: 1; opacity: 0; } 9.8% { opacity: 1; } 18.8%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-basketball"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-basketball-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-ball-basketball-2 { 0%, 18.8% { stroke-dashoffset: 1; opacity: 0; } 19.2% { opacity: 1; } 28.2%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-basketball"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-basketball-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-ball-basketball-3 { 0%, 28.2% { stroke-dashoffset: 1; opacity: 0; } 28.6% { opacity: 1; } 37.6%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-basketball"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-basketball-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-ball-basketball-4 { 0%, 37.6% { stroke-dashoffset: 1; opacity: 0; } 38% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-basketball"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-basketball-4 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-ball-basketball-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 22.0073%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-basketball"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-basketball-0 2.65s linear infinite; }
+            @keyframes ira-stroke-ball-basketball-1 { 0%, 22.0073% { stroke-dashoffset: 1; opacity: 0; } 22.4073% { opacity: 1; } 29.0125%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-basketball"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-basketball-1 2.65s linear infinite; }
+            @keyframes ira-stroke-ball-basketball-2 { 0%, 29.0125% { stroke-dashoffset: 1; opacity: 0; } 29.4125% { opacity: 1; } 36.0177%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-basketball"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-basketball-2 2.65s linear infinite; }
+            @keyframes ira-stroke-ball-basketball-3 { 0%, 36.0177% { stroke-dashoffset: 1; opacity: 0; } 36.4177% { opacity: 1; } 41.5088%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-basketball"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-basketball-3 2.65s linear infinite; }
+            @keyframes ira-stroke-ball-basketball-4 { 0%, 41.5088% { stroke-dashoffset: 1; opacity: 0; } 41.9088% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-basketball"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-basketball-4 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="ball-basketball"><path data-ira-line="0" pathLength="1" d="M12 3A9 9 0 1 1 12 21A9 9 0 1 1 12 3z"/><path data-ira-line="1" pathLength="1" d="M3 12L21 12"/><path data-ira-line="2" pathLength="1" d="M12 3L12 21"/><path data-ira-line="3" pathLength="1" d="M6 5.5C9 9 9 15 6 18.5"/><path data-ira-line="4" pathLength="1" d="M18 5.5C15 9 15 15 18 18.5"/></g>

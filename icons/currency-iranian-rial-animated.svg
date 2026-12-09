@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-currency-iranian-rial-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 11.75%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-iranian-rial"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-iranian-rial-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-currency-iranian-rial-1 { 0%, 11.75% { stroke-dashoffset: 1; opacity: 0; } 12.15% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-iranian-rial"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-iranian-rial-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-currency-iranian-rial-2 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 35.25%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-iranian-rial"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-iranian-rial-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-currency-iranian-rial-3 { 0%, 35.25% { stroke-dashoffset: 1; opacity: 0; } 35.65% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-iranian-rial"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-iranian-rial-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-currency-iranian-rial-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 33.8682%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-iranian-rial"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-iranian-rial-0 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-iranian-rial-1 { 0%, 33.8682% { stroke-dashoffset: 1; opacity: 0; } 34.2682% { opacity: 1; } 40.8131%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-iranian-rial"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-iranian-rial-1 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-iranian-rial-2 { 0%, 40.8131% { stroke-dashoffset: 1; opacity: 0; } 41.2131% { opacity: 1; } 44.7815%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-iranian-rial"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-iranian-rial-2 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-iranian-rial-3 { 0%, 44.7815% { stroke-dashoffset: 1; opacity: 0; } 45.1815% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-iranian-rial"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-iranian-rial-3 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="currency-iranian-rial"><path data-ira-line="0" pathLength="1" d="M17 5L17 14A4 4 0 0 1 13 18L6.5 18A2.5 2.5 0 0 1 6.5 13L11 13"/><path data-ira-line="1" pathLength="1" d="M13 6L13 13"/><path data-ira-line="2" pathLength="1" d="M9 7L9 11"/><path data-ira-line="3" pathLength="1" d="M17 18L19 19"/></g>

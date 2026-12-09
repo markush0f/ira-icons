@@ -4,13 +4,13 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             @keyframes ira-stroke-minimize-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 11.75%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="minimize"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-minimize-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            [data-ira-stroke-reveal="minimize"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-minimize-0 2.65s linear infinite; }
             @keyframes ira-stroke-minimize-1 { 0%, 11.75% { stroke-dashoffset: 1; opacity: 0; } 12.15% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="minimize"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-minimize-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            [data-ira-stroke-reveal="minimize"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-minimize-1 2.65s linear infinite; }
             @keyframes ira-stroke-minimize-2 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 35.25%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="minimize"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-minimize-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            [data-ira-stroke-reveal="minimize"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-minimize-2 2.65s linear infinite; }
             @keyframes ira-stroke-minimize-3 { 0%, 35.25% { stroke-dashoffset: 1; opacity: 0; } 35.65% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="minimize"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-minimize-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            [data-ira-stroke-reveal="minimize"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-minimize-3 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="minimize"><path data-ira-line="0" pathLength="1" d="M4 9L9 9L9 4"/><path data-ira-line="1" pathLength="1" d="M20 9L15 9L15 4"/><path data-ira-line="2" pathLength="1" d="M4 15L9 15L9 20"/><path data-ira-line="3" pathLength="1" d="M20 15L15 15L15 20"/></g>

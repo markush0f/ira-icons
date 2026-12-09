@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-camera-bolt-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.6667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="camera-bolt"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-camera-bolt-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-camera-bolt-1 { 0%, 15.6667% { stroke-dashoffset: 1; opacity: 0; } 16.0667% { opacity: 1; } 31.3333%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="camera-bolt"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-camera-bolt-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-camera-bolt-2 { 0%, 31.3333% { stroke-dashoffset: 1; opacity: 0; } 31.7333% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="camera-bolt"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-camera-bolt-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-camera-bolt-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 28.6081%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="camera-bolt"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-camera-bolt-0 2.65s linear infinite; }
+            @keyframes ira-stroke-camera-bolt-1 { 0%, 28.6081% { stroke-dashoffset: 1; opacity: 0; } 29.0081% { opacity: 1; } 39.6464%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="camera-bolt"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-camera-bolt-1 2.65s linear infinite; }
+            @keyframes ira-stroke-camera-bolt-2 { 0%, 39.6464% { stroke-dashoffset: 1; opacity: 0; } 40.0464% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="camera-bolt"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-camera-bolt-2 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="camera-bolt"><path data-ira-line="0" pathLength="1" d="M12 19L5 19A2 2 0 0 1 3 17L3 8A2 2 0 0 1 5 6L7.2 6L8.5 4L15.5 4L16.8 6L19 6A2 2 0 0 1 21 8L21 12"/><path data-ira-line="1" pathLength="1" d="M11.5 9.7A2.8 2.8 0 1 1 11.5 15.299999999999999A2.8 2.8 0 1 1 11.5 9.7z"/><path data-ira-line="2" pathLength="1" d="M18.6 14.5L16 18L19 18L16.4 21.5"/></g>

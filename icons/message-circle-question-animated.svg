@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-message-circle-question-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.6667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-circle-question"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-question-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-message-circle-question-1 { 0%, 15.6667% { stroke-dashoffset: 1; opacity: 0; } 16.0667% { opacity: 1; } 31.3333%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-circle-question"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-question-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-message-circle-question-2 { 0%, 31.3333% { stroke-dashoffset: 1; opacity: 0; } 31.7333% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-circle-question"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-question-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-message-circle-question-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 38.2368%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-circle-question"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-question-0 2.65s linear infinite; }
+            @keyframes ira-stroke-message-circle-question-1 { 0%, 38.2368% { stroke-dashoffset: 1; opacity: 0; } 38.6368% { opacity: 1; } 45.4594%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-circle-question"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-question-1 2.65s linear infinite; }
+            @keyframes ira-stroke-message-circle-question-2 { 0%, 45.4594% { stroke-dashoffset: 1; opacity: 0; } 45.8445% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-circle-question"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-question-2 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="message-circle-question"><path data-ira-line="0" pathLength="1" d="M12.2 19.5A8 8 0 0 1 8.5 18.7L4 20L4.8 16.5A8 8 0 1 1 20 11.5"/><path data-ira-line="1" pathLength="1" d="M16.1 15.7A1.5 1.5 0 0 1 19 16.2C19 17.2 17.5 17.4 17.5 18.2"/><path data-ira-line="2" pathLength="1" d="M17.5 20.2L17.51 20.2"/></g>

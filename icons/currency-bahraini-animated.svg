@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-currency-bahraini-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.6667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-bahraini"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bahraini-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-currency-bahraini-1 { 0%, 15.6667% { stroke-dashoffset: 1; opacity: 0; } 16.0667% { opacity: 1; } 31.3333%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-bahraini"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bahraini-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-currency-bahraini-2 { 0%, 31.3333% { stroke-dashoffset: 1; opacity: 0; } 31.7333% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-bahraini"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bahraini-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-currency-bahraini-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 13.4948%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-bahraini"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bahraini-0 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-bahraini-1 { 0%, 13.4948% { stroke-dashoffset: 1; opacity: 0; } 13.8948% { opacity: 1; } 27.6368%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-bahraini"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bahraini-1 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-bahraini-2 { 0%, 27.6368% { stroke-dashoffset: 1; opacity: 0; } 28.0368% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-bahraini"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bahraini-2 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="currency-bahraini"><path data-ira-line="0" pathLength="1" d="M4 6L8 6A2.5 2.5 0 0 1 8 11L4 11L4 6z"/><path data-ira-line="1" pathLength="1" d="M4 11L8.5 11A2.5 2.5 0 0 1 8.5 16L4 16L4 11z"/><path data-ira-line="2" pathLength="1" d="M14 6L16.5 6A4.5 5 0 0 1 16.5 16L14 16L14 6z"/></g>

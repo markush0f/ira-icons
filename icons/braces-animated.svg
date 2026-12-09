@@ -4,9 +4,9 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             @keyframes ira-stroke-braces-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="braces"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-braces-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            [data-ira-stroke-reveal="braces"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-braces-0 2.65s linear infinite; }
             @keyframes ira-stroke-braces-1 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="braces"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-braces-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            [data-ira-stroke-reveal="braces"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-braces-1 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="braces"><path data-ira-line="0" pathLength="1" d="M8 4A2 2 0 0 0 6 6L6 10A2 2 0 0 1 4 12A2 2 0 0 1 6 14L6 18A2 2 0 0 0 8 20"/><path data-ira-line="1" pathLength="1" d="M16 4A2 2 0 0 1 18 6L18 10A2 2 0 0 0 20 12A2 2 0 0 0 18 14L18 18A2 2 0 0 1 16 20"/></g>

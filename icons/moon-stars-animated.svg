@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-moon-stars-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 9.4%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="moon-stars"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-moon-stars-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-moon-stars-1 { 0%, 9.4% { stroke-dashoffset: 1; opacity: 0; } 9.8% { opacity: 1; } 18.8%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="moon-stars"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-moon-stars-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-moon-stars-2 { 0%, 18.8% { stroke-dashoffset: 1; opacity: 0; } 19.2% { opacity: 1; } 28.2%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="moon-stars"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-moon-stars-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-moon-stars-3 { 0%, 28.2% { stroke-dashoffset: 1; opacity: 0; } 28.6% { opacity: 1; } 37.6%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="moon-stars"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-moon-stars-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-moon-stars-4 { 0%, 37.6% { stroke-dashoffset: 1; opacity: 0; } 38% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="moon-stars"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-moon-stars-4 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-moon-stars-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 32.1016%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="moon-stars"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-moon-stars-0 2.65s linear infinite; }
+            @keyframes ira-stroke-moon-stars-1 { 0%, 32.1016% { stroke-dashoffset: 1; opacity: 0; } 32.5016% { opacity: 1; } 36.5711%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="moon-stars"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-moon-stars-1 2.65s linear infinite; }
+            @keyframes ira-stroke-moon-stars-2 { 0%, 36.5711% { stroke-dashoffset: 1; opacity: 0; } 36.9711% { opacity: 1; } 41.0406%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="moon-stars"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-moon-stars-2 2.65s linear infinite; }
+            @keyframes ira-stroke-moon-stars-3 { 0%, 41.0406% { stroke-dashoffset: 1; opacity: 0; } 41.4406% { opacity: 1; } 44.0203%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="moon-stars"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-moon-stars-3 2.65s linear infinite; }
+            @keyframes ira-stroke-moon-stars-4 { 0%, 44.0203% { stroke-dashoffset: 1; opacity: 0; } 44.4203% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="moon-stars"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-moon-stars-4 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="moon-stars"><path data-ira-line="0" pathLength="1" d="M15 16.5A6.5 6.5 0 0 1 7.5 8A6.8 6.8 0 1 0 15 16.5z"/><path data-ira-line="1" pathLength="1" d="M16 4L16 10"/><path data-ira-line="2" pathLength="1" d="M13 7L19 7"/><path data-ira-line="3" pathLength="1" d="M20 12L20 16"/><path data-ira-line="4" pathLength="1" d="M18 14L22 14"/></g>

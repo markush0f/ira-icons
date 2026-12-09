@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-sign-east-bakery-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.6667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-east-bakery"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-bakery-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-sign-east-bakery-1 { 0%, 15.6667% { stroke-dashoffset: 1; opacity: 0; } 16.0667% { opacity: 1; } 31.3333%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-east-bakery"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-bakery-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-sign-east-bakery-2 { 0%, 31.3333% { stroke-dashoffset: 1; opacity: 0; } 31.7333% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-east-bakery"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-bakery-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-sign-east-bakery-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.4823%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-east-bakery"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-bakery-0 2.65s linear infinite; }
+            @keyframes ira-stroke-sign-east-bakery-1 { 0%, 23.4823% { stroke-dashoffset: 1; opacity: 0; } 23.8823% { opacity: 1; } 30.2527%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-east-bakery"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-bakery-1 2.65s linear infinite; }
+            @keyframes ira-stroke-sign-east-bakery-2 { 0%, 30.2527% { stroke-dashoffset: 1; opacity: 0; } 30.6527% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-east-bakery"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-bakery-2 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="sign-east-bakery"><path data-ira-line="0" pathLength="1" d="M3 4L16 4L21 10L16 16L3 16z"/><path data-ira-line="1" pathLength="1" d="M11 16L11 21L13 21L13 16"/><g transform="translate(10 10) scale(0.85)"><g stroke-width="1.55"><path data-ira-line="2" pathLength="1" d="M-4 4L-4 -1Q-7 -3 -4 -5Q-2 -6 0 -5Q2 -6 4 -5Q7 -3 4 -1L4 4z"/></g></g></g>

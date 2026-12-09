@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-thermometer-hot-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 11.75%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="thermometer-hot"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-hot-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-thermometer-hot-1 { 0%, 11.75% { stroke-dashoffset: 1; opacity: 0; } 12.15% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="thermometer-hot"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-hot-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-thermometer-hot-2 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 35.25%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="thermometer-hot"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-hot-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-thermometer-hot-3 { 0%, 35.25% { stroke-dashoffset: 1; opacity: 0; } 35.65% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="thermometer-hot"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-hot-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-thermometer-hot-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 36.0747%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="thermometer-hot"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-hot-0 2.65s linear infinite; }
+            @keyframes ira-stroke-thermometer-hot-1 { 0%, 36.0747% { stroke-dashoffset: 1; opacity: 0; } 36.4747% { opacity: 1; } 43.0981%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="thermometer-hot"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-hot-1 2.65s linear infinite; }
+            @keyframes ira-stroke-thermometer-hot-2 { 0%, 43.0981% { stroke-dashoffset: 1; opacity: 0; } 43.4981% { opacity: 1; } 45.4392%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="thermometer-hot"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-hot-2 2.65s linear infinite; }
+            @keyframes ira-stroke-thermometer-hot-3 { 0%, 45.4392% { stroke-dashoffset: 1; opacity: 0; } 45.8294% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="thermometer-hot"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-hot-3 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="thermometer-hot"><path data-ira-line="0" pathLength="1" d="M10 14.5L10 5A2 2 0 0 1 14 5L14 14.5A4 4 0 1 1 10 14.5z"/><path data-ira-line="1" pathLength="1" d="M12 16L12 7"/><path data-ira-line="2" pathLength="1" d="M17 10L20 10"/><path data-ira-line="3" pathLength="1" d="M17 6L19 6"/></g>

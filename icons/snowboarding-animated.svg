@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-snowboarding-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 11.75%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="snowboarding"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-snowboarding-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-snowboarding-1 { 0%, 11.75% { stroke-dashoffset: 1; opacity: 0; } 12.15% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="snowboarding"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-snowboarding-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-snowboarding-2 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 35.25%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="snowboarding"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-snowboarding-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-snowboarding-3 { 0%, 35.25% { stroke-dashoffset: 1; opacity: 0; } 35.65% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="snowboarding"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-snowboarding-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-snowboarding-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 11.0768%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="snowboarding"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-snowboarding-0 2.65s linear infinite; }
+            @keyframes ira-stroke-snowboarding-1 { 0%, 11.0768% { stroke-dashoffset: 1; opacity: 0; } 11.4768% { opacity: 1; } 22.3674%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="snowboarding"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-snowboarding-1 2.65s linear infinite; }
+            @keyframes ira-stroke-snowboarding-2 { 0%, 22.3674% { stroke-dashoffset: 1; opacity: 0; } 22.7674% { opacity: 1; } 30.7857%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="snowboarding"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-snowboarding-2 2.65s linear infinite; }
+            @keyframes ira-stroke-snowboarding-3 { 0%, 30.7857% { stroke-dashoffset: 1; opacity: 0; } 31.1857% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="snowboarding"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-snowboarding-3 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="snowboarding"><path data-ira-line="0" pathLength="1" d="M15 3.2A1.8 1.8 0 1 1 15 6.800000000000001A1.8 1.8 0 1 1 15 3.2000000000000006z"/><path data-ira-line="1" pathLength="1" d="M7 9L11 8L14 11L17 10"/><path data-ira-line="2" pathLength="1" d="M11 11L10 15L14 17"/><path data-ira-line="3" pathLength="1" d="M4 17L17 21A2 2 0 0 0 19.5 20"/></g>

@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-math-cos-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.6667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-cos"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-math-cos-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-math-cos-1 { 0%, 15.6667% { stroke-dashoffset: 1; opacity: 0; } 16.0667% { opacity: 1; } 31.3333%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-cos"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-math-cos-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-math-cos-2 { 0%, 31.3333% { stroke-dashoffset: 1; opacity: 0; } 31.7333% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-cos"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-math-cos-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-math-cos-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 12.1915%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-cos"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-math-cos-0 2.65s linear infinite; }
+            @keyframes ira-stroke-math-cos-1 { 0%, 12.1915% { stroke-dashoffset: 1; opacity: 0; } 12.5915% { opacity: 1; } 32.0124%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-cos"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-math-cos-1 2.65s linear infinite; }
+            @keyframes ira-stroke-math-cos-2 { 0%, 32.0124% { stroke-dashoffset: 1; opacity: 0; } 32.4124% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-cos"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-math-cos-2 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="math-cos"><path data-ira-line="0" pathLength="1" d="M7.5 10A2.5 2.5 0 0 0 3.5 12A2.5 2.5 0 0 0 7.5 14"/><rect data-ira-line="1" pathLength="1" x="10" y="9.5" width="4" height="5" rx="2"/><path data-ira-line="2" pathLength="1" d="M20 10.5A1.5 1.2 0 0 0 17 10.5C17 11.9 20 11.7 20 13.2A1.5 1.3 0 0 1 17 13.2"/></g>

@@ -11,9 +11,9 @@ test('pen lifts draw independently and accumulate in arrow-style sequence', () =
   const svg = renderStrokeReveal('example', '<path d="M2 3h8m0 4h-6"/>').join('\n');
   assert.match(svg, /data-ira-line="0" pathLength="1" d="M2 3L10 3"/);
   assert.match(svg, /data-ira-line="1" pathLength="1" d="M10 7L4 7"/);
-  assert.match(svg, /ira-stroke-example-1 \{ 0%, 23\.5% \{ stroke-dashoffset: 1; opacity: 0;/);
+  assert.match(svg, /ira-stroke-example-1 \{ 0%, 26\.8571% \{ stroke-dashoffset: 1; opacity: 0;/);
   assert.match(svg, /47%, 88% \{ stroke-dashoffset: 0; opacity: 1;/);
-  assert.match(svg, /2\.65s cubic-bezier\(\.25,\.65,\.35,1\) infinite/);
+  assert.match(svg, /2\.65s linear infinite/);
   assert.doesNotMatch(svg, /clip-path|transform:/);
 });
 

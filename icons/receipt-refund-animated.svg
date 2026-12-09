@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-receipt-refund-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.6667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="receipt-refund"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-receipt-refund-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-receipt-refund-1 { 0%, 15.6667% { stroke-dashoffset: 1; opacity: 0; } 16.0667% { opacity: 1; } 31.3333%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="receipt-refund"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-receipt-refund-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-receipt-refund-2 { 0%, 31.3333% { stroke-dashoffset: 1; opacity: 0; } 31.7333% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="receipt-refund"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-receipt-refund-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-receipt-refund-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 35.6877%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="receipt-refund"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-receipt-refund-0 2.65s linear infinite; }
+            @keyframes ira-stroke-receipt-refund-1 { 0%, 35.6877% { stroke-dashoffset: 1; opacity: 0; } 36.0877% { opacity: 1; } 43.7908%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="receipt-refund"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-receipt-refund-1 2.65s linear infinite; }
+            @keyframes ira-stroke-receipt-refund-2 { 0%, 43.7908% { stroke-dashoffset: 1; opacity: 0; } 44.1908% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="receipt-refund"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-receipt-refund-2 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="receipt-refund"><path data-ira-line="0" pathLength="1" d="M5 21L5 5A2 2 0 0 1 7 3L17 3A2 2 0 0 1 19 5L19 21L16.5 19.2L14 21L12 19.2L10 21L7.5 19.2z"/><path data-ira-line="1" pathLength="1" d="M9 10.5L13.5 10.5A2 2 0 0 1 13.5 14.5L10 14.5"/><path data-ira-line="2" pathLength="1" d="M11 8.5L9 10.5L11 12.5"/></g>

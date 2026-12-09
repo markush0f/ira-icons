@@ -4,7 +4,7 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             @keyframes ira-stroke-panorama-horizontal-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="panorama-horizontal"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-panorama-horizontal-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            [data-ira-stroke-reveal="panorama-horizontal"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-panorama-horizontal-0 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="panorama-horizontal"><path data-ira-line="0" pathLength="1" d="M3 6C9 8.2 15 8.2 21 6L21 18C15 15.8 9 15.8 3 18z"/></g>

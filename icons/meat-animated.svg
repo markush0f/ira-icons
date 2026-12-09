@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-meat-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.6667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="meat"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-meat-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-meat-1 { 0%, 15.6667% { stroke-dashoffset: 1; opacity: 0; } 16.0667% { opacity: 1; } 31.3333%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="meat"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-meat-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-meat-2 { 0%, 31.3333% { stroke-dashoffset: 1; opacity: 0; } 31.7333% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="meat"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-meat-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-meat-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 33.4497%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="meat"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-meat-0 2.65s linear infinite; }
+            @keyframes ira-stroke-meat-1 { 0%, 33.4497% { stroke-dashoffset: 1; opacity: 0; } 33.8497% { opacity: 1; } 43.9611%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="meat"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-meat-1 2.65s linear infinite; }
+            @keyframes ira-stroke-meat-2 { 0%, 43.9611% { stroke-dashoffset: 1; opacity: 0; } 44.3611% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="meat"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-meat-2 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="meat"><path data-ira-line="0" pathLength="1" d="M13.5 4.5C17.5 4.5 20 7 20 10.5S17.5 16 14.5 17C12 17.8 10.5 19.5 8 19.5C5.2 19.5 3.5 17.5 3.5 15C3.5 12.5 5 10.5 7 8.5S11 4.5 13.5 4.5z"/><path data-ira-line="1" pathLength="1" d="M14 8A2 2 0 1 1 14 12A2 2 0 1 1 14 8z"/><path data-ira-line="2" pathLength="1" d="M7.5 15C8.7 15.5 10 15 10.7 14"/></g>

@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-battery-spark-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="battery-spark"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-battery-spark-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-battery-spark-1 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="battery-spark"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-battery-spark-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-battery-spark-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 32.4433%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="battery-spark"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-battery-spark-0 2.65s linear infinite; }
+            @keyframes ira-stroke-battery-spark-1 { 0%, 32.4433% { stroke-dashoffset: 1; opacity: 0; } 32.8433% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="battery-spark"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-battery-spark-1 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="battery-spark"><path data-ira-line="0" pathLength="1" d="M13 17L4 17A2 2 0 0 1 2 15L2 9A2 2 0 0 1 4 7L18 7A2 2 0 0 1 20 9L20 10L21.5 10L21.5 12"/><path data-ira-line="1" pathLength="1" d="M18 14.5L18.9 17.1L21.5 18L18.9 18.9L18 21.5L17.1 18.9L14.500000000000002 18L17.1 17.1z"/></g>

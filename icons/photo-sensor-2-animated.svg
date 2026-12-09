@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-photo-sensor-2-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 9.4%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="photo-sensor-2"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-photo-sensor-2-0 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-photo-sensor-2-1 { 0%, 9.4% { stroke-dashoffset: 1; opacity: 0; } 9.8% { opacity: 1; } 18.8%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="photo-sensor-2"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-photo-sensor-2-1 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-photo-sensor-2-2 { 0%, 18.8% { stroke-dashoffset: 1; opacity: 0; } 19.2% { opacity: 1; } 28.2%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="photo-sensor-2"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-photo-sensor-2-2 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-photo-sensor-2-3 { 0%, 28.2% { stroke-dashoffset: 1; opacity: 0; } 28.6% { opacity: 1; } 37.6%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="photo-sensor-2"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-photo-sensor-2-3 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-stroke-photo-sensor-2-4 { 0%, 37.6% { stroke-dashoffset: 1; opacity: 0; } 38% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="photo-sensor-2"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-photo-sensor-2-4 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-stroke-photo-sensor-2-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 6.2507%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="photo-sensor-2"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-photo-sensor-2-0 2.65s linear infinite; }
+            @keyframes ira-stroke-photo-sensor-2-1 { 0%, 6.2507% { stroke-dashoffset: 1; opacity: 0; } 6.6507% { opacity: 1; } 12.5013%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="photo-sensor-2"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-photo-sensor-2-1 2.65s linear infinite; }
+            @keyframes ira-stroke-photo-sensor-2-2 { 0%, 12.5013% { stroke-dashoffset: 1; opacity: 0; } 12.9013% { opacity: 1; } 18.752%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="photo-sensor-2"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-photo-sensor-2-2 2.65s linear infinite; }
+            @keyframes ira-stroke-photo-sensor-2-3 { 0%, 18.752% { stroke-dashoffset: 1; opacity: 0; } 19.152% { opacity: 1; } 25.0026%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="photo-sensor-2"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-photo-sensor-2-3 2.65s linear infinite; }
+            @keyframes ira-stroke-photo-sensor-2-4 { 0%, 25.0026% { stroke-dashoffset: 1; opacity: 0; } 25.4026% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="photo-sensor-2"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-photo-sensor-2-4 2.65s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="photo-sensor-2"><path data-ira-line="0" pathLength="1" d="M4 8L4 6A2 2 0 0 1 6 4L8 4"/><path data-ira-line="1" pathLength="1" d="M4 16L4 18A2 2 0 0 0 6 20L8 20"/><path data-ira-line="2" pathLength="1" d="M16 4L18 4A2 2 0 0 1 20 6L20 8"/><path data-ira-line="3" pathLength="1" d="M16 20L18 20A2 2 0 0 0 20 18L20 16"/><path data-ira-line="4" pathLength="1" d="M12 8A4 4 0 1 1 12 16A4 4 0 1 1 12 8z"/></g>
