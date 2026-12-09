@@ -7,7 +7,6 @@ import type { AstroIntegration } from 'astro';
 
 const root = new URL('../', import.meta.url);
 const dir = new URL('icons/', root);
-const license = 'scripts/icon-expansion/folio/TABLER-LICENSE.txt';
 const valid = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*\.svg$/;
 const files = () => readdirSync(dir).filter(name => valid.test(name)).sort();
 const moduleId = 'virtual:ira-svg-sources';
@@ -32,7 +31,7 @@ export const svgCatalog: Plugin = {
     });
     server.middlewares.use((req, res, next) => {
       const path = (req.url || '').split('?')[0].slice(1);
-      if (path !== license && !(path.startsWith('icons/') && valid.test(path.slice(6)))) return next();
+      if (!(path.startsWith('icons/') && valid.test(path.slice(6)))) return next();
       try {
         const data = readFileSync(new URL(path,root));
         res.setHeader('Content-Type', path.endsWith('.svg')?'image/svg+xml':'text/plain; charset=utf-8');
@@ -45,11 +44,8 @@ export const svgCatalog: Plugin = {
 export const publishCatalogAssets: AstroIntegration = {
   name: 'ira-catalog-assets', hooks: {
     'astro:build:done': async ({ dir: out }) => {
-      await Promise.all([
-        mkdir(new URL('icons/', out), {recursive:true}),
-        mkdir(new URL('.', new URL(license, out)), {recursive:true}),
-      ]);
-      const paths = [license,...files().map(name=>'icons/'+name)];
+      await mkdir(new URL('icons/', out), {recursive:true});
+      const paths = files().map(name=>'icons/'+name);
       for(let i=0;i<paths.length;i+=32) await Promise.all(paths.slice(i,i+32).map(path=>copyFile(new URL(path,root),new URL(path,out))));
     },
   },

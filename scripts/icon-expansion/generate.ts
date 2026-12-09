@@ -13,14 +13,13 @@ import { svg } from './geometry.ts';
 import { designRevealFor } from './design-reveal.ts';
 import { renderStrokeReveal } from './stroke-reveal.ts';
 import { arrowRevealFor, renderArrowReveal } from './arrow-reveal.ts';
-import tablerRows from './folio/tabler.json' with { type: 'json' };
 import { placeIcons } from './atlas/places.ts';
 import { panelIcons } from './atlas/panels.ts';
 import { tabletopIcons } from './atlas/tabletop.ts';
 import { folioIcons } from './folio/families.ts';
+import { nativeIcons } from './native/index.ts';
 
-const folioPaths = new Map((tablerRows as [string, string, string[]][]).map(([,name,paths]) => [name,paths]));
-const collection = [folioIcons, placeIcons, panelIcons, tabletopIcons, interfaceIcons, fileIcons, digitalIcons, weatherIcons, travelIcons, mediaIcons, commerceIcons, scienceIcons, natureIcons, homeFoodIcons].flat();
+const collection = [folioIcons, nativeIcons, placeIcons, panelIcons, tabletopIcons, interfaceIcons, fileIcons, digitalIcons, weatherIcons, travelIcons, mediaIcons, commerceIcons, scienceIcons, natureIcons, homeFoodIcons].flat();
 const root = new URL('../../', import.meta.url);
 const check = process.argv.includes('--check');
 // Preserve the historical marker so migration does not rewrite original assets.
@@ -44,7 +43,7 @@ for (const icon of collection) {
   outlines.add(geometry);
   files.set(`${name}.svg`, wrap(original, icon.notice));
   files.set(`${name}-minimalist.svg`, wrap([svg(minimal)], icon.notice));
-  const arrow = arrowRevealFor(name, folioPaths.get(name));
+  const arrow = arrowRevealFor(name, geometry);
   const sequence = arrow ? renderArrowReveal(name, arrow) : designRevealFor(name, geometry)
     ?? renderStrokeReveal(name, geometry);
   files.set(`${name}-animated.svg`, wrap(sequence, icon.notice));
@@ -61,7 +60,7 @@ for (const filename of await readdir(new URL('icons/', root))) {
   const opening = original.match(/^<svg[^>]*>/)?.[0];
   if (!opening) throw Error(`Missing SVG root: ${name}`);
   const body = original.replace(/^<svg[^>]*>\s*|\s*<\/svg>\s*$/g, '');
-  const arrow = arrowRevealFor(name);
+  const arrow = arrowRevealFor(name, body);
   const design = arrow ? undefined : designRevealFor(name, body);
   const parts = arrow ? renderArrowReveal(name, arrow) : design ?? renderStrokeReveal(name, body);
   const source = arrow ? 'arrow-reveal' : design ? 'design-reveal' : 'stroke-reveal';

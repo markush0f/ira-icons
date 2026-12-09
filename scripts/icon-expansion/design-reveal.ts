@@ -2,7 +2,6 @@ import { SVGPathData, type SVGCommand } from 'svg-pathdata';
 import { categoriesFor } from './categories.ts';
 import { hasBoxGeometry } from './box-reveal.ts';
 
-const fit = 'translate(1.5 1.5) scale(.875)';
 const chartNames = /^(?:chart(?:-|$)|activity$|graph$|(?:device(?:-desktop)?|file|presentation|report)-analytics$|file-chart$)/;
 const tableNames = /^(?:table(?:-|$)|file-spreadsheet$|columns?$|column-(?:insert|remove)|row-(?:insert|remove)|freeze-(?:row|column)$|grid(?:$|-(?:3x3|4x4|goldenratio)$))/;
 const radialCharts = /^chart-(?:arcs|donut|pie|radar)(?:-|$)/;
@@ -73,8 +72,6 @@ const drawUnmarkedPaths = (body: string, order: Order = 'together') => body
 const series: Record<string, [string, string, string?]> = {
   activity: ['', 'M2 13h4l3-9 6 16 3-9h4'],
   'chart-line': ['M3 4v16h18', 'M7 15l4-5 4 2 6-7'],
-  'chart-ppf': ['M3 3v18h18', 'M7 6C13.627 6 19 10.925 19 17', fit],
-  graph: ['M4 18v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z', 'M7 14l3 -3l2 2l3 -3l2 2', fit],
 };
 
 function segmentedCircle(body: string) {

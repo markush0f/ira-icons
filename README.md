@@ -2,7 +2,7 @@
 
 A collection of 3381 icons in three styles: animated, minimalist, and original. All variants live in [`icons/`](icons/). Use the English icon name plus `-minimalist.svg` for the simplified version (for example, [`alarm-clock-minimalist.svg`](icons/alarm-clock-minimalist.svg)). In Astro or React, use `name="alarm-clock-minimalist"`.
 
-The catalog includes 2,048 pictograms adapted from [Tabler Icons 3.34.1](https://github.com/tabler/tabler-icons) ([MIT notice](scripts/icon-expansion/folio/TABLER-LICENSE.txt)), plus 320 original wind barbs and 100 original grid regions.
+The catalog is 100% original Ira Icons, including 320 wind barbs and 100 grid regions.
 
 Ira Icons is in active development. New icons and animations are added over time.
 
@@ -153,7 +153,7 @@ The manifests explicitly set public access. Increase the version in `scripts/npm
 
 ## License
 
-[MIT](LICENSE), with the original MIT notices retained for icons adapted from Tabler Icons. Every published package includes both `LICENSE` and `LICENSE.tabler`.
+[MIT](LICENSE). Every published package includes `LICENSE`.
 
 ## Standalone preview
 

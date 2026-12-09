@@ -77,7 +77,7 @@ test('animal icons follow the global tracing rule instead of moving body parts',
 });
 
 test('straight and curved arrows start at the free tail and finish with the head', async () => {
-  for (const [name, shaft] of [['arrow-right','M21 12H3'], ['arrow-back','M5 15h11a4 4 0 0 0 0 -8h-1'], ['arrow-forward','M19 15h-11a4 4 0 0 1 0 -8h1']]) {
+  for (const [name, shaft] of [['arrow-right','M21 12H3'], ['arrow-back','M5 15h10a4 4 0 0 0 0-8h-3'], ['arrow-forward','M19 15H9a4 4 0 0 1 0-8h3']]) {
     const svg = await readFile(new URL(`../../icons/${name}-animated.svg`, import.meta.url), 'utf8');
     assert.ok(svg.includes(`data-ink="shaft-back" pathLength="1" d="${shaft}"`), name);
     assert.ok(svg.includes(`ira-arrow-${name}-shaft-back { 0% { stroke-dashoffset: -1; opacity: 0; }`), name);

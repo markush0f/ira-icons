@@ -16,25 +16,25 @@ test('a line chart traces its axes and its series from the first data point', as
 
 test('histogram bars begin at their base, not at the top or at a clipping edge', async () => {
   const svg = await icon('chart-histogram');
-  assert.match(svg, /data-design-ink="sample-0" pathLength="1" d="M8 21L8 16"/);
-  assert.match(svg, /data-design-ink="sample-2" pathLength="1" d="M20 21L20 18"/);
+  assert.match(svg, /data-design-ink="sample-0" pathLength="1" d="M6 20L6 16L9 16L9 20"/);
+  assert.match(svg, /data-design-ink="sample-2" pathLength="1" d="M15 20L15 14L18 14L18 20"/);
   assert.doesNotMatch(svg, /clip-path/);
 });
 
 test('each full circle starts at twelve; interior strokes draw on the same timeline', async () => {
   const svg = await icon('circle-x');
   assert.match(svg, /data-design-ink="ring" pathLength="1" d="M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0 -18z"/);
-  assert.match(svg, /data-design-ink="line" pathLength="1" d="M10 10L14 14"/);
-  assert.match(svg, /data-design-ink="line" pathLength="1" d="M14 10L10 14"/);
+  assert.match(svg, /data-design-ink="line" pathLength="1" d="M9 9L15 15"/);
+  assert.match(svg, /data-design-ink="line" pathLength="1" d="M15 9L9 15"/);
   const timelines = [...svg.matchAll(/@keyframes ira-design-circle-x-(?:ring|line) \{ (.*) \}/g)].map(match => match[1]);
   assert.equal(timelines.length, 2);
   assert.equal(timelines[0], timelines[1]);
   const dotted = await icon('circle-dotted');
   assert.doesNotMatch(dotted, /clip-path/);
-  assert.match(dotted, /data-design-ink="segment-0" pathLength="1" d="M12 3l0 \.01"/);
+  assert.match(dotted, /data-design-ink="segment-0" pathLength="1" d="M12 3v\.01/);
   const dashed = await icon('circle-dashed');
   assert.doesNotMatch(dashed, /clip-path/);
-  assert.match(dashed, /ira-design-circle-dashed-segment-0-back \{ 0% \{ stroke-dashoffset: -1;/);
+  assert.match(dashed, /ira-design-circle-dashed-segment-0 \{ 0% \{ stroke-dashoffset: 1;/);
   respectsMotion(svg);
 });
 

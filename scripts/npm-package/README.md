@@ -90,4 +90,4 @@ For plain HTML, copy the SVG file to your site's public assets or paste its mark
 
 ## License
 
-MIT. See `LICENSE` for Ira Icons and `LICENSE.tabler` for the retained Tabler Icons copyright and MIT notice.
+MIT. See `LICENSE`.

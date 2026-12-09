@@ -36,8 +36,7 @@ for (const [framework, files] of Object.entries({ react: ['react'], astro: ['ast
     assert.equal(manifest.license, 'MIT');
     assert.equal(manifest.publishConfig.access, 'public');
     assert.match(readFileSync(new URL('LICENSE', directory), 'utf8'), /MIT License/);
-    assert.match(readFileSync(new URL('LICENSE.tabler', directory), 'utf8'), /Paweł Kuna/);
-    assert.deepEqual(readdirSync(directory).sort(), [...files, 'LICENSE', 'LICENSE.tabler', 'README.md', 'package.json'].sort());
+    assert.deepEqual(readdirSync(directory).sort(), [...files, 'LICENSE', 'README.md', 'package.json'].sort());
     assert.ok(resolveFrom(directory, `${manifest.name}/search-minimalist`));
     assert.ok(resolveFrom(complete, `@ira-icons/iraicons/${framework}`));
     assert.ok(resolveFrom(new URL('../../dist/npm/', import.meta.url), `@markusss0s/ira-library/${framework}/search-minimalist`));

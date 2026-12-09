@@ -139,7 +139,6 @@ const labelled = Boolean(ariaLabel || props['aria-labelledby']);
   ]),
   writeFile(join(output, 'react/Icon.d.ts'), reactTypes),
   writeFile(join(output, 'react/IndividualIcon.d.ts'), individualTypes),
-  copyFile(new URL('../icon-expansion/folio/TABLER-LICENSE.txt', import.meta.url), join(output, 'LICENSE.tabler')),
   copyFile(new URL('../../LICENSE', import.meta.url), join(output, 'LICENSE')),
   writeFile(join(output, 'package.json'), JSON.stringify({
     ...JSON.parse(await readFile(new URL('./package.json', import.meta.url), 'utf8')),

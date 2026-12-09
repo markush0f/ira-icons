@@ -1,0 +1,122 @@
+import { icon as i, c, p } from '../geometry.ts';
+
+const meter = (name: string, glyph: string, minimalGlyph: string, motion = 'pulse') =>
+  i(
+    name,
+    p('M2 12h4.5M17.5 12H22') + c(12, 12, 5.5),
+    glyph,
+    motion,
+    p('M3 12h4M17 12h4') + c(12, 12, 5) + p(minimalGlyph),
+  );
+
+export const electricalIcons = [
+  meter('circuit-ammeter', 'M9.5 15l2.5-6 2.5 6M10.3 13.5h3.4', 'M10 14.5l2-5 2 5M10.6 13.2h2.8'),
+  i(
+    'circuit-battery',
+    'M2 12h4M18 12h4M6 6v12M14 6v12',
+    'M10 9v6M18 9v6',
+    'pulse',
+    'M3 12h4M7 7v10M11 9.5v5M14 7v10M17 9.5v5M17 12h4',
+  ),
+  meter('circuit-bulb', 'M8.5 8.5l7 7M15.5 8.5l-7 7', 'M9 9l6 6M15 9l-6 6'),
+  i(
+    'circuit-capacitor',
+    'M2 12h8M14 12h8',
+    'M10 6v12M14 6v12',
+    'pulse',
+    'M3 12h7M10 7v10M14 7v10M14 12h7',
+  ),
+  i(
+    'circuit-capacitor-polarized',
+    'M2 12h8M14.5 12H22M10 6v12',
+    'M16 6a7 7 0 0 0 0 12M5 7h3M6.5 5.5v3',
+    'pulse',
+    'M3 12h7M10 7v10M15.5 7a6 6 0 0 0 0 10M14.5 12H21',
+  ),
+  i(
+    'circuit-cell',
+    'M2 12h8M14 12h8',
+    'M10 6v12M14 9v6',
+    'pulse',
+    'M3 12h7M10 7v10M14 9.5v5M14 12h7',
+  ),
+  i(
+    'circuit-cell-plus',
+    'M2 12h8M14 12h8M10 6v12M14 9v6',
+    'M4.5 7h3M6 5.5v3',
+    'pulse',
+    'M3 12h7M10 7v10M14 9.5v5M14 12h7M5 7.5h2M6 6.5v2',
+  ),
+  i(
+    'circuit-changeover',
+    p('M2 12h2.5M18.5 8H22M18.5 16H22') + c(6, 12, 1.5) + c(17, 8, 1.5) + c(17, 16, 1.5),
+    'M7.4 11.4L15.6 8.5',
+    'sway',
+    p('M3 12h2M18 8.5h3M18 15.5h3M7 11.5l8-2.5') + c(6, 12, 1.2) + c(16.8, 8.5, 1.2) + c(16.8, 15.5, 1.2),
+  ),
+  i(
+    'circuit-diode',
+    'M2 12h6M16 12h6',
+    'M8 7l8 5-8 5ZM16 7v10',
+    'trace',
+    'M3 12h5M8 8l7 4-7 4ZM15 8v8M15 12h6',
+  ),
+  i(
+    'circuit-diode-zener',
+    'M2 12h6M16 12h6M8 7l8 5-8 5Z',
+    'M14 7h2v10h2',
+    'trace',
+    'M3 12h5M8 8l7 4-7 4ZM13.5 8h1.5v8h1.5M15 12h6',
+  ),
+  i(
+    'circuit-ground',
+    'M12 4v8M5 12h14',
+    'M7.5 15.5h9M10 19h4',
+    'rise',
+    'M12 5v7M6 12h12M8.5 15.5h7M10.5 18.5h3',
+  ),
+  i(
+    'circuit-ground-digital',
+    'M12 4v8',
+    'M6 12h12l-6 7Z',
+    'pulse',
+    'M12 5v7M7 12h10l-5 6Z',
+  ),
+  i(
+    'circuit-inductor',
+    'M2 12h3M19 12h3',
+    'M5 12a1.75 2.5 0 0 1 3.5 0a1.75 2.5 0 0 1 3.5 0a1.75 2.5 0 0 1 3.5 0a1.75 2.5 0 0 1 3.5 0',
+    'trace',
+    'M3 12h3a2 2.5 0 0 1 4 0a2 2.5 0 0 1 4 0a2 2.5 0 0 1 4 0h3',
+  ),
+  meter('circuit-motor', 'M9.5 15V9l2.5 3.5L14.5 9v6', 'M10 14.5v-5l2 3 2-3v5', 'spin'),
+  i(
+    'circuit-pushbutton',
+    p('M2 15h3.5M18.5 15H22') + c(7, 15, 1.5) + c(17, 15, 1.5),
+    'M6 10h12M12 5v5',
+    'rise',
+    p('M3 15h3M18 15h3M7 10.5h10M12 6v4.5') + c(7, 15, 1.2) + c(17, 15, 1.2),
+  ),
+  i(
+    'circuit-resistor',
+    'M2 12h3M19 12h3',
+    'M5 12l1.5-4 2.2 8 2.2-8 2.2 8 2.2-8 2.2 8 1.5-4',
+    'trace',
+    'M3 12h3l1.5-3.5 2.5 7 2.5-7 2.5 7 2-3.5h4',
+  ),
+  i(
+    'circuit-switch-closed',
+    p('M2 12h3.5M18.5 12H22') + c(7, 12, 1.5) + c(17, 12, 1.5),
+    'M8.5 12h7',
+    'pulse',
+    p('M3 12h3M8.2 12h7.6M18 12h3') + c(7, 12, 1.2) + c(17, 12, 1.2),
+  ),
+  i(
+    'circuit-switch-open',
+    p('M2 12h3.5M18.5 12H22') + c(7, 12, 1.5) + c(17, 12, 1.5),
+    'M8.3 11.2L16.5 7',
+    'sway',
+    p('M3 12h3M8 11.3l7.5-3.8M18 12h3') + c(7, 12, 1.2) + c(17, 12, 1.2),
+  ),
+  meter('circuit-voltmeter', 'M9.5 9l2.5 6 2.5-6', 'M10 9.5l2 5 2-5'),
+];

@@ -9,7 +9,7 @@ import { scienceIcons } from './science.ts';
 import { natureIcons } from './nature.ts';
 import { homeFoodIcons } from './home-food.ts';
 import { panelIcons } from './atlas/panels.ts';
-import tablerRows from './folio/tabler.json' with { type: 'json' };
+import { nativeCategoryGroups } from './native/index.ts';
 
 export const categoryLabels: Record<string, string> = {
   animals:'Animals', buildings:'Buildings & home', communication:'Communication',
@@ -36,25 +36,13 @@ export const categoryGroups = {
   'Places & nature': 'navigation places transport rail geography nature animals outdoor weather wind space',
   'Everyday life': 'buildings food finance brands shopping health fitness sport games gamesTable science other',
 };
-const tabler = tablerRows as [string, string, string[]][];
-const sourceCategories: Record<string, string> = {
-  Animals:'animals nature', Arrows:'interface', Badges:'symbols', Buildings:'buildings',
-  Charts:'data', Communication:'communication', Computers:'devices', Currencies:'finance',
-  Database:'data development', Design:'design', Development:'development', Devices:'devices',
-  Document:'documents', 'E-commerce':'finance', Electrical:'devices', Food:'food', Games:'games',
-  Gender:'people symbols', Gestures:'people interface', Health:'health', Laundry:'buildings',
-  Logic:'science development', Map:'navigation', Math:'science', Media:'media', Mood:'people',
-  Nature:'nature', Photography:'photography media', Shapes:'design symbols', Sport:'sport',
-  Symbols:'symbols', System:'interface', Text:'text', Vehicles:'transport',
-  'Version control':'development', Weather:'weather nature', Zodiac:'symbols',
-};
 const defaults = new Map<string, string>();
 for (const [icons,id] of [[interfaceIcons,'interface'],[fileIcons,'documents'],[digitalIcons,'devices'],
   [weatherIcons,'weather'],[travelIcons,'transport'],[mediaIcons,'media'],[commerceIcons,'finance'],
-  [scienceIcons,'science'],[natureIcons,'nature'],[homeFoodIcons,'buildings'],[panelIcons,'interface devices']] as const) {
+  [scienceIcons,'science'],[natureIcons,'nature'],[homeFoodIcons,'buildings'],[panelIcons,'interface devices'],
+  ...nativeCategoryGroups] as const) {
   for (const {name} of icons) defaults.set(name,id);
 }
-for (const [group,name] of tabler) if (sourceCategories[group]) defaults.set(name,sourceCategories[group]);
 
 // Additional meanings are additive, not mutually exclusive. Use anchored families
 // where possible so e.g. a card reader isn't classified as a playing card.
