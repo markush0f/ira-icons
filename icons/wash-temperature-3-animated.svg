@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-wash-temperature-3-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30.1029%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="wash-temperature-3"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-wash-temperature-3-0 2.65s linear infinite; }
-            @keyframes ira-stroke-wash-temperature-3-1 { 0%, 30.1029% { stroke-dashoffset: 1; opacity: 0; } 30.5029% { opacity: 1; } 35.5036%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="wash-temperature-3"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-wash-temperature-3-1 2.65s linear infinite; }
-            @keyframes ira-stroke-wash-temperature-3-2 { 0%, 35.5036% { stroke-dashoffset: 1; opacity: 0; } 35.9036% { opacity: 1; } 39.3358%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="wash-temperature-3"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-wash-temperature-3-2 2.65s linear infinite; }
-            @keyframes ira-stroke-wash-temperature-3-3 { 0%, 39.3358% { stroke-dashoffset: 1; opacity: 0; } 39.7358% { opacity: 1; } 43.1679%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="wash-temperature-3"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-wash-temperature-3-3 2.65s linear infinite; }
-            @keyframes ira-stroke-wash-temperature-3-4 { 0%, 43.1679% { stroke-dashoffset: 1; opacity: 0; } 43.5679% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="wash-temperature-3"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-wash-temperature-3-4 2.65s linear infinite; }
+            @keyframes ira-stroke-wash-temperature-3-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 31.3312%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="wash-temperature-3"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-wash-temperature-3-0 2.4s linear infinite; }
+            @keyframes ira-stroke-wash-temperature-3-1 { 0%, 31.3312% { stroke-dashoffset: 1; opacity: 0; } 31.7312% { opacity: 1; } 39.9681%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="wash-temperature-3"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-wash-temperature-3-1 2.4s linear infinite; }
+            @keyframes ira-stroke-wash-temperature-3-2 { 0%, 39.9681% { stroke-dashoffset: 1; opacity: 0; } 40.3681% { opacity: 1; } 46.6454%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="wash-temperature-3"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-wash-temperature-3-2 2.4s linear infinite; }
+            @keyframes ira-stroke-wash-temperature-3-3 { 0%, 46.6454% { stroke-dashoffset: 1; opacity: 0; } 47.0454% { opacity: 1; } 53.3227%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="wash-temperature-3"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-wash-temperature-3-3 2.4s linear infinite; }
+            @keyframes ira-stroke-wash-temperature-3-4 { 0%, 53.3227% { stroke-dashoffset: 1; opacity: 0; } 53.7227% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="wash-temperature-3"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-wash-temperature-3-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="wash-temperature-3"><path data-ira-line="0" pathLength="1" d="M3 6L4.8 16.2A2 2 0 0 0 6.8 18L17.2 18A2 2 0 0 0 19.2 16.2L21 6"/><path data-ira-line="1" pathLength="1" d="M3.8 9.5C5.8 10.9 8 10.9 10 9.5S14 8.1 16 9.5S18.5 10.5 20.2 9.5"/><path data-ira-line="2" pathLength="1" d="M9 13.25A0.75 0.75 0 1 1 9 14.75A0.75 0.75 0 1 1 9 13.25z"/><path data-ira-line="3" pathLength="1" d="M12 13.25A0.75 0.75 0 1 1 12 14.75A0.75 0.75 0 1 1 12 13.25z"/><path data-ira-line="4" pathLength="1" d="M15 13.25A0.75 0.75 0 1 1 15 14.75A0.75 0.75 0 1 1 15 13.25z"/></g>

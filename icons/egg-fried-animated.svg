@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-egg-fried-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 33.4636%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="egg-fried"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-egg-fried-0 2.65s linear infinite; }
-            @keyframes ira-stroke-egg-fried-1 { 0%, 33.4636% { stroke-dashoffset: 1; opacity: 0; } 33.8636% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="egg-fried"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-egg-fried-1 2.65s linear infinite; }
+            @keyframes ira-stroke-egg-fried-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 39.8083%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="egg-fried"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-egg-fried-0 2.4s linear infinite; }
+            @keyframes ira-stroke-egg-fried-1 { 0%, 39.8083% { stroke-dashoffset: 1; opacity: 0; } 40.2083% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="egg-fried"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-egg-fried-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="egg-fried"><path data-ira-line="0" pathLength="1" d="M11 4C14.5 4 16.5 6 17.8 8.2C19.3 10.7 20.5 12.5 19.5 15.5C18.5 18.5 15.5 20 12 20C9 20 5.5 18.5 4.5 15.5C3.7 13 5.3 11 6.3 9C7.3 6.5 8 4 11 4z"/><path data-ira-line="1" pathLength="1" d="M12 9.8A3.2 3.2 0 1 1 12 16.200000000000003A3.2 3.2 0 1 1 12 9.800000000000002z"/></g>

@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-cylinder-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 17.314%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="cylinder"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-cylinder-0 2.65s linear infinite; }
-            @keyframes ira-stroke-cylinder-1 { 0%, 17.314% { stroke-dashoffset: 1; opacity: 0; } 17.714% { opacity: 1; } 38.343%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="cylinder"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-cylinder-1 2.65s linear infinite; }
-            @keyframes ira-stroke-cylinder-2 { 0%, 38.343% { stroke-dashoffset: 1; opacity: 0; } 38.743% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="cylinder"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-cylinder-2 2.65s linear infinite; }
+            @keyframes ira-stroke-cylinder-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 21.8058%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="cylinder"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-cylinder-0 2.4s linear infinite; }
+            @keyframes ira-stroke-cylinder-1 { 0%, 21.8058% { stroke-dashoffset: 1; opacity: 0; } 22.2058% { opacity: 1; } 47.0342%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="cylinder"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-cylinder-1 2.4s linear infinite; }
+            @keyframes ira-stroke-cylinder-2 { 0%, 47.0342% { stroke-dashoffset: 1; opacity: 0; } 47.4342% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="cylinder"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-cylinder-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="cylinder"><path data-ira-line="0" pathLength="1" d="M5 6.5A7 2.8 0 1 0 19 6.5A7 2.8 0 1 0 5 6.5z"/><path data-ira-line="1" pathLength="1" d="M5 6.5L5 17.5A7 2.8 0 0 0 19 17.5L19 6.5"/><path data-ira-line="2" pathLength="1" d="M5 12A7 2.8 0 0 0 19 12"/></g>

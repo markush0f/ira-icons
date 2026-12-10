@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-mood-nervous-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 38.2148%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="mood-nervous"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-mood-nervous-0 2.65s linear infinite; }
-            @keyframes ira-stroke-mood-nervous-1 { 0%, 38.2148% { stroke-dashoffset: 1; opacity: 0; } 38.4682% { opacity: 1; } 39.2285%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="mood-nervous"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-mood-nervous-1 2.65s linear infinite; }
-            @keyframes ira-stroke-mood-nervous-2 { 0%, 39.2285% { stroke-dashoffset: 1; opacity: 0; } 39.4819% { opacity: 1; } 40.2421%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="mood-nervous"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-mood-nervous-2 2.65s linear infinite; }
-            @keyframes ira-stroke-mood-nervous-3 { 0%, 40.2421% { stroke-dashoffset: 1; opacity: 0; } 40.6421% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="mood-nervous"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-mood-nervous-3 2.65s linear infinite; }
+            @keyframes ira-stroke-mood-nervous-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 41.7882%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="mood-nervous"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-mood-nervous-0 2.4s linear infinite; }
+            @keyframes ira-stroke-mood-nervous-1 { 0%, 41.7882% { stroke-dashoffset: 1; opacity: 0; } 42.1882% { opacity: 1; } 45.1963%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="mood-nervous"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-mood-nervous-1 2.4s linear infinite; }
+            @keyframes ira-stroke-mood-nervous-2 { 0%, 45.1963% { stroke-dashoffset: 1; opacity: 0; } 45.5963% { opacity: 1; } 48.6044%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="mood-nervous"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-mood-nervous-2 2.4s linear infinite; }
+            @keyframes ira-stroke-mood-nervous-3 { 0%, 48.6044% { stroke-dashoffset: 1; opacity: 0; } 49.0044% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="mood-nervous"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-mood-nervous-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="mood-nervous"><path data-ira-line="0" pathLength="1" d="M12 3A9 9 0 1 1 12 21A9 9 0 1 1 12 3z"/><path data-ira-line="1" pathLength="1" d="M9 10L9.01 10"/><path data-ira-line="2" pathLength="1" d="M15 10L15.01 10"/><path data-ira-line="3" pathLength="1" d="M8 15.5L9.6 14.3L11.2 15.5L12.799999999999999 14.3L14.399999999999999 15.5L15.999999999999998 14.3"/></g>

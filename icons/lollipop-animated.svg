@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-lollipop-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 29.2924%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="lollipop"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-lollipop-0 2.65s linear infinite; }
-            @keyframes ira-stroke-lollipop-1 { 0%, 29.2924% { stroke-dashoffset: 1; opacity: 0; } 29.6924% { opacity: 1; } 33.9545%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="lollipop"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-lollipop-1 2.65s linear infinite; }
-            @keyframes ira-stroke-lollipop-2 { 0%, 33.9545% { stroke-dashoffset: 1; opacity: 0; } 34.3545% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="lollipop"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-lollipop-2 2.65s linear infinite; }
+            @keyframes ira-stroke-lollipop-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 33.3862%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="lollipop"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-lollipop-0 2.4s linear infinite; }
+            @keyframes ira-stroke-lollipop-1 { 0%, 33.3862% { stroke-dashoffset: 1; opacity: 0; } 33.7862% { opacity: 1; } 41.7989%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="lollipop"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-lollipop-1 2.4s linear infinite; }
+            @keyframes ira-stroke-lollipop-2 { 0%, 41.7989% { stroke-dashoffset: 1; opacity: 0; } 42.1989% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="lollipop"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-lollipop-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="lollipop"><path data-ira-line="0" pathLength="1" d="M12 3A6 6 0 1 1 12 15A6 6 0 1 1 12 3z"/><path data-ira-line="1" pathLength="1" d="M12 15L12 21"/><path data-ira-line="2" pathLength="1" d="M12 9A1.5 1.5 0 1 1 13.5 10.5A3 3 0 0 1 10.5 7.5A4.2 4.2 0 0 1 14.5 5"/></g>

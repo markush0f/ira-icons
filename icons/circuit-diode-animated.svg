@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-circuit-diode-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 6.9003%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="circuit-diode"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-circuit-diode-0 2.65s linear infinite; }
-            @keyframes ira-stroke-circuit-diode-1 { 0%, 6.9003% { stroke-dashoffset: 1; opacity: 0; } 7.3003% { opacity: 1; } 13.8005%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="circuit-diode"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-circuit-diode-1 2.65s linear infinite; }
-            @keyframes ira-stroke-circuit-diode-2 { 0%, 13.8005% { stroke-dashoffset: 1; opacity: 0; } 14.2005% { opacity: 1; } 35.4995%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="circuit-diode"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-circuit-diode-2 2.65s linear infinite; }
-            @keyframes ira-stroke-circuit-diode-3 { 0%, 35.4995% { stroke-dashoffset: 1; opacity: 0; } 35.8995% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="circuit-diode"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-circuit-diode-3 2.65s linear infinite; }
+            @keyframes ira-stroke-circuit-diode-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 10.2946%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="circuit-diode"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-circuit-diode-0 2.4s linear infinite; }
+            @keyframes ira-stroke-circuit-diode-1 { 0%, 10.2946% { stroke-dashoffset: 1; opacity: 0; } 10.6946% { opacity: 1; } 20.5892%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="circuit-diode"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-circuit-diode-1 2.4s linear infinite; }
+            @keyframes ira-stroke-circuit-diode-2 { 0%, 20.5892% { stroke-dashoffset: 1; opacity: 0; } 20.9892% { opacity: 1; } 44.8994%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="circuit-diode"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-circuit-diode-2 2.4s linear infinite; }
+            @keyframes ira-stroke-circuit-diode-3 { 0%, 44.8994% { stroke-dashoffset: 1; opacity: 0; } 45.2994% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="circuit-diode"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-circuit-diode-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="circuit-diode"><path data-ira-line="0" pathLength="1" d="M2 12L8 12"/><path data-ira-line="1" pathLength="1" d="M16 12L22 12"/><path data-ira-line="2" pathLength="1" d="M8 7L16 12L8 17z"/><path data-ira-line="3" pathLength="1" d="M16 7L16 17"/></g>

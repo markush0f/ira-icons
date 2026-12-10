@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-music-exclamation-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 22.9086%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="music-exclamation"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-music-exclamation-0 2.65s linear infinite; }
-            @keyframes ira-stroke-music-exclamation-1 { 0%, 22.9086% { stroke-dashoffset: 1; opacity: 0; } 23.3086% { opacity: 1; } 30.523%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="music-exclamation"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-music-exclamation-1 2.65s linear infinite; }
-            @keyframes ira-stroke-music-exclamation-2 { 0%, 30.523% { stroke-dashoffset: 1; opacity: 0; } 30.923% { opacity: 1; } 42.8431%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="music-exclamation"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-music-exclamation-2 2.65s linear infinite; }
-            @keyframes ira-stroke-music-exclamation-3 { 0%, 42.8431% { stroke-dashoffset: 1; opacity: 0; } 43.2431% { opacity: 1; } 45.8235%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="music-exclamation"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-music-exclamation-3 2.65s linear infinite; }
-            @keyframes ira-stroke-music-exclamation-4 { 0%, 45.8235% { stroke-dashoffset: 1; opacity: 0; } 46.1176% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="music-exclamation"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-music-exclamation-4 2.65s linear infinite; }
+            @keyframes ira-stroke-music-exclamation-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 24.832%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="music-exclamation"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-music-exclamation-0 2.4s linear infinite; }
+            @keyframes ira-stroke-music-exclamation-1 { 0%, 24.832% { stroke-dashoffset: 1; opacity: 0; } 25.232% { opacity: 1; } 35.7023%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="music-exclamation"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-music-exclamation-1 2.4s linear infinite; }
+            @keyframes ira-stroke-music-exclamation-2 { 0%, 35.7023% { stroke-dashoffset: 1; opacity: 0; } 36.1023% { opacity: 1; } 51.2968%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="music-exclamation"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-music-exclamation-2 2.4s linear infinite; }
+            @keyframes ira-stroke-music-exclamation-3 { 0%, 51.2968% { stroke-dashoffset: 1; opacity: 0; } 51.6968% { opacity: 1; } 56.676%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="music-exclamation"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-music-exclamation-3 2.4s linear infinite; }
+            @keyframes ira-stroke-music-exclamation-4 { 0%, 56.676% { stroke-dashoffset: 1; opacity: 0; } 57.076% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="music-exclamation"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-music-exclamation-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="music-exclamation"><path data-ira-line="0" pathLength="1" d="M8.5 17.5L8.5 5.5L18 3.5L18 11"/><path data-ira-line="1" pathLength="1" d="M8.5 9L18 7"/><path data-ira-line="2" pathLength="1" d="M6 15A2.5 2.5 0 1 1 6 20A2.5 2.5 0 1 1 6 15z"/><path data-ira-line="3" pathLength="1" d="M18 14.5L18 18.3"/><path data-ira-line="4" pathLength="1" d="M18 20.8L18 21"/></g>

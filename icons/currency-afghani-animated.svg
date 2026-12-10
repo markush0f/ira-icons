@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-currency-afghani-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 35.7322%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-afghani"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-afghani-0 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-afghani-1 { 0%, 35.7322% { stroke-dashoffset: 1; opacity: 0; } 36.1322% { opacity: 1; } 41.7124%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-afghani"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-afghani-1 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-afghani-2 { 0%, 41.7124% { stroke-dashoffset: 1; opacity: 0; } 42.1124% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-afghani"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-afghani-2 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-afghani-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 39.9933%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-afghani"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-afghani-0 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-afghani-1 { 0%, 39.9933% { stroke-dashoffset: 1; opacity: 0; } 40.3933% { opacity: 1; } 50.458%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-afghani"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-afghani-1 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-afghani-2 { 0%, 50.458% { stroke-dashoffset: 1; opacity: 0; } 50.858% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-afghani"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-afghani-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="currency-afghani"><path data-ira-line="0" pathLength="1" d="M16 5L11 17A3.5 3.5 0 0 1 5 15C5 12.8 7 11.5 9.5 11.5L16 11.5"/><path data-ira-line="1" pathLength="1" d="M12.5 4.6A0.9 0.9 0 1 1 12.5 6.3999999999999995A0.9 0.9 0 1 1 12.5 4.6z"/><path data-ira-line="2" pathLength="1" d="M16 14L16 19"/></g>

@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-sign-east-parking-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 24.7474%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-east-parking"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-parking-0 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-east-parking-1 { 0%, 24.7474% { stroke-dashoffset: 1; opacity: 0; } 25.1474% { opacity: 1; } 31.8825%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-east-parking"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-parking-1 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-east-parking-2 { 0%, 31.8825% { stroke-dashoffset: 1; opacity: 0; } 32.2825% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-east-parking"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-parking-2 2.65s linear infinite; }
+            @keyframes ira-stroke-sign-east-parking-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 28.7847%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-east-parking"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-parking-0 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-east-parking-1 { 0%, 28.7847% { stroke-dashoffset: 1; opacity: 0; } 29.1847% { opacity: 1; } 40.1105%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-east-parking"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-parking-1 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-east-parking-2 { 0%, 40.1105% { stroke-dashoffset: 1; opacity: 0; } 40.5105% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-east-parking"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-parking-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="sign-east-parking"><path data-ira-line="0" pathLength="1" d="M3 4L16 4L21 10L16 16L3 16z"/><path data-ira-line="1" pathLength="1" d="M11 16L11 21L13 21L13 16"/><g transform="translate(10 10) scale(0.85)"><g stroke-width="1.55"><path data-ira-line="2" pathLength="1" d="M-2 5L-2 -5L1 -5A3 3 0 0 1 1 1L-2 1"/></g></g></g>

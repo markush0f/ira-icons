@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-message-rejected-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 37.4863%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-rejected"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-rejected-0 2.65s linear infinite; }
-            @keyframes ira-stroke-message-rejected-1 { 0%, 37.4863% { stroke-dashoffset: 1; opacity: 0; } 37.8863% { opacity: 1; } 42.2431%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-rejected"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-rejected-1 2.65s linear infinite; }
-            @keyframes ira-stroke-message-rejected-2 { 0%, 42.2431% { stroke-dashoffset: 1; opacity: 0; } 42.6431% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-rejected"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-message-rejected-2 2.65s linear infinite; }
+            @keyframes ira-stroke-message-rejected-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 42.0987%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-rejected"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-rejected-0 2.4s linear infinite; }
+            @keyframes ira-stroke-message-rejected-1 { 0%, 42.0987% { stroke-dashoffset: 1; opacity: 0; } 42.4987% { opacity: 1; } 51.0493%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-rejected"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-rejected-1 2.4s linear infinite; }
+            @keyframes ira-stroke-message-rejected-2 { 0%, 51.0493% { stroke-dashoffset: 1; opacity: 0; } 51.4493% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-rejected"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-message-rejected-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="message-rejected"><path data-ira-line="0" pathLength="1" d="M5 3L19 3Q21 3 21 5L21 15Q21 17 19 17L12 17L6 21L6 17L5 17Q3 17 3 15L3 5Q3 3 5 3z"/><g transform="translate(12 10) scale(1)"><path data-ira-line="1" pathLength="1" d="M-3 -3L3 3"/><path data-ira-line="2" pathLength="1" d="M3 -3L-3 3"/></g></g>

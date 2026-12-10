@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-steering-wheel-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 29.4268%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="steering-wheel"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-steering-wheel-0 2.65s linear infinite; }
-            @keyframes ira-stroke-steering-wheel-1 { 0%, 29.4268% { stroke-dashoffset: 1; opacity: 0; } 29.8268% { opacity: 1; } 36.62%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="steering-wheel"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-steering-wheel-1 2.65s linear infinite; }
-            @keyframes ira-stroke-steering-wheel-2 { 0%, 36.62% { stroke-dashoffset: 1; opacity: 0; } 37.02% { opacity: 1; } 40.1586%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="steering-wheel"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-steering-wheel-2 2.65s linear infinite; }
-            @keyframes ira-stroke-steering-wheel-3 { 0%, 40.1586% { stroke-dashoffset: 1; opacity: 0; } 40.5586% { opacity: 1; } 43.5793%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="steering-wheel"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-steering-wheel-3 2.65s linear infinite; }
-            @keyframes ira-stroke-steering-wheel-4 { 0%, 43.5793% { stroke-dashoffset: 1; opacity: 0; } 43.9793% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="steering-wheel"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-steering-wheel-4 2.65s linear infinite; }
+            @keyframes ira-stroke-steering-wheel-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30.7691%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="steering-wheel"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-steering-wheel-0 2.4s linear infinite; }
+            @keyframes ira-stroke-steering-wheel-1 { 0%, 30.7691% { stroke-dashoffset: 1; opacity: 0; } 31.1691% { opacity: 1; } 41.4658%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="steering-wheel"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-steering-wheel-1 2.4s linear infinite; }
+            @keyframes ira-stroke-steering-wheel-2 { 0%, 41.4658% { stroke-dashoffset: 1; opacity: 0; } 41.8658% { opacity: 1; } 47.749%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="steering-wheel"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-steering-wheel-2 2.4s linear infinite; }
+            @keyframes ira-stroke-steering-wheel-3 { 0%, 47.749% { stroke-dashoffset: 1; opacity: 0; } 48.149% { opacity: 1; } 53.8745%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="steering-wheel"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-steering-wheel-3 2.4s linear infinite; }
+            @keyframes ira-stroke-steering-wheel-4 { 0%, 53.8745% { stroke-dashoffset: 1; opacity: 0; } 54.2745% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="steering-wheel"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-steering-wheel-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="steering-wheel"><path data-ira-line="0" pathLength="1" d="M12 3A9 9 0 1 1 12 21A9 9 0 1 1 12 3z"/><path data-ira-line="1" pathLength="1" d="M12 9.8A2.2 2.2 0 1 1 12 14.200000000000001A2.2 2.2 0 1 1 12 9.8z"/><path data-ira-line="2" pathLength="1" d="M12 14.2L12 21"/><path data-ira-line="3" pathLength="1" d="M3.5 10L9.9 11.5"/><path data-ira-line="4" pathLength="1" d="M20.5 10L14.1 11.5"/></g>

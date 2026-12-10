@@ -3,8 +3,8 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-airplane-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="airplane"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-airplane-0 2.65s linear infinite; }
+            @keyframes ira-stroke-airplane-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="airplane"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-airplane-0 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="airplane"><g transform="translate(12 12) rotate(32) scale(.8) translate(-12 -12)"><path data-ira-line="0" pathLength="1" d="M12 2.5Q13.5 2.5 13.5 4.5L13.5 9.5L21 14.5L21 16.5L13.5 14L13.5 19L16 21L14 21L12 20L10 21L8 21L10.5 19L10.5 14.5L3 17L3 15L10.5 9.5L10.5 4.5Q10.5 2.5 12 2.5z"/></g></g>

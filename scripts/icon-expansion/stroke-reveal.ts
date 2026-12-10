@@ -43,13 +43,13 @@ function pathLengthEstimate(d: string) {
       cx = cmd.x; cy = cmd.y;
     }
   }
-  return Math.max(1.5, len);
+  return Math.max(2, len) ** 0.75;
 }
 
 function rectPerimeter(attrs: string) {
   const w = Number(attrs.match(/\bwidth="([^"]+)"/)?.[1] ?? 0);
   const h = Number(attrs.match(/\bheight="([^"]+)"/)?.[1] ?? 0);
-  return Math.max(1.5, 2 * (w + h));
+  return Math.max(2, 2 * (w + h)) ** 0.75;
 }
 
 export function renderStrokeReveal(name: string, body: string) {
@@ -79,14 +79,14 @@ export function renderStrokeReveal(name: string, body: string) {
   const totalLength = strokes.reduce((sum, stroke) => sum + stroke.length, 0);
   let cursor = 0;
   const rules = strokes.flatMap(({ id, filled, length }) => {
-    const start = round(47 * cursor / totalLength);
+    const start = round(60 * cursor / totalLength);
     cursor += length;
-    const end = round(47 * cursor / totalLength);
+    const end = round(60 * cursor / totalLength);
     const key = `ira-stroke-${name}-${id}`;
     const frames = `${start ? `0%, ${start}%` : '0%'} { stroke-dashoffset: 1; opacity: 0;${filled ? ' fill-opacity: 0;' : ''} } ${round(start + Math.min(.4,(end-start)/4))}% { opacity: 1; } ${filled ? `${round(end-Math.min(.4,(end-start)/4))}% { fill-opacity: 0; } ` : ''}${end}%, 88% { stroke-dashoffset: 0; opacity: 1;${filled ? ' fill-opacity: 1;' : ''} } 100% { stroke-dashoffset: 0; opacity: 0;${filled ? ' fill-opacity: 1;' : ''} }`;
     return [
       `        @keyframes ${key} { ${frames} }`,
-      `        ${scope} [data-ira-line="${id}"] { stroke-dasharray: 1 1; animation: ${key} 2.65s linear infinite; }`,
+      `        ${scope} [data-ira-line="${id}"] { stroke-dasharray: 1 1; animation: ${key} 2.4s linear infinite; }`,
     ];
   });
   return ['<!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->',

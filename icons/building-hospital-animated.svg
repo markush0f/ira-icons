@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-building-hospital-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 9.6769%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-hospital"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-building-hospital-0 2.65s linear infinite; }
-            @keyframes ira-stroke-building-hospital-1 { 0%, 9.6769% { stroke-dashoffset: 1; opacity: 0; } 10.0769% { opacity: 1; } 35.6342%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-hospital"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-building-hospital-1 2.65s linear infinite; }
-            @keyframes ira-stroke-building-hospital-2 { 0%, 35.6342% { stroke-dashoffset: 1; opacity: 0; } 36.0342% { opacity: 1; } 37.7846%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-hospital"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-building-hospital-2 2.65s linear infinite; }
-            @keyframes ira-stroke-building-hospital-3 { 0%, 37.7846% { stroke-dashoffset: 1; opacity: 0; } 38.1846% { opacity: 1; } 39.935%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-hospital"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-building-hospital-3 2.65s linear infinite; }
-            @keyframes ira-stroke-building-hospital-4 { 0%, 39.935% { stroke-dashoffset: 1; opacity: 0; } 40.335% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-hospital"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-building-hospital-4 2.65s linear infinite; }
+            @keyframes ira-stroke-building-hospital-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 13.2358%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-hospital"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-building-hospital-0 2.4s linear infinite; }
+            @keyframes ira-stroke-building-hospital-1 { 0%, 13.2358% { stroke-dashoffset: 1; opacity: 0; } 13.6358% { opacity: 1; } 40.9782%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-hospital"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-building-hospital-1 2.4s linear infinite; }
+            @keyframes ira-stroke-building-hospital-2 { 0%, 40.9782% { stroke-dashoffset: 1; opacity: 0; } 41.3782% { opacity: 1; } 45.2621%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-hospital"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-building-hospital-2 2.4s linear infinite; }
+            @keyframes ira-stroke-building-hospital-3 { 0%, 45.2621% { stroke-dashoffset: 1; opacity: 0; } 45.6621% { opacity: 1; } 49.546%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-hospital"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-building-hospital-3 2.4s linear infinite; }
+            @keyframes ira-stroke-building-hospital-4 { 0%, 49.546% { stroke-dashoffset: 1; opacity: 0; } 49.946% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-hospital"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-building-hospital-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="building-hospital"><path data-ira-line="0" pathLength="1" d="M3 21L21 21"/><path data-ira-line="1" pathLength="1" d="M5 21L5 5A2 2 0 0 1 7 3L17 3A2 2 0 0 1 19 5L19 21"/><path data-ira-line="2" pathLength="1" d="M10 9L14 9"/><path data-ira-line="3" pathLength="1" d="M12 7L12 11"/><path data-ira-line="4" pathLength="1" d="M10 21L10 17A1 1 0 0 1 11 16L13 16A1 1 0 0 1 14 17L14 21"/></g>

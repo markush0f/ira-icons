@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-phone-spark-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 37.0829%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="phone-spark"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-phone-spark-0 2.65s linear infinite; }
-            @keyframes ira-stroke-phone-spark-1 { 0%, 37.0829% { stroke-dashoffset: 1; opacity: 0; } 37.4829% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="phone-spark"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-phone-spark-1 2.65s linear infinite; }
+            @keyframes ira-stroke-phone-spark-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 43.7354%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="phone-spark"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-phone-spark-0 2.4s linear infinite; }
+            @keyframes ira-stroke-phone-spark-1 { 0%, 43.7354% { stroke-dashoffset: 1; opacity: 0; } 44.1354% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="phone-spark"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-phone-spark-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="phone-spark"><path data-ira-line="0" pathLength="1" d="M5 4L9 4L11 9L8.5 10.5A11 11 0 0 0 13.5 15.5L15 13L20 15L20 19A2 2 0 0 1 18 21A16 16 0 0 1 3 6A2 2 0 0 1 5 4z"/><path data-ira-line="1" pathLength="1" d="M18 3.5L18.8 5.7L21 6.5L18.8 7.3L18 9.5L17.2 7.3L15 6.5L17.2 5.7z"/></g>

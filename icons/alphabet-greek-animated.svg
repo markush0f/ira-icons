@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-alphabet-greek-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 22.9324%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="alphabet-greek"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-alphabet-greek-0 2.65s linear infinite; }
-            @keyframes ira-stroke-alphabet-greek-1 { 0%, 22.9324% { stroke-dashoffset: 1; opacity: 0; } 23.3324% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="alphabet-greek"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-alphabet-greek-1 2.65s linear infinite; }
+            @keyframes ira-stroke-alphabet-greek-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 29.4565%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="alphabet-greek"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-alphabet-greek-0 2.4s linear infinite; }
+            @keyframes ira-stroke-alphabet-greek-1 { 0%, 29.4565% { stroke-dashoffset: 1; opacity: 0; } 29.8565% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="alphabet-greek"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-alphabet-greek-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="alphabet-greek"><path data-ira-line="0" pathLength="1" d="M11.5 9.5C10.2 13.7 8.5 16 6.5 16C4.8 16 3.7 14.6 3.7 12.7C3.7 10.399999999999999 5.1 8.7 6.9 8.7C8.9 8.7 10.100000000000001 10.899999999999999 11.5 16"/><path data-ira-line="1" pathLength="1" d="M14.5 18L14.5 7.8A2.3 2.3 0 0 1 18.8 6.699999999999999C19.6 7.8999999999999995 19 9.7 17.5 10.2C19.5 10.6 20.3 12.2 19.7 13.799999999999999C19.099999999999998 15.299999999999999 17.599999999999998 16 16 15.499999999999998"/></g>

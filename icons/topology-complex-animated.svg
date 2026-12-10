@@ -3,28 +3,28 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-topology-complex-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 4.9951%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-0 2.65s linear infinite; }
-            @keyframes ira-stroke-topology-complex-1 { 0%, 4.9951% { stroke-dashoffset: 1; opacity: 0; } 5.3951% { opacity: 1; } 9.9902%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-1 2.65s linear infinite; }
-            @keyframes ira-stroke-topology-complex-2 { 0%, 9.9902% { stroke-dashoffset: 1; opacity: 0; } 10.3902% { opacity: 1; } 14.9852%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-2 2.65s linear infinite; }
-            @keyframes ira-stroke-topology-complex-3 { 0%, 14.9852% { stroke-dashoffset: 1; opacity: 0; } 15.3852% { opacity: 1; } 19.9803%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-3 2.65s linear infinite; }
-            @keyframes ira-stroke-topology-complex-4 { 0%, 19.9803% { stroke-dashoffset: 1; opacity: 0; } 20.3803% { opacity: 1; } 24.9754%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-4 2.65s linear infinite; }
-            @keyframes ira-stroke-topology-complex-5 { 0%, 24.9754% { stroke-dashoffset: 1; opacity: 0; } 25.3754% { opacity: 1; } 29.5687%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-5 2.65s linear infinite; }
-            @keyframes ira-stroke-topology-complex-6 { 0%, 29.5687% { stroke-dashoffset: 1; opacity: 0; } 29.9687% { opacity: 1; } 34.1619%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-6 2.65s linear infinite; }
-            @keyframes ira-stroke-topology-complex-7 { 0%, 34.1619% { stroke-dashoffset: 1; opacity: 0; } 34.5619% { opacity: 1; } 38.7552%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="7"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-7 2.65s linear infinite; }
-            @keyframes ira-stroke-topology-complex-8 { 0%, 38.7552% { stroke-dashoffset: 1; opacity: 0; } 39.1552% { opacity: 1; } 41.5035%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="8"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-8 2.65s linear infinite; }
-            @keyframes ira-stroke-topology-complex-9 { 0%, 41.5035% { stroke-dashoffset: 1; opacity: 0; } 41.9035% { opacity: 1; } 44.2517%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="9"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-9 2.65s linear infinite; }
-            @keyframes ira-stroke-topology-complex-10 { 0%, 44.2517% { stroke-dashoffset: 1; opacity: 0; } 44.6517% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="10"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-10 2.65s linear infinite; }
+            @keyframes ira-stroke-topology-complex-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 6.1642%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-0 2.4s linear infinite; }
+            @keyframes ira-stroke-topology-complex-1 { 0%, 6.1642% { stroke-dashoffset: 1; opacity: 0; } 6.5642% { opacity: 1; } 12.3284%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-1 2.4s linear infinite; }
+            @keyframes ira-stroke-topology-complex-2 { 0%, 12.3284% { stroke-dashoffset: 1; opacity: 0; } 12.7284% { opacity: 1; } 18.4926%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-2 2.4s linear infinite; }
+            @keyframes ira-stroke-topology-complex-3 { 0%, 18.4926% { stroke-dashoffset: 1; opacity: 0; } 18.8926% { opacity: 1; } 24.6568%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-3 2.4s linear infinite; }
+            @keyframes ira-stroke-topology-complex-4 { 0%, 24.6568% { stroke-dashoffset: 1; opacity: 0; } 25.0568% { opacity: 1; } 30.821%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-4 2.4s linear infinite; }
+            @keyframes ira-stroke-topology-complex-5 { 0%, 30.821% { stroke-dashoffset: 1; opacity: 0; } 31.221% { opacity: 1; } 36.6094%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-5 2.4s linear infinite; }
+            @keyframes ira-stroke-topology-complex-6 { 0%, 36.6094% { stroke-dashoffset: 1; opacity: 0; } 37.0094% { opacity: 1; } 42.3979%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-6 2.4s linear infinite; }
+            @keyframes ira-stroke-topology-complex-7 { 0%, 42.3979% { stroke-dashoffset: 1; opacity: 0; } 42.7979% { opacity: 1; } 48.1863%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="7"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-7 2.4s linear infinite; }
+            @keyframes ira-stroke-topology-complex-8 { 0%, 48.1863% { stroke-dashoffset: 1; opacity: 0; } 48.5863% { opacity: 1; } 52.1242%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="8"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-8 2.4s linear infinite; }
+            @keyframes ira-stroke-topology-complex-9 { 0%, 52.1242% { stroke-dashoffset: 1; opacity: 0; } 52.5242% { opacity: 1; } 56.0621%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="9"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-9 2.4s linear infinite; }
+            @keyframes ira-stroke-topology-complex-10 { 0%, 56.0621% { stroke-dashoffset: 1; opacity: 0; } 56.4621% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="topology-complex"] [data-ira-line="10"] { stroke-dasharray: 1 1; animation: ira-stroke-topology-complex-10 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="topology-complex"><path data-ira-line="0" pathLength="1" d="M12 10.2A1.8 1.8 0 1 1 12 13.799999999999999A1.8 1.8 0 1 1 12 10.2z"/><path data-ira-line="1" pathLength="1" d="M5 3.2A1.8 1.8 0 1 1 5 6.800000000000001A1.8 1.8 0 1 1 5 3.2000000000000006z"/><path data-ira-line="2" pathLength="1" d="M19 3.2A1.8 1.8 0 1 1 19 6.800000000000001A1.8 1.8 0 1 1 19 3.2000000000000006z"/><path data-ira-line="3" pathLength="1" d="M5 17.2A1.8 1.8 0 1 1 5 20.8A1.8 1.8 0 1 1 5 17.2z"/><path data-ira-line="4" pathLength="1" d="M19 17.2A1.8 1.8 0 1 1 19 20.8A1.8 1.8 0 1 1 19 17.2z"/><path data-ira-line="5" pathLength="1" d="M6.8 5L17.2 5"/><path data-ira-line="6" pathLength="1" d="M5 6.8L5 17.2"/><path data-ira-line="7" pathLength="1" d="M6.8 19L17.2 19"/><path data-ira-line="8" pathLength="1" d="M6.3 6.3L10.7 10.7"/><path data-ira-line="9" pathLength="1" d="M17.7 6.3L13.299999999999999 10.7"/><path data-ira-line="10" pathLength="1" d="M13.3 13.3L17.700000000000003 17.700000000000003"/></g>

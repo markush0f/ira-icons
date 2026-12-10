@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-campfire-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 24.8549%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="campfire"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-campfire-0 2.65s linear infinite; }
-            @keyframes ira-stroke-campfire-1 { 0%, 24.8549% { stroke-dashoffset: 1; opacity: 0; } 25.2549% { opacity: 1; } 35.9274%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="campfire"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-campfire-1 2.65s linear infinite; }
-            @keyframes ira-stroke-campfire-2 { 0%, 35.9274% { stroke-dashoffset: 1; opacity: 0; } 36.3274% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="campfire"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-campfire-2 2.65s linear infinite; }
+            @keyframes ira-stroke-campfire-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 28.7002%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="campfire"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-campfire-0 2.4s linear infinite; }
+            @keyframes ira-stroke-campfire-1 { 0%, 28.7002% { stroke-dashoffset: 1; opacity: 0; } 29.1002% { opacity: 1; } 44.3501%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="campfire"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-campfire-1 2.4s linear infinite; }
+            @keyframes ira-stroke-campfire-2 { 0%, 44.3501% { stroke-dashoffset: 1; opacity: 0; } 44.7501% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="campfire"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-campfire-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="campfire"><path data-ira-line="0" pathLength="1" d="M12 4.2C14.5 6.6 16.2 9.2 16.2 11.600000000000001A4.2 4.2 0 1 1 7.799999999999999 11.600000000000001C7.799999999999999 10.000000000000002 8.499999999999998 8.600000000000001 9.6 7.200000000000001C10 8.500000000000002 10.7 9.200000000000001 11.4 9.200000000000001C11.200000000000001 7.400000000000001 11.5 5.600000000000001 12 4.200000000000001z"/><path data-ira-line="1" pathLength="1" d="M4.5 20L19.5 16.2"/><path data-ira-line="2" pathLength="1" d="M4.5 16.2L19.5 20"/></g>

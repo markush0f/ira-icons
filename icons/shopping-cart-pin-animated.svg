@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-shopping-cart-pin-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 13.2359%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shopping-cart-pin"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-pin-0 2.65s linear infinite; }
-            @keyframes ira-stroke-shopping-cart-pin-1 { 0%, 13.2359% { stroke-dashoffset: 1; opacity: 0; } 13.6359% { opacity: 1; } 26.9546%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shopping-cart-pin"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-pin-1 2.65s linear infinite; }
-            @keyframes ira-stroke-shopping-cart-pin-2 { 0%, 26.9546% { stroke-dashoffset: 1; opacity: 0; } 27.3546% { opacity: 1; } 33.8359%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shopping-cart-pin"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-pin-2 2.65s linear infinite; }
-            @keyframes ira-stroke-shopping-cart-pin-3 { 0%, 33.8359% { stroke-dashoffset: 1; opacity: 0; } 34.2359% { opacity: 1; } 43.7887%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shopping-cart-pin"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-pin-3 2.65s linear infinite; }
-            @keyframes ira-stroke-shopping-cart-pin-4 { 0%, 43.7887% { stroke-dashoffset: 1; opacity: 0; } 44.1887% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shopping-cart-pin"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-pin-4 2.65s linear infinite; }
+            @keyframes ira-stroke-shopping-cart-pin-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.8199%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shopping-cart-pin"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-pin-0 2.4s linear infinite; }
+            @keyframes ira-stroke-shopping-cart-pin-1 { 0%, 15.8199% { stroke-dashoffset: 1; opacity: 0; } 16.2199% { opacity: 1; } 32.0706%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shopping-cart-pin"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-pin-1 2.4s linear infinite; }
+            @keyframes ira-stroke-shopping-cart-pin-2 { 0%, 32.0706% { stroke-dashoffset: 1; opacity: 0; } 32.4706% { opacity: 1; } 41.7566%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shopping-cart-pin"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-pin-2 2.4s linear infinite; }
+            @keyframes ira-stroke-shopping-cart-pin-3 { 0%, 41.7566% { stroke-dashoffset: 1; opacity: 0; } 42.1566% { opacity: 1; } 54.5311%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shopping-cart-pin"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-pin-3 2.4s linear infinite; }
+            @keyframes ira-stroke-shopping-cart-pin-4 { 0%, 54.5311% { stroke-dashoffset: 1; opacity: 0; } 54.9311% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shopping-cart-pin"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-pin-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="shopping-cart-pin"><path data-ira-line="0" pathLength="1" d="M3 4.5L5.2 4.5L7.4 15L12.600000000000001 15"/><path data-ira-line="1" pathLength="1" d="M5.8 7.5L20 7.5L19.1 12"/><path data-ira-line="2" pathLength="1" d="M7.8 17.7A1.5 1.5 0 1 1 7.8 20.7A1.5 1.5 0 1 1 7.8 17.7z"/><path data-ira-line="3" pathLength="1" d="M17.5 20.6L15.5 18A2.4 2.4 0 1 1 19.5 18z"/><path data-ira-line="4" pathLength="1" d="M17.5 15.8A0.7 0.7 0 1 1 17.5 17.2A0.7 0.7 0 1 1 17.5 15.799999999999999z"/></g>

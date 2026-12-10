@@ -4,9 +4,11 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             [data-ira-arrow-reveal="transition-right"] [data-ink] { stroke-dasharray: 1 1; }
-            @keyframes ira-arrow-transition-right-tip { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 19%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="transition-right"] [data-ink="tip"] { animation: ira-arrow-transition-right-tip 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-arrow-transition-right-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 36%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="transition-right"] [data-ink="shaft"] { animation: ira-arrow-transition-right-shaft 2.4s linear infinite; }
+            @keyframes ira-arrow-transition-right-tip { 0%, 36% { stroke-dashoffset: 1; opacity: 0; } 36.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="transition-right"] [data-ink="tip"] { animation: ira-arrow-transition-right-tip 2.4s linear infinite; }
         }
     </style>
-    <g data-ira-arrow-reveal="transition-right"><g transform="rotate(270 12 12)"><rect x="6" y="3" width="12" height="5" rx="2.5"/><rect x="6" y="16" width="12" height="5" rx="2.5"/></g><g transform="rotate(270 12 12)"><path data-ink="tip" pathLength="1" d="M12 8v8M9.5 13.5L12 16l2.5-2.5"/></g></g>
+    <g data-ira-arrow-reveal="transition-right"><g transform="rotate(270 12 12)"><rect x="6" y="3" width="12" height="5" rx="2.5"/><rect x="6" y="16" width="12" height="5" rx="2.5"/></g><g transform="rotate(270 12 12)"><path data-ink="shaft" pathLength="1" d="M12 8L12 16"/><path data-ink="tip" pathLength="1" d="M9.5 13.5L12 16L14.5 13.5"/></g></g>
 </svg>

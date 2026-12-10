@@ -4,11 +4,11 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             [data-ira-arrow-reveal="refresh-alert"] [data-ink] { stroke-dasharray: 1 1; }
-            @keyframes ira-arrow-refresh-alert-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="refresh-alert"] [data-ink="shaft"] { animation: ira-arrow-refresh-alert-shaft 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-arrow-refresh-alert-tip { 0%, 30% { stroke-dashoffset: 1; opacity: 0; } 30.4% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="refresh-alert"] [data-ink="tip"] { animation: ira-arrow-refresh-alert-tip 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-arrow-refresh-alert-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 36%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="refresh-alert"] [data-ink="shaft"] { animation: ira-arrow-refresh-alert-shaft 2.4s linear infinite; }
+            @keyframes ira-arrow-refresh-alert-tip { 0%, 36% { stroke-dashoffset: 1; opacity: 0; } 36.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="refresh-alert"] [data-ink="tip"] { animation: ira-arrow-refresh-alert-tip 2.4s linear infinite; }
         }
     </style>
-    <g data-ira-arrow-reveal="refresh-alert"><path data-ink="shaft" pathLength="1" d="M20 11a8 8 0 0 0-15-3M4 4v4h4M4 13a8 8 0 0 0 15 3M20 20v-4h-4"/><path data-ink="tip" pathLength="1" d="M12 8v4M12 15.5v.5"/></g>
+    <g data-ira-arrow-reveal="refresh-alert"><path data-ink="shaft" pathLength="1" d="M20 11A8 8 0 0 0 5 8"/><path data-ink="shaft" pathLength="1" d="M4 4L4 8L8 8"/><path data-ink="shaft" pathLength="1" d="M4 13A8 8 0 0 0 19 16"/><path data-ink="shaft" pathLength="1" d="M20 20L20 16L16 16"/><path data-ink="tip" pathLength="1" d="M12 8L12 12"/><path data-ink="tip" pathLength="1" d="M12 15.5L12 16"/></g>
 </svg>

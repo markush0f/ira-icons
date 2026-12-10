@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-math-pi-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 17.716%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-pi"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-math-pi-0 2.65s linear infinite; }
-            @keyframes ira-stroke-math-pi-1 { 0%, 17.716% { stroke-dashoffset: 1; opacity: 0; } 18.116% { opacity: 1; } 31.6357%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-pi"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-math-pi-1 2.65s linear infinite; }
-            @keyframes ira-stroke-math-pi-2 { 0%, 31.6357% { stroke-dashoffset: 1; opacity: 0; } 32.0357% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="math-pi"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-math-pi-2 2.65s linear infinite; }
+            @keyframes ira-stroke-math-pi-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 21.952%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-pi"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-math-pi-0 2.4s linear infinite; }
+            @keyframes ira-stroke-math-pi-1 { 0%, 21.952% { stroke-dashoffset: 1; opacity: 0; } 22.352% { opacity: 1; } 40.2719%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-pi"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-math-pi-1 2.4s linear infinite; }
+            @keyframes ira-stroke-math-pi-2 { 0%, 40.2719% { stroke-dashoffset: 1; opacity: 0; } 40.6719% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="math-pi"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-math-pi-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="math-pi"><path data-ira-line="0" pathLength="1" d="M5 7L19 7"/><path data-ira-line="1" pathLength="1" d="M9 7L9 18"/><path data-ira-line="2" pathLength="1" d="M15 7L15 16A2 2 0 0 0 17 18"/></g>

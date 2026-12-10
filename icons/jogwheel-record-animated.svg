@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-jogwheel-record-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 33.6783%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="jogwheel-record"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-jogwheel-record-0 2.65s linear infinite; }
-            @keyframes ira-stroke-jogwheel-record-1 { 0%, 33.6783% { stroke-dashoffset: 1; opacity: 0; } 34.0783% { opacity: 1; } 35.8861%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="jogwheel-record"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-jogwheel-record-1 2.65s linear infinite; }
-            @keyframes ira-stroke-jogwheel-record-2 { 0%, 35.8861% { stroke-dashoffset: 1; opacity: 0; } 36.2861% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="jogwheel-record"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-jogwheel-record-2 2.65s linear infinite; }
+            @keyframes ira-stroke-jogwheel-record-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 38.3398%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="jogwheel-record"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-jogwheel-record-0 2.4s linear infinite; }
+            @keyframes ira-stroke-jogwheel-record-1 { 0%, 38.3398% { stroke-dashoffset: 1; opacity: 0; } 38.7398% { opacity: 1; } 43.307%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="jogwheel-record"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-jogwheel-record-1 2.4s linear infinite; }
+            @keyframes ira-stroke-jogwheel-record-2 { 0%, 43.307% { stroke-dashoffset: 1; opacity: 0; } 43.707% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="jogwheel-record"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-jogwheel-record-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="jogwheel-record"><path data-ira-line="0" pathLength="1" d="M12 2A10 10 0 1 1 12 22A10 10 0 1 1 12 2z"/><path data-ira-line="1" pathLength="1" d="M10 4.8Q12 4.1 14 4.8"/><g transform="translate(12 12.5) scale(1)"><path data-ira-line="2" pathLength="1" d="M0 -3.3A3.3 3.3 0 1 1 0 3.3A3.3 3.3 0 1 1 0 -3.3z"/></g></g>

@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-screwdriver-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 24.0264%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="screwdriver"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-screwdriver-0 2.65s linear infinite; }
-            @keyframes ira-stroke-screwdriver-1 { 0%, 24.0264% { stroke-dashoffset: 1; opacity: 0; } 24.4264% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="screwdriver"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-screwdriver-1 2.65s linear infinite; }
+            @keyframes ira-stroke-screwdriver-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30.5041%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="screwdriver"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-screwdriver-0 2.4s linear infinite; }
+            @keyframes ira-stroke-screwdriver-1 { 0%, 30.5041% { stroke-dashoffset: 1; opacity: 0; } 30.9041% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="screwdriver"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-screwdriver-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="screwdriver"><path data-ira-line="0" pathLength="1" d="M13 11L9 15L5 21L3 19L9 15"/><path data-ira-line="1" pathLength="1" d="M12 9L17 3A2 2 0 0 1 20 6L15 12z"/></g>

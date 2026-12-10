@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-zodiac-libra-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 18.0729%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="zodiac-libra"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-libra-0 2.65s linear infinite; }
-            @keyframes ira-stroke-zodiac-libra-1 { 0%, 18.0729% { stroke-dashoffset: 1; opacity: 0; } 18.4729% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="zodiac-libra"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-libra-1 2.65s linear infinite; }
+            @keyframes ira-stroke-zodiac-libra-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 24.7626%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="zodiac-libra"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-libra-0 2.4s linear infinite; }
+            @keyframes ira-stroke-zodiac-libra-1 { 0%, 24.7626% { stroke-dashoffset: 1; opacity: 0; } 25.1626% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="zodiac-libra"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-zodiac-libra-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="zodiac-libra"><path data-ira-line="0" pathLength="1" d="M4 19L20 19"/><path data-ira-line="1" pathLength="1" d="M4 15L8.5 15A4 4 0 1 1 15.5 15L20 15"/></g>

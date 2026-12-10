@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-alert-hexagon-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 41.5281%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="alert-hexagon"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-alert-hexagon-0 2.65s linear infinite; }
-            @keyframes ira-stroke-alert-hexagon-1 { 0%, 41.5281% { stroke-dashoffset: 1; opacity: 0; } 41.9281% { opacity: 1; } 45.632%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="alert-hexagon"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-alert-hexagon-1 2.65s linear infinite; }
-            @keyframes ira-stroke-alert-hexagon-2 { 0%, 45.632% { stroke-dashoffset: 1; opacity: 0; } 45.974% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="alert-hexagon"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-alert-hexagon-2 2.65s linear infinite; }
+            @keyframes ira-stroke-alert-hexagon-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 47.1626%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="alert-hexagon"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-alert-hexagon-0 2.4s linear infinite; }
+            @keyframes ira-stroke-alert-hexagon-1 { 0%, 47.1626% { stroke-dashoffset: 1; opacity: 0; } 47.5626% { opacity: 1; } 55.4752%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="alert-hexagon"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-alert-hexagon-1 2.4s linear infinite; }
+            @keyframes ira-stroke-alert-hexagon-2 { 0%, 55.4752% { stroke-dashoffset: 1; opacity: 0; } 55.8752% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="alert-hexagon"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-alert-hexagon-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="alert-hexagon"><path data-ira-line="0" pathLength="1" d="M12 3L20 7.5L20 16.5L12 21L4 16.5L4 7.5z"/><path data-ira-line="1" pathLength="1" d="M12 8.5L12 13"/><path data-ira-line="2" pathLength="1" d="M12 16L12.01 16"/></g>

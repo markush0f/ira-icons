@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-sign-west-fuel-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 19.4736%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-fuel"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-fuel-0 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-fuel-1 { 0%, 19.4736% { stroke-dashoffset: 1; opacity: 0; } 19.8736% { opacity: 1; } 25.0882%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-fuel"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-fuel-1 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-fuel-2 { 0%, 25.0882% { stroke-dashoffset: 1; opacity: 0; } 25.4882% { opacity: 1; } 39.1247%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-fuel"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-fuel-2 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-fuel-3 { 0%, 39.1247% { stroke-dashoffset: 1; opacity: 0; } 39.5247% { opacity: 1; } 41.4642%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-fuel"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-fuel-3 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-fuel-4 { 0%, 41.4642% { stroke-dashoffset: 1; opacity: 0; } 41.8642% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-fuel"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-fuel-4 2.65s linear infinite; }
+            @keyframes ira-stroke-sign-west-fuel-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 21.6676%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-fuel"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-fuel-0 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-fuel-1 { 0%, 21.6676% { stroke-dashoffset: 1; opacity: 0; } 22.0676% { opacity: 1; } 30.193%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-fuel"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-fuel-1 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-fuel-2 { 0%, 30.193% { stroke-dashoffset: 1; opacity: 0; } 30.593% { opacity: 1; } 47.1431%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-fuel"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-fuel-2 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-fuel-3 { 0%, 47.1431% { stroke-dashoffset: 1; opacity: 0; } 47.5431% { opacity: 1; } 51.5644%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-fuel"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-fuel-3 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-fuel-4 { 0%, 51.5644% { stroke-dashoffset: 1; opacity: 0; } 51.9644% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-fuel"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-fuel-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="sign-west-fuel"><path data-ira-line="0" pathLength="1" d="M21 4L8 4L3 10L8 16L21 16z"/><path data-ira-line="1" pathLength="1" d="M11 16L11 21L13 21L13 16"/><g transform="translate(14 10) scale(0.85)"><g stroke-width="1.55"><rect data-ira-line="2" pathLength="1" x="-4" y="-5" width="5" height="10" rx="1"/><path data-ira-line="3" pathLength="1" d="M-4 -1L1 -1"/><path data-ira-line="4" pathLength="1" d="M1 0L2 0Q3 0 3 2T5 2L5 -3L3 -5"/></g></g></g>

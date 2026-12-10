@@ -3,20 +3,20 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-coin-bitcoin-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 27.9771%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-0 2.65s linear infinite; }
-            @keyframes ira-stroke-coin-bitcoin-1 { 0%, 27.9771% { stroke-dashoffset: 1; opacity: 0; } 28.3771% { opacity: 1; } 33.9178%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-1 2.65s linear infinite; }
-            @keyframes ira-stroke-coin-bitcoin-2 { 0%, 33.9178% { stroke-dashoffset: 1; opacity: 0; } 34.3178% { opacity: 1; } 43.9641%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-2 2.65s linear infinite; }
-            @keyframes ira-stroke-coin-bitcoin-3 { 0%, 43.9641% { stroke-dashoffset: 1; opacity: 0; } 44.1539% { opacity: 1; } 44.7231%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-3 2.65s linear infinite; }
-            @keyframes ira-stroke-coin-bitcoin-4 { 0%, 44.7231% { stroke-dashoffset: 1; opacity: 0; } 44.9128% { opacity: 1; } 45.482%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-4 2.65s linear infinite; }
-            @keyframes ira-stroke-coin-bitcoin-5 { 0%, 45.482% { stroke-dashoffset: 1; opacity: 0; } 45.6718% { opacity: 1; } 46.241%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-5 2.65s linear infinite; }
-            @keyframes ira-stroke-coin-bitcoin-6 { 0%, 46.241% { stroke-dashoffset: 1; opacity: 0; } 46.4308% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-6 2.65s linear infinite; }
+            @keyframes ira-stroke-coin-bitcoin-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 28.4569%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-0 2.4s linear infinite; }
+            @keyframes ira-stroke-coin-bitcoin-1 { 0%, 28.4569% { stroke-dashoffset: 1; opacity: 0; } 28.8569% { opacity: 1; } 37.3584%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-1 2.4s linear infinite; }
+            @keyframes ira-stroke-coin-bitcoin-2 { 0%, 37.3584% { stroke-dashoffset: 1; opacity: 0; } 37.7584% { opacity: 1; } 50.5589%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-2 2.4s linear infinite; }
+            @keyframes ira-stroke-coin-bitcoin-3 { 0%, 50.5589% { stroke-dashoffset: 1; opacity: 0; } 50.9589% { opacity: 1; } 52.9192%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-3 2.4s linear infinite; }
+            @keyframes ira-stroke-coin-bitcoin-4 { 0%, 52.9192% { stroke-dashoffset: 1; opacity: 0; } 53.3192% { opacity: 1; } 55.2794%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-4 2.4s linear infinite; }
+            @keyframes ira-stroke-coin-bitcoin-5 { 0%, 55.2794% { stroke-dashoffset: 1; opacity: 0; } 55.6794% { opacity: 1; } 57.6397%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-5 2.4s linear infinite; }
+            @keyframes ira-stroke-coin-bitcoin-6 { 0%, 57.6397% { stroke-dashoffset: 1; opacity: 0; } 58.0397% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="coin-bitcoin"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-coin-bitcoin-6 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="coin-bitcoin"><path data-ira-line="0" pathLength="1" d="M12 3.2A8.8 8.8 0 1 1 12 20.8A8.8 8.8 0 1 1 12 3.1999999999999993z"/><path data-ira-line="1" pathLength="1" d="M9.6 8.5L12.8 8.5A1.7 1.7 0 0 1 12.8 11.9L9.6 11.9"/><path data-ira-line="2" pathLength="1" d="M9.6 11.9L13.2 11.9A1.8 1.8 0 0 1 13.2 15.5L9.6 15.5L9.6 8.5"/><path data-ira-line="3" pathLength="1" d="M11 7L11 8.5"/><path data-ira-line="4" pathLength="1" d="M13 7L13 8.5"/><path data-ira-line="5" pathLength="1" d="M11 15.5L11 17"/><path data-ira-line="6" pathLength="1" d="M13 15.5L13 17"/></g>

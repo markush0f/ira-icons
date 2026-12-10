@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-gender-genderqueer-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30.0859%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-genderqueer"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderqueer-0 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-genderqueer-1 { 0%, 30.0859% { stroke-dashoffset: 1; opacity: 0; } 30.4859% { opacity: 1; } 35.8318%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-genderqueer"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderqueer-1 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-genderqueer-2 { 0%, 35.8318% { stroke-dashoffset: 1; opacity: 0; } 36.2318% { opacity: 1; } 41.4159%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-genderqueer"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderqueer-2 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-genderqueer-3 { 0%, 41.4159% { stroke-dashoffset: 1; opacity: 0; } 41.8159% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-genderqueer"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderqueer-3 2.65s linear infinite; }
+            @keyframes ira-stroke-gender-genderqueer-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 32.3545%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-genderqueer"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderqueer-0 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-genderqueer-1 { 0%, 32.3545% { stroke-dashoffset: 1; opacity: 0; } 32.7545% { opacity: 1; } 41.7018%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-genderqueer"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderqueer-1 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-genderqueer-2 { 0%, 41.7018% { stroke-dashoffset: 1; opacity: 0; } 42.1018% { opacity: 1; } 50.8509%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-genderqueer"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderqueer-2 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-genderqueer-3 { 0%, 50.8509% { stroke-dashoffset: 1; opacity: 0; } 51.2509% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-genderqueer"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderqueer-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="gender-genderqueer"><path data-ira-line="0" pathLength="1" d="M12 9A5 5 0 1 1 12 19A5 5 0 1 1 12 9z"/><path data-ira-line="1" pathLength="1" d="M12 9L12 3"/><path data-ira-line="2" pathLength="1" d="M9.5 4.5L14.5 7.5"/><path data-ira-line="3" pathLength="1" d="M14.5 4.5L9.5 7.5"/></g>

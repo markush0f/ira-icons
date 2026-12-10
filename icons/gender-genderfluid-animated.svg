@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-gender-genderfluid-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 27.4692%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-genderfluid"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderfluid-0 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-genderfluid-1 { 0%, 27.4692% { stroke-dashoffset: 1; opacity: 0; } 27.8692% { opacity: 1; } 31.841%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-genderfluid"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderfluid-1 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-genderfluid-2 { 0%, 31.841% { stroke-dashoffset: 1; opacity: 0; } 32.241% { opacity: 1; } 38.7107%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-genderfluid"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderfluid-2 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-genderfluid-3 { 0%, 38.7107% { stroke-dashoffset: 1; opacity: 0; } 39.1107% { opacity: 1; } 43.0826%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-genderfluid"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderfluid-3 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-genderfluid-4 { 0%, 43.0826% { stroke-dashoffset: 1; opacity: 0; } 43.4826% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-genderfluid"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderfluid-4 2.65s linear infinite; }
+            @keyframes ira-stroke-gender-genderfluid-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 28.7126%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-genderfluid"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderfluid-0 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-genderfluid-1 { 0%, 28.7126% { stroke-dashoffset: 1; opacity: 0; } 29.1126% { opacity: 1; } 35.9476%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-genderfluid"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderfluid-1 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-genderfluid-2 { 0%, 35.9476% { stroke-dashoffset: 1; opacity: 0; } 36.3476% { opacity: 1; } 46.1017%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-genderfluid"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderfluid-2 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-genderfluid-3 { 0%, 46.1017% { stroke-dashoffset: 1; opacity: 0; } 46.5017% { opacity: 1; } 53.3367%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-genderfluid"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderfluid-3 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-genderfluid-4 { 0%, 53.3367% { stroke-dashoffset: 1; opacity: 0; } 53.7367% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-genderfluid"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-genderfluid-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="gender-genderfluid"><path data-ira-line="0" pathLength="1" d="M12 7.5A4.5 4.5 0 1 1 12 16.5A4.5 4.5 0 1 1 12 7.5z"/><path data-ira-line="1" pathLength="1" d="M12 7.5L12 3"/><path data-ira-line="2" pathLength="1" d="M9.5 5.5L12 3L14.5 5.5"/><path data-ira-line="3" pathLength="1" d="M12 16.5L12 21"/><path data-ira-line="4" pathLength="1" d="M9 19C10 18 11 20 12 19S14 20 15 19"/></g>

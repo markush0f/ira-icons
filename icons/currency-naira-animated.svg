@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-currency-naira-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 27.5193%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-naira"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-naira-0 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-naira-1 { 0%, 27.5193% { stroke-dashoffset: 1; opacity: 0; } 27.9193% { opacity: 1; } 37.2597%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-naira"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-naira-1 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-naira-2 { 0%, 37.2597% { stroke-dashoffset: 1; opacity: 0; } 37.6597% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-naira"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-naira-2 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-naira-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 31.2864%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-naira"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-naira-0 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-naira-1 { 0%, 31.2864% { stroke-dashoffset: 1; opacity: 0; } 31.6864% { opacity: 1; } 45.6432%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-naira"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-naira-1 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-naira-2 { 0%, 45.6432% { stroke-dashoffset: 1; opacity: 0; } 46.0432% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-naira"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-naira-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="currency-naira"><path data-ira-line="0" pathLength="1" d="M7 19L7 5L17 19L17 5"/><path data-ira-line="1" pathLength="1" d="M4 10L20 10"/><path data-ira-line="2" pathLength="1" d="M4 14L20 14"/></g>

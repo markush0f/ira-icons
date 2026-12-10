@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-message-circle-minus-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 40.4766%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-circle-minus"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-minus-0 2.65s linear infinite; }
-            @keyframes ira-stroke-message-circle-minus-1 { 0%, 40.4766% { stroke-dashoffset: 1; opacity: 0; } 40.8766% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-circle-minus"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-minus-1 2.65s linear infinite; }
+            @keyframes ira-stroke-message-circle-minus-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 47.833%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-circle-minus"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-minus-0 2.4s linear infinite; }
+            @keyframes ira-stroke-message-circle-minus-1 { 0%, 47.833% { stroke-dashoffset: 1; opacity: 0; } 48.233% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-circle-minus"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-minus-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="message-circle-minus"><path data-ira-line="0" pathLength="1" d="M12.2 19.5A8 8 0 0 1 8.5 18.7L4 20L4.8 16.5A8 8 0 1 1 20 11.5"/><path data-ira-line="1" pathLength="1" d="M14.5 17.5L20.5 17.5"/></g>

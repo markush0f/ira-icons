@@ -9,8 +9,8 @@ test('a line chart traces its axes and its series from the first data point', as
   const svg = await icon('chart-line');
   assert.match(svg, /<path data-design-ink="line" pathLength="1" d="M3 4v16h18"\/><path data-design-ink="line" pathLength="1" d="M7 15l4-5 4 2 6-7"/);
   assert.match(svg, /ira-design-chart-line-line \{ 0% \{ stroke-dashoffset: 1;/);
-  assert.match(svg, /49%, 87% \{ stroke-dashoffset: 0;/);
-  assert.match(svg, /animation: ira-design-chart-line-line 2\.8s linear infinite;/);
+  assert.match(svg, /60%, 87% \{ stroke-dashoffset: 0;/);
+  assert.match(svg, /animation: ira-design-chart-line-line 2\.6s linear infinite;/);
   respectsMotion(svg);
 });
 
@@ -47,7 +47,7 @@ test('all database variants share the search reference drawing and hold timing',
     const svg = await icon(name);
     assert.ok(svg.includes(`data-ira-design-reveal="${name}"`), name);
     assert.ok(svg.includes(`animation: ira-design-${name}-line 2.4s linear infinite;`), name);
-    assert.match(svg, /49%, 87% \{ stroke-dashoffset: 0; opacity: 1; \}/);
+    assert.match(svg, /60%, 87% \{ stroke-dashoffset: 0; opacity: 1; \}/);
     assert.doesNotMatch(svg, /ira-exp-|transform: scale|clip-path/);
     const paths = [...svg.matchAll(/<path\b([^>]*)/g)];
     assert.ok(paths.length > 0, name);
@@ -62,7 +62,7 @@ test('table rows progressively accumulate from top to bottom', async () => {
   const svg = await icon('table');
   assert.match(svg, /data-design-ink="row-0" pathLength="1" d="M3 9H21"/);
   assert.match(svg, /data-design-ink="row-1" pathLength="1" d="M3 14\.5H21"/);
-  assert.match(svg, /ira-design-table-row-1 \{ 0%, 12% \{ stroke-dashoffset: 1;/);
+  assert.match(svg, /ira-design-table-row-1 \{ 0%, 15% \{ stroke-dashoffset: 1;/);
   assert.doesNotMatch(svg, /clip-path/);
   respectsMotion(svg);
 });

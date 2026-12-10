@@ -3,20 +3,20 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-ball-football-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 26.576%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-football"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-0 2.65s linear infinite; }
-            @keyframes ira-stroke-ball-football-1 { 0%, 26.576% { stroke-dashoffset: 1; opacity: 0; } 26.976% { opacity: 1; } 33.964%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-football"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-1 2.65s linear infinite; }
-            @keyframes ira-stroke-ball-football-2 { 0%, 33.964% { stroke-dashoffset: 1; opacity: 0; } 34.364% { opacity: 1; } 36.5488%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-football"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-2 2.65s linear infinite; }
-            @keyframes ira-stroke-ball-football-3 { 0%, 36.5488% { stroke-dashoffset: 1; opacity: 0; } 36.9488% { opacity: 1; } 39.1793%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-football"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-3 2.65s linear infinite; }
-            @keyframes ira-stroke-ball-football-4 { 0%, 39.1793% { stroke-dashoffset: 1; opacity: 0; } 39.5793% { opacity: 1; } 41.7744%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-football"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-4 2.65s linear infinite; }
-            @keyframes ira-stroke-ball-football-5 { 0%, 41.7744% { stroke-dashoffset: 1; opacity: 0; } 42.1744% { opacity: 1; } 44.3694%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-football"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-5 2.65s linear infinite; }
-            @keyframes ira-stroke-ball-football-6 { 0%, 44.3694% { stroke-dashoffset: 1; opacity: 0; } 44.7694% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="ball-football"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-6 2.65s linear infinite; }
+            @keyframes ira-stroke-ball-football-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 26.5568%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-football"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-0 2.4s linear infinite; }
+            @keyframes ira-stroke-ball-football-1 { 0%, 26.5568% { stroke-dashoffset: 1; opacity: 0; } 26.9568% { opacity: 1; } 36.724%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-football"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-1 2.4s linear infinite; }
+            @keyframes ira-stroke-ball-football-2 { 0%, 36.724% { stroke-dashoffset: 1; opacity: 0; } 37.124% { opacity: 1; } 41.3492%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-football"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-2 2.4s linear infinite; }
+            @keyframes ira-stroke-ball-football-3 { 0%, 41.3492% { stroke-dashoffset: 1; opacity: 0; } 41.7492% { opacity: 1; } 46.0357%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-football"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-3 2.4s linear infinite; }
+            @keyframes ira-stroke-ball-football-4 { 0%, 46.0357% { stroke-dashoffset: 1; opacity: 0; } 46.4357% { opacity: 1; } 50.6746%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-football"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-4 2.4s linear infinite; }
+            @keyframes ira-stroke-ball-football-5 { 0%, 50.6746% { stroke-dashoffset: 1; opacity: 0; } 51.0746% { opacity: 1; } 55.3136%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-football"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-5 2.4s linear infinite; }
+            @keyframes ira-stroke-ball-football-6 { 0%, 55.3136% { stroke-dashoffset: 1; opacity: 0; } 55.7136% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="ball-football"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-ball-football-6 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="ball-football"><path data-ira-line="0" pathLength="1" d="M12 3A9 9 0 1 1 12 21A9 9 0 1 1 12 3z"/><path data-ira-line="1" pathLength="1" d="M12 8.5L15.2 10.8L14 14.5L10 14.5L8.8 10.8z"/><path data-ira-line="2" pathLength="1" d="M12 8.5L12 3"/><path data-ira-line="3" pathLength="1" d="M15.2 10.8L20.5 9"/><path data-ira-line="4" pathLength="1" d="M14 14.5L17.2 19"/><path data-ira-line="5" pathLength="1" d="M10 14.5L6.8 19"/><path data-ira-line="6" pathLength="1" d="M8.8 10.8L3.5 9"/></g>

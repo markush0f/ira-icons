@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-message-pending-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 32.6569%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-pending"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-pending-0 2.65s linear infinite; }
-            @keyframes ira-stroke-message-pending-1 { 0%, 32.6569% { stroke-dashoffset: 1; opacity: 0; } 33.0569% { opacity: 1; } 44.9312%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-pending"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-pending-1 2.65s linear infinite; }
-            @keyframes ira-stroke-message-pending-2 { 0%, 44.9312% { stroke-dashoffset: 1; opacity: 0; } 45.3312% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-pending"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-message-pending-2 2.65s linear infinite; }
+            @keyframes ira-stroke-message-pending-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 37.3529%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-pending"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-pending-0 2.4s linear infinite; }
+            @keyframes ira-stroke-message-pending-1 { 0%, 37.3529% { stroke-dashoffset: 1; opacity: 0; } 37.7529% { opacity: 1; } 55.2834%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-pending"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-pending-1 2.4s linear infinite; }
+            @keyframes ira-stroke-message-pending-2 { 0%, 55.2834% { stroke-dashoffset: 1; opacity: 0; } 55.6834% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-pending"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-message-pending-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="message-pending"><path data-ira-line="0" pathLength="1" d="M5 3L19 3Q21 3 21 5L21 15Q21 17 19 17L12 17L6 21L6 17L5 17Q3 17 3 15L3 5Q3 3 5 3z"/><g transform="translate(12 10) scale(1)"><path data-ira-line="1" pathLength="1" d="M0 -4A4 4 0 1 1 0 4A4 4 0 1 1 0 -4z"/><path data-ira-line="2" pathLength="1" d="M0 -2L0 0L2 1"/></g></g>

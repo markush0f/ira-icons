@@ -4,9 +4,11 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             [data-ira-arrow-reveal="swipe-left"] [data-ink] { stroke-dasharray: 1 1; }
-            @keyframes ira-arrow-swipe-left-tip { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 19%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="swipe-left"] [data-ink="tip"] { animation: ira-arrow-swipe-left-tip 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-arrow-swipe-left-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 36%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="swipe-left"] [data-ink="shaft"] { animation: ira-arrow-swipe-left-shaft 2.4s linear infinite; }
+            @keyframes ira-arrow-swipe-left-tip { 0%, 36% { stroke-dashoffset: 1; opacity: 0; } 36.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="swipe-left"] [data-ink="tip"] { animation: ira-arrow-swipe-left-tip 2.4s linear infinite; }
         }
     </style>
-    <g data-ira-arrow-reveal="swipe-left"><circle cx="16" cy="12" r="4"/><path data-ink="tip" pathLength="1" d="M12 12H4M7 9l-3 3 3 3"/></g>
+    <g data-ira-arrow-reveal="swipe-left"><circle cx="16" cy="12" r="4"/><path data-ink="shaft" pathLength="1" d="M12 12L4 12"/><path data-ink="tip" pathLength="1" d="M7 9L4 12L7 15"/></g>
 </svg>

@@ -4,9 +4,11 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             [data-ira-arrow-reveal="step-out"] [data-ink] { stroke-dasharray: 1 1; }
-            @keyframes ira-arrow-step-out-tip { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 19%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="step-out"] [data-ink="tip"] { animation: ira-arrow-step-out-tip 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-arrow-step-out-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 36%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="step-out"] [data-ink="shaft"] { animation: ira-arrow-step-out-shaft 2.4s linear infinite; }
+            @keyframes ira-arrow-step-out-tip { 0%, 36% { stroke-dashoffset: 1; opacity: 0; } 36.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="step-out"] [data-ink="tip"] { animation: ira-arrow-step-out-tip 2.4s linear infinite; }
         }
     </style>
-    <g data-ira-arrow-reveal="step-out"><circle cx="12" cy="19" r="2"/><path data-ink="tip" pathLength="1" d="M12 14V4M8.5 7.5L12 4l3.5 3.5"/></g>
+    <g data-ira-arrow-reveal="step-out"><circle cx="12" cy="19" r="2"/><path data-ink="shaft" pathLength="1" d="M12 14L12 4"/><path data-ink="tip" pathLength="1" d="M8.5 7.5L12 4L15.5 7.5"/></g>
 </svg>

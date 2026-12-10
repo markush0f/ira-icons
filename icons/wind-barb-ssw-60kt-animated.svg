@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-wind-barb-ssw-60kt-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 14.5764%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="wind-barb-ssw-60kt"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-wind-barb-ssw-60kt-0 2.65s linear infinite; }
-            @keyframes ira-stroke-wind-barb-ssw-60kt-1 { 0%, 14.5764% { stroke-dashoffset: 1; opacity: 0; } 14.9764% { opacity: 1; } 26.4901%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="wind-barb-ssw-60kt"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-wind-barb-ssw-60kt-1 2.65s linear infinite; }
-            @keyframes ira-stroke-wind-barb-ssw-60kt-2 { 0%, 26.4901% { stroke-dashoffset: 1; opacity: 0; fill-opacity: 0; } 26.8901% { opacity: 1; } 40.1307% { fill-opacity: 0; } 40.5307%, 88% { stroke-dashoffset: 0; opacity: 1; fill-opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; fill-opacity: 1; } }
-            [data-ira-stroke-reveal="wind-barb-ssw-60kt"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-wind-barb-ssw-60kt-2 2.65s linear infinite; }
-            @keyframes ira-stroke-wind-barb-ssw-60kt-3 { 0%, 40.5307% { stroke-dashoffset: 1; opacity: 0; } 40.9307% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="wind-barb-ssw-60kt"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-wind-barb-ssw-60kt-3 2.65s linear infinite; }
+            @keyframes ira-stroke-wind-barb-ssw-60kt-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 17.7743%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="wind-barb-ssw-60kt"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-wind-barb-ssw-60kt-0 2.4s linear infinite; }
+            @keyframes ira-stroke-wind-barb-ssw-60kt-1 { 0%, 17.7743% { stroke-dashoffset: 1; opacity: 0; } 18.1743% { opacity: 1; } 33.0531%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="wind-barb-ssw-60kt"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-wind-barb-ssw-60kt-1 2.4s linear infinite; }
+            @keyframes ira-stroke-wind-barb-ssw-60kt-2 { 0%, 33.0531% { stroke-dashoffset: 1; opacity: 0; fill-opacity: 0; } 33.4531% { opacity: 1; } 49.9351% { fill-opacity: 0; } 50.3351%, 88% { stroke-dashoffset: 0; opacity: 1; fill-opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; fill-opacity: 1; } }
+            [data-ira-stroke-reveal="wind-barb-ssw-60kt"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-wind-barb-ssw-60kt-2 2.4s linear infinite; }
+            @keyframes ira-stroke-wind-barb-ssw-60kt-3 { 0%, 50.3351% { stroke-dashoffset: 1; opacity: 0; } 50.7351% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="wind-barb-ssw-60kt"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-wind-barb-ssw-60kt-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="wind-barb-ssw-60kt"><g transform="rotate(202.5 12 12)"><g stroke-width="1.5"><path data-ira-line="0" pathLength="1" d="M12 5.2L12 17.5"/><path data-ira-line="1" pathLength="1" d="M12 17.4A1.6 1.6 0 1 1 12 20.599999999999998A1.6 1.6 0 1 1 12 17.4z"/></g></g><g transform="rotate(202.5 12 12)"><g stroke-width="1.25"><path data-ira-line="2" pathLength="1" fill="currentColor" stroke-width=".8" d="M12 5.2l4.8 -1.6 -4.8 4.8z"/><path data-ira-line="3" pathLength="1" d="M12 9L16.8 6.4"/></g></g></g>

@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-octahedron-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 24.2121%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="octahedron"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-octahedron-0 2.65s linear infinite; }
-            @keyframes ira-stroke-octahedron-1 { 0%, 24.2121% { stroke-dashoffset: 1; opacity: 0; } 24.6121% { opacity: 1; } 34.9358%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="octahedron"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-octahedron-1 2.65s linear infinite; }
-            @keyframes ira-stroke-octahedron-2 { 0%, 34.9358% { stroke-dashoffset: 1; opacity: 0; } 35.3358% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="octahedron"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-octahedron-2 2.65s linear infinite; }
+            @keyframes ira-stroke-octahedron-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 28.0901%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="octahedron"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-octahedron-0 2.4s linear infinite; }
+            @keyframes ira-stroke-octahedron-1 { 0%, 28.0901% { stroke-dashoffset: 1; opacity: 0; } 28.4901% { opacity: 1; } 43.3408%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="octahedron"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-octahedron-1 2.4s linear infinite; }
+            @keyframes ira-stroke-octahedron-2 { 0%, 43.3408% { stroke-dashoffset: 1; opacity: 0; } 43.7408% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="octahedron"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-octahedron-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="octahedron"><path data-ira-line="0" pathLength="1" d="M12 3L20 12L12 21L4 12z"/><path data-ira-line="1" pathLength="1" d="M4 12L20 12"/><path data-ira-line="2" pathLength="1" d="M12 3L12 21"/></g>

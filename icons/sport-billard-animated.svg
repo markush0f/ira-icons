@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-sport-billard-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 27.1154%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sport-billard"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sport-billard-0 2.65s linear infinite; }
-            @keyframes ira-stroke-sport-billard-1 { 0%, 27.1154% { stroke-dashoffset: 1; opacity: 0; } 27.5154% { opacity: 1; } 39.1667%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sport-billard"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sport-billard-1 2.65s linear infinite; }
-            @keyframes ira-stroke-sport-billard-2 { 0%, 39.1667% { stroke-dashoffset: 1; opacity: 0; } 39.5667% { opacity: 1; } 42.7821%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sport-billard"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sport-billard-2 2.65s linear infinite; }
-            @keyframes ira-stroke-sport-billard-3 { 0%, 42.7821% { stroke-dashoffset: 1; opacity: 0; } 43.1821% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sport-billard"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-sport-billard-3 2.65s linear infinite; }
+            @keyframes ira-stroke-sport-billard-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 29.8111%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sport-billard"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sport-billard-0 2.4s linear infinite; }
+            @keyframes ira-stroke-sport-billard-1 { 0%, 29.8111% { stroke-dashoffset: 1; opacity: 0; } 30.2111% { opacity: 1; } 46.0382%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sport-billard"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sport-billard-1 2.4s linear infinite; }
+            @keyframes ira-stroke-sport-billard-2 { 0%, 46.0382% { stroke-dashoffset: 1; opacity: 0; } 46.4382% { opacity: 1; } 52.616%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sport-billard"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sport-billard-2 2.4s linear infinite; }
+            @keyframes ira-stroke-sport-billard-3 { 0%, 52.616% { stroke-dashoffset: 1; opacity: 0; } 53.016% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sport-billard"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-sport-billard-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="sport-billard"><path data-ira-line="0" pathLength="1" d="M12 3A9 9 0 1 1 12 21A9 9 0 1 1 12 3z"/><path data-ira-line="1" pathLength="1" d="M12 8A4 4 0 1 1 12 16A4 4 0 1 1 12 8z"/><path data-ira-line="2" pathLength="1" d="M12 9.4A1.2 1.2 0 1 1 12 11.8A1.2 1.2 0 1 1 12 9.4z"/><path data-ira-line="3" pathLength="1" d="M12 12A1.4 1.4 0 1 1 12 14.8A1.4 1.4 0 1 1 12 12z"/></g>

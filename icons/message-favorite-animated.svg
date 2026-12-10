@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-message-favorite-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 34.891%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-favorite"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-favorite-0 2.65s linear infinite; }
-            @keyframes ira-stroke-message-favorite-1 { 0%, 34.891% { stroke-dashoffset: 1; opacity: 0; } 35.291% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-favorite"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-favorite-1 2.65s linear infinite; }
+            @keyframes ira-stroke-message-favorite-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 41.3176%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-favorite"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-favorite-0 2.4s linear infinite; }
+            @keyframes ira-stroke-message-favorite-1 { 0%, 41.3176% { stroke-dashoffset: 1; opacity: 0; } 41.7176% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-favorite"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-favorite-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="message-favorite"><path data-ira-line="0" pathLength="1" d="M5 3L19 3Q21 3 21 5L21 15Q21 17 19 17L12 17L6 21L6 17L5 17Q3 17 3 15L3 5Q3 3 5 3z"/><g transform="translate(12 10) scale(1)"><path data-ira-line="1" pathLength="1" d="M0 4L-4 0C-6 -4 -2 -6 0 -3C2 -6 6 -4 4 0z"/></g></g>

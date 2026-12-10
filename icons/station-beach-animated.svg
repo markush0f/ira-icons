@@ -4,7 +4,7 @@
         @media (prefers-reduced-motion: no-preference) {
             @keyframes ira-design-station-beach-row-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 1% { opacity: 1; } 30%, 87% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
             [data-ira-design-reveal="station-beach"] [data-design-ink="row-0"] { stroke-dasharray: 1 1; animation: ira-design-station-beach-row-0 2.4s linear infinite; }
-            @keyframes ira-design-station-beach-row-2 { 0%, 24% { stroke-dashoffset: 1; opacity: 0; } 25% { opacity: 1; } 54%, 87% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            @keyframes ira-design-station-beach-row-2 { 0%, 30% { stroke-dashoffset: 1; opacity: 0; } 31% { opacity: 1; } 60%, 87% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
             [data-ira-design-reveal="station-beach"] [data-design-ink="row-2"] { stroke-dasharray: 1 1; animation: ira-design-station-beach-row-2 2.4s linear infinite; }
         }
     </style>

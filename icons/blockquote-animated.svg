@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-blockquote-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 13.7561%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="blockquote"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-blockquote-0 2.65s linear infinite; }
-            @keyframes ira-stroke-blockquote-1 { 0%, 13.7561% { stroke-dashoffset: 1; opacity: 0; } 14.1561% { opacity: 1; } 26.3659%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="blockquote"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-blockquote-1 2.65s linear infinite; }
-            @keyframes ira-stroke-blockquote-2 { 0%, 26.3659% { stroke-dashoffset: 1; opacity: 0; } 26.7659% { opacity: 1; } 38.9756%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="blockquote"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-blockquote-2 2.65s linear infinite; }
-            @keyframes ira-stroke-blockquote-3 { 0%, 38.9756% { stroke-dashoffset: 1; opacity: 0; } 39.3756% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="blockquote"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-blockquote-3 2.65s linear infinite; }
+            @keyframes ira-stroke-blockquote-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 16.9437%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="blockquote"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-blockquote-0 2.4s linear infinite; }
+            @keyframes ira-stroke-blockquote-1 { 0%, 16.9437% { stroke-dashoffset: 1; opacity: 0; } 17.3437% { opacity: 1; } 32.8171%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="blockquote"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-blockquote-1 2.4s linear infinite; }
+            @keyframes ira-stroke-blockquote-2 { 0%, 32.8171% { stroke-dashoffset: 1; opacity: 0; } 33.2171% { opacity: 1; } 48.6904%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="blockquote"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-blockquote-2 2.4s linear infinite; }
+            @keyframes ira-stroke-blockquote-3 { 0%, 48.6904% { stroke-dashoffset: 1; opacity: 0; } 49.0904% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="blockquote"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-blockquote-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="blockquote"><path data-ira-line="0" pathLength="1" d="M4 6L4 18"/><path data-ira-line="1" pathLength="1" d="M9 7L20 7"/><path data-ira-line="2" pathLength="1" d="M9 12L20 12"/><path data-ira-line="3" pathLength="1" d="M9 17L16 17"/></g>

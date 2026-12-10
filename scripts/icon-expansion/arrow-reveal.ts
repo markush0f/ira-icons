@@ -1,5 +1,6 @@
 import { g, p } from './geometry.ts';
 import { categoriesFor } from './categories.ts';
+import { splitStrokes } from './stroke-reveal.ts';
 
 type Ink = { d: string; phase: 'tip' | 'shaft' | 'branch'; reverse?: boolean };
 // Custom head paths below are stored vertex-first; play them from the rear.
@@ -55,16 +56,23 @@ export const manualArrowReveals = ['arrow-left', 'arrow-right', 'chevron-up', 'c
 export function arrowRevealFor(name: string, geometry?: string) {
   if (Object.hasOwn(own, name)) return own[name];
   if (!geometry || !categoriesFor(name).includes('arrows')) return undefined;
-  const paths = [...geometry.matchAll(/<path d="([^"]+)"\s*\/>/g)].map(([, d]) => d);
-  if (!paths.length) return undefined;
-  const ink: Ink[] = paths.length === 1
-    ? [{ d: paths[0], phase: 'tip' }]
-    : [...paths.slice(0, -1).map(d => ({ d, phase: 'shaft' as const, reverse: true })), { d: paths.at(-1)!, phase: 'tip' }];
-  let idx = 0;
-  const markup = geometry.replace(/<path d="([^"]+)"\s*\/>/g, (_, d: string) => {
-    const step = ink[idx++];
-    const rev = step.phase === 'tip' ? Boolean(step.reverse) : !step.reverse;
-    return `<path data-ink="${step.phase}${rev ? '-back' : ''}" pathLength="1" d="${d}"/>`;
+  const groups = [...geometry.matchAll(/<path d="([^"]+)"\s*\/>/g)].map(([, d]) => splitStrokes(d));
+  const totalPaths = groups.reduce((sum, parts) => sum + parts.length, 0);
+  if (!totalPaths) return undefined;
+  const ink: Ink[] = [];
+  let groupIndex = 0;
+  const markup = geometry.replace(/<path d="([^"]+)"\s*\/>/g, () => {
+    const parts = groups[groupIndex++];
+    const singleGroup = groups.length === 1;
+    return parts.map((d, partIndex) => {
+      const isTip = singleGroup
+        ? (parts.length === 1 || partIndex === parts.length - 1)
+        : groupIndex === groups.length;
+      const step: Ink = isTip ? { d, phase: 'tip' } : { d, phase: 'shaft', reverse: true };
+      ink.push(step);
+      const rev = step.phase === 'tip' ? Boolean(step.reverse) : !step.reverse;
+      return `<path data-ink="${step.phase}${rev ? '-back' : ''}" pathLength="1" d="${d}"/>`;
+    }).join('');
   });
   return pose(ink, [], undefined, markup);
 }
@@ -73,7 +81,7 @@ export function renderArrowReveal(name: string, { ink, fixed, transform, markup 
   if (!ink.length || [...ink.map(({ d }) => d), ...(fixed ?? [])].some(d => !d)) throw Error(`Missing arrow geometry: ${name}`);
   const selector = `[data-ira-arrow-reveal="${name}"]`;
   const has = (phase: Ink['phase']) => ink.some(step => step.phase === phase);
-  const phases = { branch: [0, 15], shaft: has('branch') ? [15, 33] : [0, 30], tip: has('shaft') ? (has('branch') ? [33, 50] : [30, 47]) : [0, 19] };
+  const phases = { branch: [0, 18], shaft: has('branch') ? [18, 40] : [0, 36], tip: has('shaft') ? (has('branch') ? [40, 60] : [36, 60]) : [0, 28] };
   // The route definitions run from the head back to their origins. Reverse
   // their playback while keeping the arrowhead arms aimed at the vertex.
   const playback = ink.map(step => ({ ...step, reverse: step.phase === 'tip' ? Boolean(step.reverse) : !step.reverse }));
@@ -84,7 +92,7 @@ export function renderArrowReveal(name: string, { ink, fixed, transform, markup 
     const hidden = `${reverse ? '-' : ''}1`;
     return [
       `        @keyframes ${key} { ${start ? `0%, ${start}%` : '0%'} { stroke-dashoffset: ${hidden}; opacity: 0; } ${start + .4}% { opacity: 1; } ${finish}%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }`,
-      `        ${selector} [data-ink="${part}"] { animation: ${key} 2.65s cubic-bezier(.25,.65,.35,1) infinite; }`,
+      `        ${selector} [data-ink="${part}"] { animation: ${key} 2.4s linear infinite; }`,
     ];
   }));
   const reference = fixed?.length ? `<g data-reference="">${fixed.map(item => item.startsWith('<') ? item : p(item)).join('')}</g>` : '';
@@ -92,7 +100,7 @@ export function renderArrowReveal(name: string, { ink, fixed, transform, markup 
     const key = `ira-arrow-${name}-reference`;
     rules.push(
       `        @keyframes ${key} { 0%, 8% { opacity: 0; } 24%, 88% { opacity: 1; } 100% { opacity: 0; } }`,
-      `        ${selector} [data-reference] { animation: ${key} 2.65s ease-out infinite; }`,
+      `        ${selector} [data-reference] { animation: ${key} 2.4s ease-out infinite; }`,
     );
   }
   const drawing = markup ?? (reference + playback.map(({ d, phase, reverse }) => `<path data-ink="${phase}${reverse ? '-back' : ''}" pathLength="1" d="${d}"/>`).join(''));

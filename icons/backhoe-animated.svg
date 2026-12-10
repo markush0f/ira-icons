@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-backhoe-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 18.2183%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="backhoe"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-backhoe-0 2.65s linear infinite; }
-            @keyframes ira-stroke-backhoe-1 { 0%, 18.2183% { stroke-dashoffset: 1; opacity: 0; } 18.6183% { opacity: 1; } 30.0989%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="backhoe"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-backhoe-1 2.65s linear infinite; }
-            @keyframes ira-stroke-backhoe-2 { 0%, 30.0989% { stroke-dashoffset: 1; opacity: 0; } 30.4989% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="backhoe"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-backhoe-2 2.65s linear infinite; }
+            @keyframes ira-stroke-backhoe-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 22.4639%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="backhoe"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-backhoe-0 2.4s linear infinite; }
+            @keyframes ira-stroke-backhoe-1 { 0%, 22.4639% { stroke-dashoffset: 1; opacity: 0; } 22.8639% { opacity: 1; } 38.7656%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="backhoe"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-backhoe-1 2.4s linear infinite; }
+            @keyframes ira-stroke-backhoe-2 { 0%, 38.7656% { stroke-dashoffset: 1; opacity: 0; } 39.1656% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="backhoe"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-backhoe-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="backhoe"><path data-ira-line="0" pathLength="1" d="M4 17A2 2 0 0 1 6 15L13 15A2 2 0 0 1 13 19L6 19A2 2 0 0 1 4 17z"/><path data-ira-line="1" pathLength="1" d="M6 15L6 9L11 9L13 15"/><path data-ira-line="2" pathLength="1" d="M12 11L16 6L19.5 9.5L18.5 13L21 14.5L18.5 17L16.5 14.5"/></g>

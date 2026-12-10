@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-chess-rook-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 16.137%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="chess-rook"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-chess-rook-0 2.65s linear infinite; }
-            @keyframes ira-stroke-chess-rook-1 { 0%, 16.137% { stroke-dashoffset: 1; opacity: 0; } 16.537% { opacity: 1; } 30.3258%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="chess-rook"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-chess-rook-1 2.65s linear infinite; }
-            @keyframes ira-stroke-chess-rook-2 { 0%, 30.3258% { stroke-dashoffset: 1; opacity: 0; } 30.7258% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="chess-rook"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-chess-rook-2 2.65s linear infinite; }
+            @keyframes ira-stroke-chess-rook-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 20.4577%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="chess-rook"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-chess-rook-0 2.4s linear infinite; }
+            @keyframes ira-stroke-chess-rook-1 { 0%, 20.4577% { stroke-dashoffset: 1; opacity: 0; } 20.8577% { opacity: 1; } 39.0336%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="chess-rook"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-chess-rook-1 2.4s linear infinite; }
+            @keyframes ira-stroke-chess-rook-2 { 0%, 39.0336% { stroke-dashoffset: 1; opacity: 0; } 39.4336% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="chess-rook"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-chess-rook-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="chess-rook"><path data-ira-line="0" pathLength="1" d="M6 20L18 20L17 17L7 17z"/><path data-ira-line="1" pathLength="1" d="M8 17L9 9L15 9L16 17"/><path data-ira-line="2" pathLength="1" d="M7 9L7 5L9.5 5L9.5 7L11 7L11 5L13 5L13 7L14.5 7L14.5 5L17 5L17 9z"/></g>

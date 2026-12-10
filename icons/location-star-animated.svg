@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-location-star-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30.5974%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="location-star"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-location-star-0 2.65s linear infinite; }
-            @keyframes ira-stroke-location-star-1 { 0%, 30.5974% { stroke-dashoffset: 1; opacity: 0; } 30.9974% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="location-star"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-location-star-1 2.65s linear infinite; }
+            @keyframes ira-stroke-location-star-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 36.889%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="location-star"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-location-star-0 2.4s linear infinite; }
+            @keyframes ira-stroke-location-star-1 { 0%, 36.889% { stroke-dashoffset: 1; opacity: 0; } 37.289% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="location-star"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-location-star-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="location-star"><path data-ira-line="0" pathLength="1" d="M20.2 3.8L14.6 18.6L11.6 12.400000000000002L5.3999999999999995 9.400000000000002L20.2 3.8z"/><path data-ira-line="1" pathLength="1" d="M18.5 14.6L19.6 16.8L22 17.1L20.3 18.8L20.7 21.2L18.5 20.099999999999998L16.3 21.2L16.7 18.8L15 17.1L17.4 16.8L18.5 14.600000000000001z"/></g>

@@ -4,11 +4,11 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             [data-ira-arrow-reveal="arrow-curve-right"] [data-ink] { stroke-dasharray: 1 1; }
-            @keyframes ira-arrow-arrow-curve-right-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="arrow-curve-right"] [data-ink="shaft"] { animation: ira-arrow-arrow-curve-right-shaft 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-arrow-arrow-curve-right-tip { 0%, 30% { stroke-dashoffset: 1; opacity: 0; } 30.4% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="arrow-curve-right"] [data-ink="tip"] { animation: ira-arrow-arrow-curve-right-tip 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-arrow-arrow-curve-right-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 36%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="arrow-curve-right"] [data-ink="shaft"] { animation: ira-arrow-arrow-curve-right-shaft 2.4s linear infinite; }
+            @keyframes ira-arrow-arrow-curve-right-tip { 0%, 36% { stroke-dashoffset: 1; opacity: 0; } 36.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="arrow-curve-right"] [data-ink="tip"] { animation: ira-arrow-arrow-curve-right-tip 2.4s linear infinite; }
         }
     </style>
-    <g data-ira-arrow-reveal="arrow-curve-right"><path data-ink="shaft" pathLength="1" d="M10 20v-4a6 6 0 0 1 6-6h2"/><path data-ink="tip" pathLength="1" d="M15 7l3 3-3 3"/></g>
+    <g data-ira-arrow-reveal="arrow-curve-right"><path data-ink="shaft" pathLength="1" d="M10 20L10 16A6 6 0 0 1 16 10L18 10"/><path data-ink="tip" pathLength="1" d="M15 7L18 10L15 13"/></g>
 </svg>

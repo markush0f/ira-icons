@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-microphone-2-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 21.3948%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="microphone-2"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-microphone-2-0 2.65s linear infinite; }
-            @keyframes ira-stroke-microphone-2-1 { 0%, 21.3948% { stroke-dashoffset: 1; opacity: 0; } 21.7948% { opacity: 1; } 40.9806%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="microphone-2"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-microphone-2-1 2.65s linear infinite; }
-            @keyframes ira-stroke-microphone-2-2 { 0%, 40.9806% { stroke-dashoffset: 1; opacity: 0; } 41.3806% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="microphone-2"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-microphone-2-2 2.65s linear infinite; }
+            @keyframes ira-stroke-microphone-2-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 25.8375%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="microphone-2"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-microphone-2-0 2.4s linear infinite; }
+            @keyframes ira-stroke-microphone-2-1 { 0%, 25.8375% { stroke-dashoffset: 1; opacity: 0; } 26.2375% { opacity: 1; } 50.0187%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="microphone-2"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-microphone-2-1 2.4s linear infinite; }
+            @keyframes ira-stroke-microphone-2-2 { 0%, 50.0187% { stroke-dashoffset: 1; opacity: 0; } 50.4187% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="microphone-2"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-microphone-2-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="microphone-2"><path data-ira-line="0" pathLength="1" d="M14.5 4.5A4 4 0 1 1 14.5 12.5A4 4 0 1 1 14.5 4.5z"/><path data-ira-line="1" pathLength="1" d="M11.6 11.4L5.5 18.5A1.5 1.5 0 0 0 7.6 20.6L14.7 14.500000000000002"/><path data-ira-line="2" pathLength="1" d="M12 6L17 11"/></g>

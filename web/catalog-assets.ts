@@ -35,6 +35,7 @@ export const svgCatalog: Plugin = {
       try {
         const data = readFileSync(new URL(path,root));
         res.setHeader('Content-Type', path.endsWith('.svg')?'image/svg+xml':'text/plain; charset=utf-8');
+        res.setHeader('Cache-Control', 'no-store');
         res.end(data);
       } catch (err) { if(err instanceof Error && 'code' in err && err.code==='ENOENT')return next(); next(err); }
     });

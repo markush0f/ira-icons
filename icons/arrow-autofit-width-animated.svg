@@ -4,11 +4,11 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             [data-ira-arrow-reveal="arrow-autofit-width"] [data-ink] { stroke-dasharray: 1 1; }
-            @keyframes ira-arrow-arrow-autofit-width-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="arrow-autofit-width"] [data-ink="shaft"] { animation: ira-arrow-arrow-autofit-width-shaft 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-arrow-arrow-autofit-width-tip { 0%, 30% { stroke-dashoffset: 1; opacity: 0; } 30.4% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="arrow-autofit-width"] [data-ink="tip"] { animation: ira-arrow-arrow-autofit-width-tip 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-arrow-arrow-autofit-width-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 36%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="arrow-autofit-width"] [data-ink="shaft"] { animation: ira-arrow-arrow-autofit-width-shaft 2.4s linear infinite; }
+            @keyframes ira-arrow-arrow-autofit-width-tip { 0%, 36% { stroke-dashoffset: 1; opacity: 0; } 36.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="arrow-autofit-width"] [data-ink="tip"] { animation: ira-arrow-arrow-autofit-width-tip 2.4s linear infinite; }
         }
     </style>
-    <g data-ira-arrow-reveal="arrow-autofit-width"><path data-ink="shaft" pathLength="1" d="M4 12V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6"/><path data-ink="tip" pathLength="1" d="M4 18h16M7 15l-3 3 3 3M17 15l3 3-3 3"/></g>
+    <g data-ira-arrow-reveal="arrow-autofit-width"><path data-ink="shaft" pathLength="1" d="M4 12L4 6A2 2 0 0 1 6 4L18 4A2 2 0 0 1 20 6L20 12"/><path data-ink="tip" pathLength="1" d="M4 18L20 18"/><path data-ink="tip" pathLength="1" d="M7 15L4 18L7 21"/><path data-ink="tip" pathLength="1" d="M17 15L20 18L17 21"/></g>
 </svg>

@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-hand-little-finger-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 4.0156%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="hand-little-finger"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-hand-little-finger-0 2.65s linear infinite; }
-            @keyframes ira-stroke-hand-little-finger-1 { 0%, 4.0156% { stroke-dashoffset: 1; opacity: 0; } 4.4156% { opacity: 1; } 7.7321%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="hand-little-finger"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-hand-little-finger-1 2.65s linear infinite; }
-            @keyframes ira-stroke-hand-little-finger-2 { 0%, 7.7321% { stroke-dashoffset: 1; opacity: 0; } 8.1321% { opacity: 1; } 11.1494%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="hand-little-finger"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-hand-little-finger-2 2.65s linear infinite; }
-            @keyframes ira-stroke-hand-little-finger-3 { 0%, 11.1494% { stroke-dashoffset: 1; opacity: 0; } 11.5494% { opacity: 1; } 36.4038%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="hand-little-finger"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-hand-little-finger-3 2.65s linear infinite; }
-            @keyframes ira-stroke-hand-little-finger-4 { 0%, 36.4038% { stroke-dashoffset: 1; opacity: 0; } 36.8038% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="hand-little-finger"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-hand-little-finger-4 2.65s linear infinite; }
+            @keyframes ira-stroke-hand-little-finger-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 6.7633%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="hand-little-finger"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-hand-little-finger-0 2.4s linear infinite; }
+            @keyframes ira-stroke-hand-little-finger-1 { 0%, 6.7633% { stroke-dashoffset: 1; opacity: 0; } 7.1633% { opacity: 1; } 13.1452%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="hand-little-finger"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-hand-little-finger-1 2.4s linear infinite; }
+            @keyframes ira-stroke-hand-little-finger-2 { 0%, 13.1452% { stroke-dashoffset: 1; opacity: 0; } 13.5452% { opacity: 1; } 19.1378%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="hand-little-finger"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-hand-little-finger-2 2.4s linear infinite; }
+            @keyframes ira-stroke-hand-little-finger-3 { 0%, 19.1378% { stroke-dashoffset: 1; opacity: 0; } 19.5378% { opacity: 1; } 45.9974%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="hand-little-finger"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-hand-little-finger-3 2.4s linear infinite; }
+            @keyframes ira-stroke-hand-little-finger-4 { 0%, 45.9974% { stroke-dashoffset: 1; opacity: 0; } 46.3974% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="hand-little-finger"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-hand-little-finger-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="hand-little-finger"><path data-ira-line="0" pathLength="1" d="M8 12L8 11A1.5 1.5 0 0 1 11 11L11 12"/><path data-ira-line="1" pathLength="1" d="M11 10.5A1.5 1.5 0 0 1 14 10.5L14 12"/><path data-ira-line="2" pathLength="1" d="M14 11A1.5 1.5 0 0 1 17 11L17 12"/><path data-ira-line="3" pathLength="1" d="M17 5.5A1.5 1.5 0 0 1 20 5.5L20 16A5 5 0 0 1 15 21L11.5 21A5.5 5.5 0 0 1 6.7 18.2L4.7 14.5A1.5 1.5 0 0 1 7.1 12.8L8 14"/><path data-ira-line="4" pathLength="1" d="M17 12L17 5.5A1.5 1.5 0 0 1 20 5.5L20 12"/></g>

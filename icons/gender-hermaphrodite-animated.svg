@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-gender-hermaphrodite-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 27.9012%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-hermaphrodite"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-hermaphrodite-0 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-hermaphrodite-1 { 0%, 27.9012% { stroke-dashoffset: 1; opacity: 0; } 28.3012% { opacity: 1; } 37.6254%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-hermaphrodite"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-hermaphrodite-1 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-hermaphrodite-2 { 0%, 37.6254% { stroke-dashoffset: 1; opacity: 0; } 38.0254% { opacity: 1; } 42.066%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-hermaphrodite"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-hermaphrodite-2 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-hermaphrodite-3 { 0%, 42.066% { stroke-dashoffset: 1; opacity: 0; } 42.466% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-hermaphrodite"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-hermaphrodite-3 2.65s linear infinite; }
+            @keyframes ira-stroke-gender-hermaphrodite-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30.3294%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-hermaphrodite"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-hermaphrodite-0 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-hermaphrodite-1 { 0%, 30.3294% { stroke-dashoffset: 1; opacity: 0; } 30.7294% { opacity: 1; } 44.0868%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-hermaphrodite"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-hermaphrodite-1 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-hermaphrodite-2 { 0%, 44.0868% { stroke-dashoffset: 1; opacity: 0; } 44.4868% { opacity: 1; } 51.7292%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-hermaphrodite"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-hermaphrodite-2 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-hermaphrodite-3 { 0%, 51.7292% { stroke-dashoffset: 1; opacity: 0; } 52.1292% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-hermaphrodite"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-hermaphrodite-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="gender-hermaphrodite"><path data-ira-line="0" pathLength="1" d="M12 7.5A4.5 4.5 0 1 1 12 16.5A4.5 4.5 0 1 1 12 7.5z"/><path data-ira-line="1" pathLength="1" d="M8 4.5A4.5 4.5 0 0 0 16 4.5"/><path data-ira-line="2" pathLength="1" d="M12 16.5L12 21"/><path data-ira-line="3" pathLength="1" d="M9.5 19L14.5 19"/></g>

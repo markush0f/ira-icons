@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-sign-west-orchard-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.1193%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-orchard"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-orchard-0 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-orchard-1 { 0%, 23.1193% { stroke-dashoffset: 1; opacity: 0; } 23.5193% { opacity: 1; } 29.7851%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-orchard"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-orchard-1 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-orchard-2 { 0%, 29.7851% { stroke-dashoffset: 1; opacity: 0; } 30.1851% { opacity: 1; } 42.0007%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-orchard"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-orchard-2 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-orchard-3 { 0%, 42.0007% { stroke-dashoffset: 1; opacity: 0; } 42.4007% { opacity: 1; } 43.6671%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-orchard"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-orchard-3 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-orchard-4 { 0%, 43.6671% { stroke-dashoffset: 1; opacity: 0; } 44.0671% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-orchard"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-orchard-4 2.65s linear infinite; }
+            @keyframes ira-stroke-sign-west-orchard-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 25.1439%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-orchard"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-orchard-0 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-orchard-1 { 0%, 25.1439% { stroke-dashoffset: 1; opacity: 0; } 25.5439% { opacity: 1; } 35.0371%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-orchard"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-orchard-1 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-orchard-2 { 0%, 35.0371% { stroke-dashoffset: 1; opacity: 0; } 35.4371% { opacity: 1; } 50.6197%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-orchard"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-orchard-2 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-orchard-3 { 0%, 50.6197% { stroke-dashoffset: 1; opacity: 0; } 51.0197% { opacity: 1; } 54.1175%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-orchard"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-orchard-3 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-orchard-4 { 0%, 54.1175% { stroke-dashoffset: 1; opacity: 0; } 54.5175% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-orchard"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-orchard-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="sign-west-orchard"><path data-ira-line="0" pathLength="1" d="M21 4L8 4L3 10L8 16L21 16z"/><path data-ira-line="1" pathLength="1" d="M11 16L11 21L13 21L13 16"/><g transform="translate(14 10) scale(0.85)"><g stroke-width="1.55"><path data-ira-line="2" pathLength="1" d="M0 -5.5A3.5 3.5 0 1 1 0 1.5A3.5 3.5 0 1 1 0 -5.5z"/><path data-ira-line="3" pathLength="1" d="M0 2L0 5"/><path data-ira-line="4" pathLength="1" d="M-3 5L3 5"/></g></g></g>

@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-dial-6-00-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 37.8652%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="dial-6-00"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-dial-6-00-0 2.65s linear infinite; }
-            @keyframes ira-stroke-dial-6-00-1 { 0%, 37.8652% { stroke-dashoffset: 1; opacity: 0; } 38.1031% { opacity: 1; } 38.8167%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="dial-6-00"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-dial-6-00-1 2.65s linear infinite; }
-            @keyframes ira-stroke-dial-6-00-2 { 0%, 38.8167% { stroke-dashoffset: 1; opacity: 0; } 39.0546% { opacity: 1; } 39.7683%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="dial-6-00"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-dial-6-00-2 2.65s linear infinite; }
-            @keyframes ira-stroke-dial-6-00-3 { 0%, 39.7683% { stroke-dashoffset: 1; opacity: 0; } 40.1683% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="dial-6-00"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-dial-6-00-3 2.65s linear infinite; }
+            @keyframes ira-stroke-dial-6-00-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 41.5072%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="dial-6-00"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-dial-6-00-0 2.4s linear infinite; }
+            @keyframes ira-stroke-dial-6-00-1 { 0%, 41.5072% { stroke-dashoffset: 1; opacity: 0; } 41.9072% { opacity: 1; } 44.7578%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="dial-6-00"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-dial-6-00-1 2.4s linear infinite; }
+            @keyframes ira-stroke-dial-6-00-2 { 0%, 44.7578% { stroke-dashoffset: 1; opacity: 0; } 45.1578% { opacity: 1; } 48.0085%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="dial-6-00"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-dial-6-00-2 2.4s linear infinite; }
+            @keyframes ira-stroke-dial-6-00-3 { 0%, 48.0085% { stroke-dashoffset: 1; opacity: 0; } 48.4085% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="dial-6-00"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-dial-6-00-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="dial-6-00"><path data-ira-line="0" pathLength="1" d="M12 2.5A9.5 9.5 0 1 1 12 21.5A9.5 9.5 0 1 1 12 2.5z"/><path data-ira-line="1" pathLength="1" d="M4 12L4.5 12"/><path data-ira-line="2" pathLength="1" d="M19.5 12L20 12"/><path data-ira-line="3" pathLength="1" d="M12 16.4L12 12L12 5"/></g>

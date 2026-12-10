@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-yen-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30.1148%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="yen"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-yen-0 2.65s linear infinite; }
-            @keyframes ira-stroke-yen-1 { 0%, 30.1148% { stroke-dashoffset: 1; opacity: 0; } 30.5148% { opacity: 1; } 36.6153%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="yen"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-yen-1 2.65s linear infinite; }
-            @keyframes ira-stroke-yen-2 { 0%, 36.6153% { stroke-dashoffset: 1; opacity: 0; } 37.0153% { opacity: 1; } 39.5444%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="yen"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-yen-2 2.65s linear infinite; }
-            @keyframes ira-stroke-yen-3 { 0%, 39.5444% { stroke-dashoffset: 1; opacity: 0; } 39.9444% { opacity: 1; } 43.2722%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="yen"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-yen-3 2.65s linear infinite; }
-            @keyframes ira-stroke-yen-4 { 0%, 43.2722% { stroke-dashoffset: 1; opacity: 0; } 43.6722% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="yen"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-yen-4 2.65s linear infinite; }
+            @keyframes ira-stroke-yen-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 31.4427%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="yen"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-yen-0 2.4s linear infinite; }
+            @keyframes ira-stroke-yen-1 { 0%, 31.4427% { stroke-dashoffset: 1; opacity: 0; } 31.8427% { opacity: 1; } 41.4001%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="yen"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-yen-1 2.4s linear infinite; }
+            @keyframes ira-stroke-yen-2 { 0%, 41.4001% { stroke-dashoffset: 1; opacity: 0; } 41.8001% { opacity: 1; } 46.8763%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="yen"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-yen-2 2.4s linear infinite; }
+            @keyframes ira-stroke-yen-3 { 0%, 46.8763% { stroke-dashoffset: 1; opacity: 0; } 47.2763% { opacity: 1; } 53.4381%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="yen"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-yen-3 2.4s linear infinite; }
+            @keyframes ira-stroke-yen-4 { 0%, 53.4381% { stroke-dashoffset: 1; opacity: 0; } 53.8381% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="yen"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-yen-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="yen"><path data-ira-line="0" pathLength="1" d="M12 3A9 9 0 1 1 12 21A9 9 0 1 1 12 3z"/><path data-ira-line="1" pathLength="1" d="M8.5 7.5L12 12.5L15.5 7.5"/><path data-ira-line="2" pathLength="1" d="M12 12.5L12 18"/><path data-ira-line="3" pathLength="1" d="M8.5 13L15.5 13"/><path data-ira-line="4" pathLength="1" d="M8.5 16L15.5 16"/></g>

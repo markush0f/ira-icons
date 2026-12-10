@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-paper-bag-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 31.4225%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="paper-bag"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-paper-bag-0 2.65s linear infinite; }
-            @keyframes ira-stroke-paper-bag-1 { 0%, 31.4225% { stroke-dashoffset: 1; opacity: 0; } 31.8225% { opacity: 1; } 42.1884%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="paper-bag"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-paper-bag-1 2.65s linear infinite; }
-            @keyframes ira-stroke-paper-bag-2 { 0%, 42.1884% { stroke-dashoffset: 1; opacity: 0; } 42.5884% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="paper-bag"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-paper-bag-2 2.65s linear infinite; }
+            @keyframes ira-stroke-paper-bag-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 35.4482%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="paper-bag"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-paper-bag-0 2.4s linear infinite; }
+            @keyframes ira-stroke-paper-bag-1 { 0%, 35.4482% { stroke-dashoffset: 1; opacity: 0; } 35.8482% { opacity: 1; } 51.3227%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="paper-bag"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-paper-bag-1 2.4s linear infinite; }
+            @keyframes ira-stroke-paper-bag-2 { 0%, 51.3227% { stroke-dashoffset: 1; opacity: 0; } 51.7227% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="paper-bag"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-paper-bag-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="paper-bag"><path data-ira-line="0" pathLength="1" d="M6 8L18 8L19 20A1 1 0 0 1 18 21L6 21A1 1 0 0 1 5 20z"/><path data-ira-line="1" pathLength="1" d="M9 8L9 6A3 3 0 0 1 15 6L15 8"/><path data-ira-line="2" pathLength="1" d="M9 12.5L15 12.5"/></g>

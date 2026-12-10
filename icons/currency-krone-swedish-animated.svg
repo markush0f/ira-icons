@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-currency-krone-swedish-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.2394%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-krone-swedish"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-krone-swedish-0 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-krone-swedish-1 { 0%, 15.2394% { stroke-dashoffset: 1; opacity: 0; } 15.6394% { opacity: 1; } 33.0927%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-krone-swedish"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-krone-swedish-1 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-krone-swedish-2 { 0%, 33.0927% { stroke-dashoffset: 1; opacity: 0; } 33.4927% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-krone-swedish"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-krone-swedish-2 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-krone-swedish-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 19.6094%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-krone-swedish"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-krone-swedish-0 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-krone-swedish-1 { 0%, 19.6094% { stroke-dashoffset: 1; opacity: 0; } 20.0094% { opacity: 1; } 41.6908%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-krone-swedish"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-krone-swedish-1 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-krone-swedish-2 { 0%, 41.6908% { stroke-dashoffset: 1; opacity: 0; } 42.0908% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-krone-swedish"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-krone-swedish-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="currency-krone-swedish"><path data-ira-line="0" pathLength="1" d="M5 5L5 19"/><path data-ira-line="1" pathLength="1" d="M11.5 9L5 14L11.5 19"/><path data-ira-line="2" pathLength="1" d="M15 19L15 12A3 3 0 0 1 19.5 10"/></g>

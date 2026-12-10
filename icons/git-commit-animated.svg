@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-git-commit-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 28.7177%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="git-commit"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-git-commit-0 2.65s linear infinite; }
-            @keyframes ira-stroke-git-commit-1 { 0%, 28.7177% { stroke-dashoffset: 1; opacity: 0; } 29.1177% { opacity: 1; } 37.8589%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="git-commit"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-git-commit-1 2.65s linear infinite; }
-            @keyframes ira-stroke-git-commit-2 { 0%, 37.8589% { stroke-dashoffset: 1; opacity: 0; } 38.2589% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="git-commit"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-git-commit-2 2.65s linear infinite; }
+            @keyframes ira-stroke-git-commit-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 32.4754%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="git-commit"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-git-commit-0 2.4s linear infinite; }
+            @keyframes ira-stroke-git-commit-1 { 0%, 32.4754% { stroke-dashoffset: 1; opacity: 0; } 32.8754% { opacity: 1; } 46.2377%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="git-commit"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-git-commit-1 2.4s linear infinite; }
+            @keyframes ira-stroke-git-commit-2 { 0%, 46.2377% { stroke-dashoffset: 1; opacity: 0; } 46.6377% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="git-commit"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-git-commit-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="git-commit"><path data-ira-line="0" pathLength="1" d="M12 9A3 3 0 1 1 12 15A3 3 0 1 1 12 9z"/><path data-ira-line="1" pathLength="1" d="M3 12L9 12"/><path data-ira-line="2" pathLength="1" d="M15 12L21 12"/></g>

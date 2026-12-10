@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-michelin-star-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 37.1983%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="michelin-star"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-michelin-star-0 2.65s linear infinite; }
-            @keyframes ira-stroke-michelin-star-1 { 0%, 37.1983% { stroke-dashoffset: 1; opacity: 0; } 37.5983% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="michelin-star"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-michelin-star-1 2.65s linear infinite; }
+            @keyframes ira-stroke-michelin-star-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 43.8668%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="michelin-star"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-michelin-star-0 2.4s linear infinite; }
+            @keyframes ira-stroke-michelin-star-1 { 0%, 43.8668% { stroke-dashoffset: 1; opacity: 0; } 44.2668% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="michelin-star"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-michelin-star-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="michelin-star"><path data-ira-line="0" pathLength="1" d="M12 3A2.2 2.2 0 0 1 14.1 5.8A2.2 2.2 0 0 1 17.8 8A2.2 2.2 0 0 1 17.8 12A2.2 2.2 0 0 1 14.100000000000001 14.2A2.2 2.2 0 0 1 9.900000000000002 14.2A2.2 2.2 0 0 1 6.2 12A2.2 2.2 0 0 1 6.2 8A2.2 2.2 0 0 1 9.9 5.8A2.2 2.2 0 0 1 12 3z"/><path data-ira-line="1" pathLength="1" d="M12 8A2 2 0 1 1 12 12A2 2 0 1 1 12 8z"/></g>

@@ -4,11 +4,11 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             [data-ira-arrow-reveal="arrow-rotary-straight"] [data-ink] { stroke-dasharray: 1 1; }
-            @keyframes ira-arrow-arrow-rotary-straight-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="arrow-rotary-straight"] [data-ink="shaft"] { animation: ira-arrow-arrow-rotary-straight-shaft 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-arrow-arrow-rotary-straight-tip { 0%, 30% { stroke-dashoffset: 1; opacity: 0; } 30.4% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="arrow-rotary-straight"] [data-ink="tip"] { animation: ira-arrow-arrow-rotary-straight-tip 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-arrow-arrow-rotary-straight-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 36%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="arrow-rotary-straight"] [data-ink="shaft"] { animation: ira-arrow-arrow-rotary-straight-shaft 2.4s linear infinite; }
+            @keyframes ira-arrow-arrow-rotary-straight-tip { 0%, 36% { stroke-dashoffset: 1; opacity: 0; } 36.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="arrow-rotary-straight"] [data-ink="tip"] { animation: ira-arrow-arrow-rotary-straight-tip 2.4s linear infinite; }
         }
     </style>
-    <g data-ira-arrow-reveal="arrow-rotary-straight"><circle cx="12" cy="13" r="3"/><path data-ink="shaft" pathLength="1" d="M12 16v4"/><path data-ink="tip" pathLength="1" d="M12 10V4M9 7l3-3 3 3"/></g>
+    <g data-ira-arrow-reveal="arrow-rotary-straight"><circle cx="12" cy="13" r="3"/><path data-ink="shaft" pathLength="1" d="M12 16L12 20"/><path data-ink="tip" pathLength="1" d="M12 10L12 4"/><path data-ink="tip" pathLength="1" d="M9 7L12 4L15 7"/></g>
 </svg>

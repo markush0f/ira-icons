@@ -3,22 +3,22 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-building-skyscraper-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 10.0267%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-0 2.65s linear infinite; }
-            @keyframes ira-stroke-building-skyscraper-1 { 0%, 10.0267% { stroke-dashoffset: 1; opacity: 0; } 10.4267% { opacity: 1; } 37.6%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-1 2.65s linear infinite; }
-            @keyframes ira-stroke-building-skyscraper-2 { 0%, 37.6% { stroke-dashoffset: 1; opacity: 0; } 38% { opacity: 1; } 39.48%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-2 2.65s linear infinite; }
-            @keyframes ira-stroke-building-skyscraper-3 { 0%, 39.48% { stroke-dashoffset: 1; opacity: 0; } 39.715% { opacity: 1; } 40.42%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-3 2.65s linear infinite; }
-            @keyframes ira-stroke-building-skyscraper-4 { 0%, 40.42% { stroke-dashoffset: 1; opacity: 0; } 40.655% { opacity: 1; } 41.36%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-4 2.65s linear infinite; }
-            @keyframes ira-stroke-building-skyscraper-5 { 0%, 41.36% { stroke-dashoffset: 1; opacity: 0; } 41.595% { opacity: 1; } 42.3%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-5 2.65s linear infinite; }
-            @keyframes ira-stroke-building-skyscraper-6 { 0%, 42.3% { stroke-dashoffset: 1; opacity: 0; } 42.535% { opacity: 1; } 43.24%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-6 2.65s linear infinite; }
-            @keyframes ira-stroke-building-skyscraper-7 { 0%, 43.24% { stroke-dashoffset: 1; opacity: 0; } 43.64% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="7"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-7 2.65s linear infinite; }
+            @keyframes ira-stroke-building-skyscraper-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 12.6568%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-0 2.4s linear infinite; }
+            @keyframes ira-stroke-building-skyscraper-1 { 0%, 12.6568% { stroke-dashoffset: 1; opacity: 0; } 13.0568% { opacity: 1; } 39.6853%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-1 2.4s linear infinite; }
+            @keyframes ira-stroke-building-skyscraper-2 { 0%, 39.6853% { stroke-dashoffset: 1; opacity: 0; } 40.0853% { opacity: 1; } 43.2917%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-2 2.4s linear infinite; }
+            @keyframes ira-stroke-building-skyscraper-3 { 0%, 43.2917% { stroke-dashoffset: 1; opacity: 0; } 43.6917% { opacity: 1; } 45.9525%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-3 2.4s linear infinite; }
+            @keyframes ira-stroke-building-skyscraper-4 { 0%, 45.9525% { stroke-dashoffset: 1; opacity: 0; } 46.3525% { opacity: 1; } 48.6133%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-4 2.4s linear infinite; }
+            @keyframes ira-stroke-building-skyscraper-5 { 0%, 48.6133% { stroke-dashoffset: 1; opacity: 0; } 49.0133% { opacity: 1; } 51.274%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-5 2.4s linear infinite; }
+            @keyframes ira-stroke-building-skyscraper-6 { 0%, 51.274% { stroke-dashoffset: 1; opacity: 0; } 51.674% { opacity: 1; } 53.9348%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="6"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-6 2.4s linear infinite; }
+            @keyframes ira-stroke-building-skyscraper-7 { 0%, 53.9348% { stroke-dashoffset: 1; opacity: 0; } 54.3348% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-skyscraper"] [data-ira-line="7"] { stroke-dasharray: 1 1; animation: ira-stroke-building-skyscraper-7 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="building-skyscraper"><path data-ira-line="0" pathLength="1" d="M4 21L20 21"/><path data-ira-line="1" pathLength="1" d="M6 21L6 9L10 9L10 5L14 5L14 9L18 9L18 21"/><path data-ira-line="2" pathLength="1" d="M12 2L12 5"/><path data-ira-line="3" pathLength="1" d="M9 12L10 12"/><path data-ira-line="4" pathLength="1" d="M14 12L15 12"/><path data-ira-line="5" pathLength="1" d="M9 16L10 16"/><path data-ira-line="6" pathLength="1" d="M14 16L15 16"/><path data-ira-line="7" pathLength="1" d="M11 21L11 19L13 19L13 21"/></g>

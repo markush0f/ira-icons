@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-scooter-electric-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 10.9042%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="scooter-electric"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-scooter-electric-0 2.65s linear infinite; }
-            @keyframes ira-stroke-scooter-electric-1 { 0%, 10.9042% { stroke-dashoffset: 1; opacity: 0; } 11.3042% { opacity: 1; } 21.8084%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="scooter-electric"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-scooter-electric-1 2.65s linear infinite; }
-            @keyframes ira-stroke-scooter-electric-2 { 0%, 21.8084% { stroke-dashoffset: 1; opacity: 0; } 22.2084% { opacity: 1; } 39.0098%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="scooter-electric"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-scooter-electric-2 2.65s linear infinite; }
-            @keyframes ira-stroke-scooter-electric-3 { 0%, 39.0098% { stroke-dashoffset: 1; opacity: 0; } 39.4098% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="scooter-electric"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-scooter-electric-3 2.65s linear infinite; }
+            @keyframes ira-stroke-scooter-electric-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 14.2871%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="scooter-electric"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-scooter-electric-0 2.4s linear infinite; }
+            @keyframes ira-stroke-scooter-electric-1 { 0%, 14.2871% { stroke-dashoffset: 1; opacity: 0; } 14.6871% { opacity: 1; } 28.5742%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="scooter-electric"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-scooter-electric-1 2.4s linear infinite; }
+            @keyframes ira-stroke-scooter-electric-2 { 0%, 28.5742% { stroke-dashoffset: 1; opacity: 0; } 28.9742% { opacity: 1; } 48.6846%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="scooter-electric"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-scooter-electric-2 2.4s linear infinite; }
+            @keyframes ira-stroke-scooter-electric-3 { 0%, 48.6846% { stroke-dashoffset: 1; opacity: 0; } 49.0846% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="scooter-electric"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-scooter-electric-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="scooter-electric"><path data-ira-line="0" pathLength="1" d="M5.5 15A2 2 0 1 1 5.5 19A2 2 0 1 1 5.5 15z"/><path data-ira-line="1" pathLength="1" d="M18.5 15A2 2 0 1 1 18.5 19A2 2 0 1 1 18.5 15z"/><path data-ira-line="2" pathLength="1" d="M7.5 17L15 17L17.5 7.5L15 7.5"/><path data-ira-line="3" pathLength="1" d="M11 8L9.5 11L12 11L10.5 14"/></g>

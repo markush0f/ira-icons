@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-speedboat-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 31.7123%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="speedboat"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-speedboat-0 2.65s linear infinite; }
-            @keyframes ira-stroke-speedboat-1 { 0%, 31.7123% { stroke-dashoffset: 1; opacity: 0; } 32.1123% { opacity: 1; } 43.3908%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="speedboat"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-speedboat-1 2.65s linear infinite; }
-            @keyframes ira-stroke-speedboat-2 { 0%, 43.3908% { stroke-dashoffset: 1; opacity: 0; } 43.7908% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="speedboat"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-speedboat-2 2.65s linear infinite; }
+            @keyframes ira-stroke-speedboat-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 35.9565%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="speedboat"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-speedboat-0 2.4s linear infinite; }
+            @keyframes ira-stroke-speedboat-1 { 0%, 35.9565% { stroke-dashoffset: 1; opacity: 0; } 36.3565% { opacity: 1; } 52.9544%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="speedboat"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-speedboat-1 2.4s linear infinite; }
+            @keyframes ira-stroke-speedboat-2 { 0%, 52.9544% { stroke-dashoffset: 1; opacity: 0; } 53.3544% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="speedboat"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-speedboat-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="speedboat"><path data-ira-line="0" pathLength="1" d="M3 16L5 18.5L18.5 18.5L21.5 14L7 14L3 16z"/><path data-ira-line="1" pathLength="1" d="M7 14L11 10L16 10L18 14"/><path data-ira-line="2" pathLength="1" d="M3 20.5C5 20.5 6 19.7 7.5 19.7S10 20.5 12 20.5S15 19.7 16.5 19.7S19 20.5 21 20.5"/></g>

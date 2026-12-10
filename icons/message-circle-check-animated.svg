@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-message-circle-check-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 38.276%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-circle-check"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-check-0 2.65s linear infinite; }
-            @keyframes ira-stroke-message-circle-check-1 { 0%, 38.276% { stroke-dashoffset: 1; opacity: 0; } 38.676% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="message-circle-check"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-check-1 2.65s linear infinite; }
+            @keyframes ira-stroke-message-circle-check-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 45.1172%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-circle-check"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-check-0 2.4s linear infinite; }
+            @keyframes ira-stroke-message-circle-check-1 { 0%, 45.1172% { stroke-dashoffset: 1; opacity: 0; } 45.5172% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="message-circle-check"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-message-circle-check-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="message-circle-check"><path data-ira-line="0" pathLength="1" d="M12.2 19.5A8 8 0 0 1 8.5 18.7L4 20L4.8 16.5A8 8 0 1 1 20 11.5"/><path data-ira-line="1" pathLength="1" d="M14.5 17.8L16.5 19.8L20.5 15.8"/></g>

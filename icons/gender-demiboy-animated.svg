@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-gender-demiboy-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 33.4105%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-demiboy"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-demiboy-0 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-demiboy-1 { 0%, 33.4105% { stroke-dashoffset: 1; opacity: 0; } 33.8105% { opacity: 1; } 41.6825%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-demiboy"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-demiboy-1 2.65s linear infinite; }
-            @keyframes ira-stroke-gender-demiboy-2 { 0%, 41.6825% { stroke-dashoffset: 1; opacity: 0; } 42.0825% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="gender-demiboy"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-demiboy-2 2.65s linear infinite; }
+            @keyframes ira-stroke-gender-demiboy-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 37.4305%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-demiboy"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-demiboy-0 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-demiboy-1 { 0%, 37.4305% { stroke-dashoffset: 1; opacity: 0; } 37.8305% { opacity: 1; } 50.5683%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-demiboy"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-demiboy-1 2.4s linear infinite; }
+            @keyframes ira-stroke-gender-demiboy-2 { 0%, 50.5683% { stroke-dashoffset: 1; opacity: 0; } 50.9683% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="gender-demiboy"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-gender-demiboy-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="gender-demiboy"><path data-ira-line="0" pathLength="1" d="M10 9A5 5 0 1 1 10 19A5 5 0 1 1 10 9z"/><path data-ira-line="1" pathLength="1" d="M13.5 10.5L19 5"/><path data-ira-line="2" pathLength="1" d="M14 5L19 5"/></g>

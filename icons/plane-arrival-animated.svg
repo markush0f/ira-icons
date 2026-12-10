@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-plane-arrival-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 12.7071%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="plane-arrival"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-plane-arrival-0 2.65s linear infinite; }
-            @keyframes ira-stroke-plane-arrival-1 { 0%, 12.7071% { stroke-dashoffset: 1; opacity: 0; } 13.1071% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="plane-arrival"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-plane-arrival-1 2.65s linear infinite; }
+            @keyframes ira-stroke-plane-arrival-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 19.3202%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="plane-arrival"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-plane-arrival-0 2.4s linear infinite; }
+            @keyframes ira-stroke-plane-arrival-1 { 0%, 19.3202% { stroke-dashoffset: 1; opacity: 0; } 19.7202% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="plane-arrival"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-plane-arrival-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="plane-arrival"><path data-ira-line="0" pathLength="1" d="M4 19L20 19"/><path data-ira-line="1" pathLength="1" d="M4.5 8.5L7 9.5L11.2 11L13.7 6.5L15.5 7.3L14.5 12.2L19 13.799999999999999A1.5 1.5 0 0 1 18.2 16.7L4.5 12.2z"/></g>

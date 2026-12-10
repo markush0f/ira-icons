@@ -3,8 +3,8 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-bolt-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="bolt"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-bolt-0 2.65s linear infinite; }
+            @keyframes ira-stroke-bolt-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="bolt"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-bolt-0 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="bolt"><path data-ira-line="0" pathLength="1" d="M13 3L5 14L11 14L10 21L19 10L13 10L14 3z"/></g>

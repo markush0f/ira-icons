@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-building-monument-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 8.3283%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-monument"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-building-monument-0 2.65s linear infinite; }
-            @keyframes ira-stroke-building-monument-1 { 0%, 8.3283% { stroke-dashoffset: 1; opacity: 0; } 8.7283% { opacity: 1; } 17.6977%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-monument"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-building-monument-1 2.65s linear infinite; }
-            @keyframes ira-stroke-building-monument-2 { 0%, 17.6977% { stroke-dashoffset: 1; opacity: 0; } 18.0977% { opacity: 1; } 33.987%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-monument"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-building-monument-2 2.65s linear infinite; }
-            @keyframes ira-stroke-building-monument-3 { 0%, 33.987% { stroke-dashoffset: 1; opacity: 0; } 34.387% { opacity: 1; } 41.7948%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-monument"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-building-monument-3 2.65s linear infinite; }
-            @keyframes ira-stroke-building-monument-4 { 0%, 41.7948% { stroke-dashoffset: 1; opacity: 0; } 42.1948% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-monument"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-building-monument-4 2.65s linear infinite; }
+            @keyframes ira-stroke-building-monument-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 11.1071%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-monument"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-building-monument-0 2.4s linear infinite; }
+            @keyframes ira-stroke-building-monument-1 { 0%, 11.1071% { stroke-dashoffset: 1; opacity: 0; } 11.5071% { opacity: 1; } 23.2401%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-monument"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-building-monument-1 2.4s linear infinite; }
+            @keyframes ira-stroke-building-monument-2 { 0%, 23.2401% { stroke-dashoffset: 1; opacity: 0; } 23.6401% { opacity: 1; } 41.6102%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-monument"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-building-monument-2 2.4s linear infinite; }
+            @keyframes ira-stroke-building-monument-3 { 0%, 41.6102% { stroke-dashoffset: 1; opacity: 0; } 42.0102% { opacity: 1; } 52.1925%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-monument"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-building-monument-3 2.4s linear infinite; }
+            @keyframes ira-stroke-building-monument-4 { 0%, 52.1925% { stroke-dashoffset: 1; opacity: 0; } 52.5925% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-monument"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-building-monument-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="building-monument"><path data-ira-line="0" pathLength="1" d="M4 21L20 21"/><path data-ira-line="1" pathLength="1" d="M6 21L6 18L18 18L18 21"/><path data-ira-line="2" pathLength="1" d="M9 18L10 6L12 3L14 6L15 18"/><path data-ira-line="3" pathLength="1" d="M12 3L12 18"/><path data-ira-line="4" pathLength="1" d="M7 18L17 18"/></g>

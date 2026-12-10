@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-pyramid-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 27.4888%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="pyramid"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-pyramid-0 2.65s linear infinite; }
-            @keyframes ira-stroke-pyramid-1 { 0%, 27.4888% { stroke-dashoffset: 1; opacity: 0; } 27.8888% { opacity: 1; } 36.8626%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="pyramid"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-pyramid-1 2.65s linear infinite; }
-            @keyframes ira-stroke-pyramid-2 { 0%, 36.8626% { stroke-dashoffset: 1; opacity: 0; } 37.2626% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="pyramid"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-pyramid-2 2.65s linear infinite; }
+            @keyframes ira-stroke-pyramid-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 31.2585%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="pyramid"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-pyramid-0 2.4s linear infinite; }
+            @keyframes ira-stroke-pyramid-1 { 0%, 31.2585% { stroke-dashoffset: 1; opacity: 0; } 31.6585% { opacity: 1; } 45.2074%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="pyramid"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-pyramid-1 2.4s linear infinite; }
+            @keyframes ira-stroke-pyramid-2 { 0%, 45.2074% { stroke-dashoffset: 1; opacity: 0; } 45.6074% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="pyramid"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-pyramid-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="pyramid"><path data-ira-line="0" pathLength="1" d="M12 3.5L3.5 16.5L12 20.5L20.5 16.5L12 3.5z"/><path data-ira-line="1" pathLength="1" d="M12 3.5L12 20.5"/><path data-ira-line="2" pathLength="1" d="M3.5 16.5L12 13L20.5 16.5"/></g>

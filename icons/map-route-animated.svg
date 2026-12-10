@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-map-route-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 10.7373%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="map-route"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-map-route-0 2.65s linear infinite; }
-            @keyframes ira-stroke-map-route-1 { 0%, 10.7373% { stroke-dashoffset: 1; opacity: 0; } 11.1373% { opacity: 1; } 21.4747%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="map-route"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-map-route-1 2.65s linear infinite; }
-            @keyframes ira-stroke-map-route-2 { 0%, 21.4747% { stroke-dashoffset: 1; opacity: 0; } 21.8747% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="map-route"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-map-route-2 2.65s linear infinite; }
+            @keyframes ira-stroke-map-route-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 15.3276%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="map-route"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-map-route-0 2.4s linear infinite; }
+            @keyframes ira-stroke-map-route-1 { 0%, 15.3276% { stroke-dashoffset: 1; opacity: 0; } 15.7276% { opacity: 1; } 30.6553%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="map-route"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-map-route-1 2.4s linear infinite; }
+            @keyframes ira-stroke-map-route-2 { 0%, 30.6553% { stroke-dashoffset: 1; opacity: 0; } 31.0553% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="map-route"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-map-route-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="map-route"><path data-ira-line="0" pathLength="1" d="M6 17.5A2 2 0 1 0 6 17.51"/><path data-ira-line="1" pathLength="1" d="M18 6.5A2 2 0 1 0 18 6.51"/><path data-ira-line="2" pathLength="1" d="M8 17.5L12.5 17.5A3 3 0 0 0 12.5 11.5L11 11.5A3 3 0 0 1 11 5.5L16 5.5"/></g>

@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-seedling-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 6.68%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="seedling"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-seedling-0 2.65s linear infinite; }
-            @keyframes ira-stroke-seedling-1 { 0%, 6.68% { stroke-dashoffset: 1; opacity: 0; } 7.08% { opacity: 1; } 28.0273%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="seedling"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-seedling-1 2.65s linear infinite; }
-            @keyframes ira-stroke-seedling-2 { 0%, 28.0273% { stroke-dashoffset: 1; opacity: 0; } 28.4273% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="seedling"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-seedling-2 2.65s linear infinite; }
+            @keyframes ira-stroke-seedling-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 10.7566%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="seedling"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-seedling-0 2.4s linear infinite; }
+            @keyframes ira-stroke-seedling-1 { 0%, 10.7566% { stroke-dashoffset: 1; opacity: 0; } 11.1566% { opacity: 1; } 36.4664%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="seedling"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-seedling-1 2.4s linear infinite; }
+            @keyframes ira-stroke-seedling-2 { 0%, 36.4664% { stroke-dashoffset: 1; opacity: 0; } 36.8664% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="seedling"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-seedling-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="seedling"><path data-ira-line="0" pathLength="1" d="M12 20L12 13"/><path data-ira-line="1" pathLength="1" d="M12 13C12 9 9.5 6 5 6C5 10.5 7.5 13 12 13z"/><path data-ira-line="2" pathLength="1" d="M12 15C12 11.5 14.5 9 18.5 9C18.5 12.5 16 15 12 15z"/></g>

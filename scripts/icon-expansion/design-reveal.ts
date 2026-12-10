@@ -128,7 +128,7 @@ export function designRevealFor(name: string, body: string) {
 }
 
 function render(name: string, kind: 'chart' | 'circle' | 'table' | 'box', body: string) {
-  const duration = kind === 'chart' ? '2.8s' : '2.4s';
+  const duration = kind === 'chart' ? '2.6s' : '2.4s';
   const scope = `[data-ira-design-reveal="${name}"]`;
   const rules: string[] = [];
   const rule = (ink: string, frames: string, speed = 'linear', extra = '') => {
@@ -140,16 +140,16 @@ function render(name: string, kind: 'chart' | 'circle' | 'table' | 'box', body: 
   const trace = (ink: string, start: number, end: number, reverse = false) => rule(ink,
     `${start ? `0%, ${start}%` : '0%'} { stroke-dashoffset: ${reverse ? -1 : 1}; opacity: 0; } ${precision(start+Math.min(1,(end-start)/4))}% { opacity: 1; } ${end}%, 87% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; }`,
     'linear','stroke-dasharray: 1 1; ');
-  trace('line',0,49);
-  trace('ring',0,49);
+  trace('line',0,60);
+  trace('ring',0,60);
   for (let i = 0; i < 3; i++) {
-    trace(`sample-${i}`,i*12,24+i*12);
-    trace(`row-${i}`,i*12,30+i*12);
+    trace(`sample-${i}`,i*15,30+i*15);
+    trace(`row-${i}`,i*15,30+i*15);
   }
   const segments = [...body.matchAll(/data-design-ink="(segment-\d+(?:-back)?)"/g)].map(([,ink]) => ink);
   for (const ink of segments) {
     const index = Number(ink.match(/segment-(\d+)/)![1]);
-    trace(ink,precision(49*index/segments.length),precision(49*(index+1)/segments.length),ink.endsWith('-back'));
+    trace(ink,precision(60*index/segments.length),precision(60*(index+1)/segments.length),ink.endsWith('-back'));
   }
   return ['<style>', '    @media (prefers-reduced-motion: no-preference) {', ...rules, '    }', '</style>',
     `<g data-ira-design-reveal="${name}" data-design-kind="${kind}">${body}</g>`];

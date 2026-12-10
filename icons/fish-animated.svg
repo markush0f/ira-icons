@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-fish-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 42.6073%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="fish"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-fish-0 2.65s linear infinite; }
-            @keyframes ira-stroke-fish-1 { 0%, 42.6073% { stroke-dashoffset: 1; opacity: 0; } 42.8945% { opacity: 1; } 43.756%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="fish"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-fish-1 2.65s linear infinite; }
-            @keyframes ira-stroke-fish-2 { 0%, 43.756% { stroke-dashoffset: 1; opacity: 0; } 44.156% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="fish"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-fish-2 2.65s linear infinite; }
+            @keyframes ira-stroke-fish-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 48.8799%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="fish"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-fish-0 2.4s linear infinite; }
+            @keyframes ira-stroke-fish-1 { 0%, 48.8799% { stroke-dashoffset: 1; opacity: 0; } 49.2799% { opacity: 1; } 52.9152%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="fish"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-fish-1 2.4s linear infinite; }
+            @keyframes ira-stroke-fish-2 { 0%, 52.9152% { stroke-dashoffset: 1; opacity: 0; } 53.3152% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="fish"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-fish-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="fish"><path data-ira-line="0" pathLength="1" d="M3 12Q8 5 14 9L20 5L20 19L14 15Q8 19 3 12z"/><path data-ira-line="1" pathLength="1" d="M7 12L7.01 12"/><path data-ira-line="2" pathLength="1" d="M11.01 10Q12.01 12 11.01 14"/></g>

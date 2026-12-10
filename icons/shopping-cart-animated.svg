@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-shopping-cart-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 40.7014%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shopping-cart"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-0 2.65s linear infinite; }
-            @keyframes ira-stroke-shopping-cart-1 { 0%, 40.7014% { stroke-dashoffset: 1; opacity: 0; } 41.1014% { opacity: 1; } 43.8507%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shopping-cart"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-1 2.65s linear infinite; }
-            @keyframes ira-stroke-shopping-cart-2 { 0%, 43.8507% { stroke-dashoffset: 1; opacity: 0; } 44.2507% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shopping-cart"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-2 2.65s linear infinite; }
+            @keyframes ira-stroke-shopping-cart-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 46.3888%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shopping-cart"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-0 2.4s linear infinite; }
+            @keyframes ira-stroke-shopping-cart-1 { 0%, 46.3888% { stroke-dashoffset: 1; opacity: 0; } 46.7888% { opacity: 1; } 53.1944%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shopping-cart"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-1 2.4s linear infinite; }
+            @keyframes ira-stroke-shopping-cart-2 { 0%, 53.1944% { stroke-dashoffset: 1; opacity: 0; } 53.5944% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shopping-cart"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-shopping-cart-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="shopping-cart"><path data-ira-line="0" pathLength="1" d="M2 3L5 3L7.5 15Q7.9 17 10 17L18 17Q19.5 17 20 15L21.5 8L6 8"/>

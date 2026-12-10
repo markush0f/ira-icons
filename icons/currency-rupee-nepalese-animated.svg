@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-currency-rupee-nepalese-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 12.8321%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-rupee-nepalese"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-rupee-nepalese-0 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-rupee-nepalese-1 { 0%, 12.8321% { stroke-dashoffset: 1; opacity: 0; } 13.2321% { opacity: 1; } 29.1743%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-rupee-nepalese"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-rupee-nepalese-1 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-rupee-nepalese-2 { 0%, 29.1743% { stroke-dashoffset: 1; opacity: 0; } 29.5743% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-rupee-nepalese"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-rupee-nepalese-2 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-rupee-nepalese-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 17.2493%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-rupee-nepalese"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-rupee-nepalese-0 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-rupee-nepalese-1 { 0%, 17.2493% { stroke-dashoffset: 1; opacity: 0; } 17.6493% { opacity: 1; } 37.9284%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-rupee-nepalese"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-rupee-nepalese-1 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-rupee-nepalese-2 { 0%, 37.9284% { stroke-dashoffset: 1; opacity: 0; } 38.3284% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-rupee-nepalese"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-rupee-nepalese-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="currency-rupee-nepalese"><path data-ira-line="0" pathLength="1" d="M4 6L20 6"/><path data-ira-line="1" pathLength="1" d="M11 6A4 4 0 0 1 7 13L12 19"/><path data-ira-line="2" pathLength="1" d="M14.5 10A2.5 2.5 0 1 1 17 12.5C18.5 13 19.5 14 19.5 15.5A2.5 2.5 0 0 1 15 17"/></g>

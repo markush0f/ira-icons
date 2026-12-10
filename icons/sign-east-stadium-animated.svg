@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-sign-east-stadium-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 20.922%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-east-stadium"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-stadium-0 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-east-stadium-1 { 0%, 20.922% { stroke-dashoffset: 1; opacity: 0; } 21.322% { opacity: 1; } 26.9542%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-east-stadium"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-stadium-1 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-east-stadium-2 { 0%, 26.9542% { stroke-dashoffset: 1; opacity: 0; } 27.3542% { opacity: 1; } 41.2678%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-east-stadium"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-stadium-2 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-east-stadium-3 { 0%, 41.2678% { stroke-dashoffset: 1; opacity: 0; } 41.6678% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-east-stadium"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-stadium-3 2.65s linear infinite; }
+            @keyframes ira-stroke-sign-east-stadium-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.768%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-east-stadium"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-stadium-0 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-east-stadium-1 { 0%, 23.768% { stroke-dashoffset: 1; opacity: 0; } 24.168% { opacity: 1; } 33.1199%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-east-stadium"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-stadium-1 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-east-stadium-2 { 0%, 33.1199% { stroke-dashoffset: 1; opacity: 0; } 33.5199% { opacity: 1; } 50.9992%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-east-stadium"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-stadium-2 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-east-stadium-3 { 0%, 50.9992% { stroke-dashoffset: 1; opacity: 0; } 51.3992% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-east-stadium"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-east-stadium-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="sign-east-stadium"><path data-ira-line="0" pathLength="1" d="M3 4L16 4L21 10L16 16L3 16z"/><path data-ira-line="1" pathLength="1" d="M11 16L11 21L13 21L13 16"/><g transform="translate(10 10) scale(0.85)"><g stroke-width="1.55"><path data-ira-line="2" pathLength="1" d="M-5 -2Q0 -7 5 -2L5 3Q0 7 -5 3z"/><path data-ira-line="3" pathLength="1" d="M-5 -2Q0 2 5 -2"/></g></g></g>

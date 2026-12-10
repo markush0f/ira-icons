@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-cloud-up-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 34.0023%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="cloud-up"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-cloud-up-0 2.65s linear infinite; }
-            @keyframes ira-stroke-cloud-up-1 { 0%, 34.0023% { stroke-dashoffset: 1; opacity: 0; } 34.4023% { opacity: 1; } 40.4683%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="cloud-up"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-cloud-up-1 2.65s linear infinite; }
-            @keyframes ira-stroke-cloud-up-2 { 0%, 40.4683% { stroke-dashoffset: 1; opacity: 0; } 40.8683% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="cloud-up"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-cloud-up-2 2.65s linear infinite; }
+            @keyframes ira-stroke-cloud-up-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 38.0197%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="cloud-up"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-cloud-up-0 2.4s linear infinite; }
+            @keyframes ira-stroke-cloud-up-1 { 0%, 38.0197% { stroke-dashoffset: 1; opacity: 0; } 38.4197% { opacity: 1; } 48.9682%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="cloud-up"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-cloud-up-1 2.4s linear infinite; }
+            @keyframes ira-stroke-cloud-up-2 { 0%, 48.9682% { stroke-dashoffset: 1; opacity: 0; } 49.3682% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="cloud-up"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-cloud-up-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="cloud-up"><path data-ira-line="0" pathLength="1" d="M11 18L6.8 18A4.2 4.2 0 0 1 6.3999999999999995 9.6A5.5 5.5 0 0 1 17 8.5A3.8 3.8 0 0 1 19.8 12.1"/><path data-ira-line="1" pathLength="1" d="M17.5 21L17.5 14"/><path data-ira-line="2" pathLength="1" d="M15 16.5L17.5 14L20 16.5"/></g>

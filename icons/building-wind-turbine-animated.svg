@@ -3,18 +3,18 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-building-wind-turbine-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 11.7472%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-0 2.65s linear infinite; }
-            @keyframes ira-stroke-building-wind-turbine-1 { 0%, 11.7472% { stroke-dashoffset: 1; opacity: 0; } 12.1472% { opacity: 1; } 20.2907%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-1 2.65s linear infinite; }
-            @keyframes ira-stroke-building-wind-turbine-2 { 0%, 20.2907% { stroke-dashoffset: 1; opacity: 0; } 20.6907% { opacity: 1; } 29.6846%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-2 2.65s linear infinite; }
-            @keyframes ira-stroke-building-wind-turbine-3 { 0%, 29.6846% { stroke-dashoffset: 1; opacity: 0; } 30.0846% { opacity: 1; } 35.1311%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-3 2.65s linear infinite; }
-            @keyframes ira-stroke-building-wind-turbine-4 { 0%, 35.1311% { stroke-dashoffset: 1; opacity: 0; } 35.5311% { opacity: 1; } 41.0655%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-4 2.65s linear infinite; }
-            @keyframes ira-stroke-building-wind-turbine-5 { 0%, 41.0655% { stroke-dashoffset: 1; opacity: 0; } 41.4655% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-5 2.65s linear infinite; }
+            @keyframes ira-stroke-building-wind-turbine-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 13.6566%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-0 2.4s linear infinite; }
+            @keyframes ira-stroke-building-wind-turbine-1 { 0%, 13.6566% { stroke-dashoffset: 1; opacity: 0; } 14.0566% { opacity: 1; } 24.4117%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-1 2.4s linear infinite; }
+            @keyframes ira-stroke-building-wind-turbine-2 { 0%, 24.4117% { stroke-dashoffset: 1; opacity: 0; } 24.8117% { opacity: 1; } 35.9603%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-2 2.4s linear infinite; }
+            @keyframes ira-stroke-building-wind-turbine-3 { 0%, 35.9603% { stroke-dashoffset: 1; opacity: 0; } 36.3603% { opacity: 1; } 43.6335%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-3 2.4s linear infinite; }
+            @keyframes ira-stroke-building-wind-turbine-4 { 0%, 43.6335% { stroke-dashoffset: 1; opacity: 0; } 44.0335% { opacity: 1; } 51.8167%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-4 2.4s linear infinite; }
+            @keyframes ira-stroke-building-wind-turbine-5 { 0%, 51.8167% { stroke-dashoffset: 1; opacity: 0; } 52.2167% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="building-wind-turbine"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-building-wind-turbine-5 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="building-wind-turbine"><path data-ira-line="0" pathLength="1" d="M12 10L12 21"/><path data-ira-line="1" pathLength="1" d="M8 21L16 21"/><path data-ira-line="2" pathLength="1" d="M12 8.6A1.4 1.4 0 1 1 12 11.399999999999999A1.4 1.4 0 1 1 12 8.599999999999998z"/><path data-ira-line="3" pathLength="1" d="M12 8.6L12 3.5"/><path data-ira-line="4" pathLength="1" d="M10.8 10.7L6 13.5"/><path data-ira-line="5" pathLength="1" d="M13.2 10.7L18 13.5"/></g>

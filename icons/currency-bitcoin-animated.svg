@@ -3,18 +3,18 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-currency-bitcoin-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 18.5785%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-0 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-bitcoin-1 { 0%, 18.5785% { stroke-dashoffset: 1; opacity: 0; } 18.9785% { opacity: 1; } 38.5631%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-1 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-bitcoin-2 { 0%, 38.5631% { stroke-dashoffset: 1; opacity: 0; } 38.9631% { opacity: 1; } 40.6724%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-2 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-bitcoin-3 { 0%, 40.6724% { stroke-dashoffset: 1; opacity: 0; } 41.0724% { opacity: 1; } 42.7816%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-3 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-bitcoin-4 { 0%, 42.7816% { stroke-dashoffset: 1; opacity: 0; } 43.1816% { opacity: 1; } 44.8908%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-4 2.65s linear infinite; }
-            @keyframes ira-stroke-currency-bitcoin-5 { 0%, 44.8908% { stroke-dashoffset: 1; opacity: 0; } 45.2908% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-5 2.65s linear infinite; }
+            @keyframes ira-stroke-currency-bitcoin-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 21.1373%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-0 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-bitcoin-1 { 0%, 21.1373% { stroke-dashoffset: 1; opacity: 0; } 21.5373% { opacity: 1; } 43.4635%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-1 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-bitcoin-2 { 0%, 43.4635% { stroke-dashoffset: 1; opacity: 0; } 43.8635% { opacity: 1; } 47.5976%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-2 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-bitcoin-3 { 0%, 47.5976% { stroke-dashoffset: 1; opacity: 0; } 47.9976% { opacity: 1; } 51.7318%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-3 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-bitcoin-4 { 0%, 51.7318% { stroke-dashoffset: 1; opacity: 0; } 52.1318% { opacity: 1; } 55.8659%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-4 2.4s linear infinite; }
+            @keyframes ira-stroke-currency-bitcoin-5 { 0%, 55.8659% { stroke-dashoffset: 1; opacity: 0; } 56.2659% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="currency-bitcoin"] [data-ira-line="5"] { stroke-dasharray: 1 1; animation: ira-stroke-currency-bitcoin-5 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="currency-bitcoin"><path data-ira-line="0" pathLength="1" d="M7 6L12.5 6A3 3 0 0 1 12.5 12L7 12L7 6z"/><path data-ira-line="1" pathLength="1" d="M7 12L13.5 12A3 3 0 0 1 13.5 18L7 18L7 12z"/><path data-ira-line="2" pathLength="1" d="M9.5 3L9.5 6"/><path data-ira-line="3" pathLength="1" d="M13 3L13 6"/><path data-ira-line="4" pathLength="1" d="M9.5 18L9.5 21"/><path data-ira-line="5" pathLength="1" d="M13 18L13 21"/></g>

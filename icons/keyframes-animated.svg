@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-keyframes-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 24.44%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="keyframes"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-keyframes-0 2.65s linear infinite; }
-            @keyframes ira-stroke-keyframes-1 { 0%, 24.44% { stroke-dashoffset: 1; opacity: 0; } 24.84% { opacity: 1; } 38.2267%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="keyframes"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-keyframes-1 2.65s linear infinite; }
-            @keyframes ira-stroke-keyframes-2 { 0%, 38.2267% { stroke-dashoffset: 1; opacity: 0; } 38.6267% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="keyframes"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-keyframes-2 2.65s linear infinite; }
+            @keyframes ira-stroke-keyframes-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 28.3732%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="keyframes"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-keyframes-0 2.4s linear infinite; }
+            @keyframes ira-stroke-keyframes-1 { 0%, 28.3732% { stroke-dashoffset: 1; opacity: 0; } 28.7732% { opacity: 1; } 46.8415%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="keyframes"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-keyframes-1 2.4s linear infinite; }
+            @keyframes ira-stroke-keyframes-2 { 0%, 46.8415% { stroke-dashoffset: 1; opacity: 0; } 47.2415% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="keyframes"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-keyframes-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="keyframes"><path data-ira-line="0" pathLength="1" d="M9 5.5L15.5 12L9 18.5L2.5 12z"/><path data-ira-line="1" pathLength="1" d="M14.5 6.5L20 12L14.5 17.5"/><path data-ira-line="2" pathLength="1" d="M18 8.5L21.5 12L18 15.5"/></g>

@@ -3,12 +3,12 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-shirt-sport-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 41.8875%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shirt-sport"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-shirt-sport-0 2.65s linear infinite; }
-            @keyframes ira-stroke-shirt-sport-1 { 0%, 41.8875% { stroke-dashoffset: 1; opacity: 0; } 42.2875% { opacity: 1; } 45.6041%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shirt-sport"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-shirt-sport-1 2.65s linear infinite; }
-            @keyframes ira-stroke-shirt-sport-2 { 0%, 45.6041% { stroke-dashoffset: 1; opacity: 0; } 45.9531% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="shirt-sport"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-shirt-sport-2 2.65s linear infinite; }
+            @keyframes ira-stroke-shirt-sport-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 48.1199%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shirt-sport"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-shirt-sport-0 2.4s linear infinite; }
+            @keyframes ira-stroke-shirt-sport-1 { 0%, 48.1199% { stroke-dashoffset: 1; opacity: 0; } 48.5199% { opacity: 1; } 55.9429%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shirt-sport"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-shirt-sport-1 2.4s linear infinite; }
+            @keyframes ira-stroke-shirt-sport-2 { 0%, 55.9429% { stroke-dashoffset: 1; opacity: 0; } 56.3429% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="shirt-sport"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-shirt-sport-2 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="shirt-sport"><path data-ira-line="0" pathLength="1" d="M8.5 5L12 8.2L15.5 5L19 7L20.5 11.2L17.5 12.399999999999999L17.5 19.5L6.5 19.5L6.5 12.4L3.5 11.200000000000001L5 7z"/><path data-ira-line="1" pathLength="1" d="M12 11.2L12 16"/><path data-ira-line="2" pathLength="1" d="M10.5 12.2L12 11.2"/></g>

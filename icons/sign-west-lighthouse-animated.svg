@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-sign-west-lighthouse-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 21.6786%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-lighthouse"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-lighthouse-0 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-lighthouse-1 { 0%, 21.6786% { stroke-dashoffset: 1; opacity: 0; } 22.0786% { opacity: 1; } 27.929%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-lighthouse"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-lighthouse-1 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-lighthouse-2 { 0%, 27.929% { stroke-dashoffset: 1; opacity: 0; } 28.329% { opacity: 1; } 37.3785%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-lighthouse"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-lighthouse-2 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-lighthouse-3 { 0%, 37.3785% { stroke-dashoffset: 1; opacity: 0; } 37.7785% { opacity: 1; } 41.7914%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-lighthouse"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-lighthouse-3 2.65s linear infinite; }
-            @keyframes ira-stroke-sign-west-lighthouse-4 { 0%, 41.7914% { stroke-dashoffset: 1; opacity: 0; } 42.1914% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="sign-west-lighthouse"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-lighthouse-4 2.65s linear infinite; }
+            @keyframes ira-stroke-sign-west-lighthouse-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.2906%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-lighthouse"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-lighthouse-0 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-lighthouse-1 { 0%, 23.2906% { stroke-dashoffset: 1; opacity: 0; } 23.6906% { opacity: 1; } 32.4546%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-lighthouse"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-lighthouse-1 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-lighthouse-2 { 0%, 32.4546% { stroke-dashoffset: 1; opacity: 0; } 32.8546% { opacity: 1; } 44.949%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-lighthouse"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-lighthouse-2 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-lighthouse-3 { 0%, 44.949% { stroke-dashoffset: 1; opacity: 0; } 45.349% { opacity: 1; } 52.0072%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-lighthouse"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-lighthouse-3 2.4s linear infinite; }
+            @keyframes ira-stroke-sign-west-lighthouse-4 { 0%, 52.0072% { stroke-dashoffset: 1; opacity: 0; } 52.4072% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="sign-west-lighthouse"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-sign-west-lighthouse-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="sign-west-lighthouse"><path data-ira-line="0" pathLength="1" d="M21 4L8 4L3 10L8 16L21 16z"/><path data-ira-line="1" pathLength="1" d="M11 16L11 21L13 21L13 16"/><g transform="translate(14 10) scale(0.85)"><g stroke-width="1.55"><path data-ira-line="2" pathLength="1" d="M-3 5L-2 -2L2 -2L3 5z"/><path data-ira-line="3" pathLength="1" d="M-2 -2L-2 -4L0 -5L2 -4L2 -2"/><path data-ira-line="4" pathLength="1" d="M-5 5L5 5"/></g></g></g>

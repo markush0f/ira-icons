@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-section-sign-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 23.5%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="section-sign"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-section-sign-0 2.65s linear infinite; }
-            @keyframes ira-stroke-section-sign-1 { 0%, 23.5% { stroke-dashoffset: 1; opacity: 0; } 23.9% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="section-sign"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-section-sign-1 2.65s linear infinite; }
+            @keyframes ira-stroke-section-sign-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="section-sign"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-section-sign-0 2.4s linear infinite; }
+            @keyframes ira-stroke-section-sign-1 { 0%, 30% { stroke-dashoffset: 1; opacity: 0; } 30.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="section-sign"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-section-sign-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="section-sign"><path data-ira-line="0" pathLength="1" d="M15.5 6.8C15.5 5.199999999999999 13.9 4 12 4S8.5 5.2 8.5 6.8C8.5 9.2 15.5 10 15.5 13C15.5 14.6 13.9 15.8 12 15.8S8.5 14.600000000000001 8.5 13"/><path data-ira-line="1" pathLength="1" d="M8.5 17.2C8.5 18.8 10.1 20 12 20S15.5 18.8 15.5 17.2C15.5 14.799999999999999 8.5 14 8.5 11C8.5 9.4 10.1 8.2 12 8.2S15.5 9.399999999999999 15.5 11"/></g>

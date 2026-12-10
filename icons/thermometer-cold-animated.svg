@@ -3,16 +3,16 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-thermometer-cold-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 32.6518%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="thermometer-cold"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-cold-0 2.65s linear infinite; }
-            @keyframes ira-stroke-thermometer-cold-1 { 0%, 32.6518% { stroke-dashoffset: 1; opacity: 0; } 33.0518% { opacity: 1; } 34.7708%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="thermometer-cold"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-cold-1 2.65s linear infinite; }
-            @keyframes ira-stroke-thermometer-cold-2 { 0%, 34.7708% { stroke-dashoffset: 1; opacity: 0; } 35.1708% { opacity: 1; } 39.0088%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="thermometer-cold"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-cold-2 2.65s linear infinite; }
-            @keyframes ira-stroke-thermometer-cold-3 { 0%, 39.0088% { stroke-dashoffset: 1; opacity: 0; } 39.4088% { opacity: 1; } 43.0044%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="thermometer-cold"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-cold-3 2.65s linear infinite; }
-            @keyframes ira-stroke-thermometer-cold-4 { 0%, 43.0044% { stroke-dashoffset: 1; opacity: 0; } 43.4044% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="thermometer-cold"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-cold-4 2.65s linear infinite; }
+            @keyframes ira-stroke-thermometer-cold-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 34.1177%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="thermometer-cold"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-cold-0 2.4s linear infinite; }
+            @keyframes ira-stroke-thermometer-cold-1 { 0%, 34.1177% { stroke-dashoffset: 1; opacity: 0; } 34.5177% { opacity: 1; } 38.5045%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="thermometer-cold"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-cold-1 2.4s linear infinite; }
+            @keyframes ira-stroke-thermometer-cold-2 { 0%, 38.5045% { stroke-dashoffset: 1; opacity: 0; } 38.9045% { opacity: 1; } 45.8822%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="thermometer-cold"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-cold-2 2.4s linear infinite; }
+            @keyframes ira-stroke-thermometer-cold-3 { 0%, 45.8822% { stroke-dashoffset: 1; opacity: 0; } 46.2822% { opacity: 1; } 52.9411%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="thermometer-cold"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-cold-3 2.4s linear infinite; }
+            @keyframes ira-stroke-thermometer-cold-4 { 0%, 52.9411% { stroke-dashoffset: 1; opacity: 0; } 53.3411% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="thermometer-cold"] [data-ira-line="4"] { stroke-dasharray: 1 1; animation: ira-stroke-thermometer-cold-4 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="thermometer-cold"><path data-ira-line="0" pathLength="1" d="M10 14.5L10 5A2 2 0 0 1 14 5L14 14.5A4 4 0 1 1 10 14.5z"/><path data-ira-line="1" pathLength="1" d="M12 16L12 13"/><path data-ira-line="2" pathLength="1" d="M19 4L19 10"/><path data-ira-line="3" pathLength="1" d="M17 5L21 9"/><path data-ira-line="4" pathLength="1" d="M21 5L17 9"/></g>

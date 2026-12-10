@@ -3,14 +3,14 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-device-airpods-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 22.5028%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="device-airpods"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-device-airpods-0 2.65s linear infinite; }
-            @keyframes ira-stroke-device-airpods-1 { 0%, 22.5028% { stroke-dashoffset: 1; opacity: 0; } 22.9028% { opacity: 1; } 45.0056%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="device-airpods"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-device-airpods-1 2.65s linear infinite; }
-            @keyframes ira-stroke-device-airpods-2 { 0%, 45.0056% { stroke-dashoffset: 1; opacity: 0; } 45.2549% { opacity: 1; } 46.0028%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="device-airpods"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-device-airpods-2 2.65s linear infinite; }
-            @keyframes ira-stroke-device-airpods-3 { 0%, 46.0028% { stroke-dashoffset: 1; opacity: 0; } 46.2521% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="device-airpods"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-device-airpods-3 2.65s linear infinite; }
+            @keyframes ira-stroke-device-airpods-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 26.7895%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="device-airpods"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-device-airpods-0 2.4s linear infinite; }
+            @keyframes ira-stroke-device-airpods-1 { 0%, 26.7895% { stroke-dashoffset: 1; opacity: 0; } 27.1895% { opacity: 1; } 53.579%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="device-airpods"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-device-airpods-1 2.4s linear infinite; }
+            @keyframes ira-stroke-device-airpods-2 { 0%, 53.579% { stroke-dashoffset: 1; opacity: 0; } 53.979% { opacity: 1; } 56.7895%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="device-airpods"] [data-ira-line="2"] { stroke-dasharray: 1 1; animation: ira-stroke-device-airpods-2 2.4s linear infinite; }
+            @keyframes ira-stroke-device-airpods-3 { 0%, 56.7895% { stroke-dashoffset: 1; opacity: 0; } 57.1895% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="device-airpods"] [data-ira-line="3"] { stroke-dasharray: 1 1; animation: ira-stroke-device-airpods-3 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="device-airpods"><path data-ira-line="0" pathLength="1" d="M6 5A3 3 0 0 1 9 8L9 17A1.5 1.5 0 0 1 6 17L6 11A3 3 0 0 1 6 5z"/><path data-ira-line="1" pathLength="1" d="M18 5A3 3 0 0 0 15 8L15 17A1.5 1.5 0 0 0 18 17L18 11A3 3 0 0 0 18 5z"/><path data-ira-line="2" pathLength="1" d="M6 8L6.01 8"/><path data-ira-line="3" pathLength="1" d="M18 8L18.01 8"/></g>

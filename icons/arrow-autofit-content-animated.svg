@@ -4,11 +4,11 @@
     <style>
         @media (prefers-reduced-motion: no-preference) {
             [data-ira-arrow-reveal="arrow-autofit-content"] [data-ink] { stroke-dasharray: 1 1; }
-            @keyframes ira-arrow-arrow-autofit-content-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 30%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="arrow-autofit-content"] [data-ink="shaft"] { animation: ira-arrow-arrow-autofit-content-shaft 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
-            @keyframes ira-arrow-arrow-autofit-content-tip { 0%, 30% { stroke-dashoffset: 1; opacity: 0; } 30.4% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-arrow-reveal="arrow-autofit-content"] [data-ink="tip"] { animation: ira-arrow-arrow-autofit-content-tip 2.65s cubic-bezier(.25,.65,.35,1) infinite; }
+            @keyframes ira-arrow-arrow-autofit-content-shaft { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 36%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="arrow-autofit-content"] [data-ink="shaft"] { animation: ira-arrow-arrow-autofit-content-shaft 2.4s linear infinite; }
+            @keyframes ira-arrow-arrow-autofit-content-tip { 0%, 36% { stroke-dashoffset: 1; opacity: 0; } 36.4% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-arrow-reveal="arrow-autofit-content"] [data-ink="tip"] { animation: ira-arrow-arrow-autofit-content-tip 2.4s linear infinite; }
         }
     </style>
-    <g data-ira-arrow-reveal="arrow-autofit-content"><path data-ink="shaft" pathLength="1" d="M4 14v5h16v-5"/><path data-ink="tip" pathLength="1" d="M5 9h14M8 6L5 9l3 3M16 6l3 3-3 3"/></g>
+    <g data-ira-arrow-reveal="arrow-autofit-content"><path data-ink="shaft" pathLength="1" d="M4 14L4 19L20 19L20 14"/><path data-ink="tip" pathLength="1" d="M5 9L19 9"/><path data-ink="tip" pathLength="1" d="M8 6L5 9L8 12"/><path data-ink="tip" pathLength="1" d="M16 6L19 9L16 12"/></g>
 </svg>

@@ -3,10 +3,10 @@
     <!-- Motion: trace each stroke from its own origin, accumulate the drawing, then hold before restarting. -->
     <style>
         @media (prefers-reduced-motion: no-preference) {
-            @keyframes ira-stroke-location-heart-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 32.9863%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="location-heart"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-location-heart-0 2.65s linear infinite; }
-            @keyframes ira-stroke-location-heart-1 { 0%, 32.9863% { stroke-dashoffset: 1; opacity: 0; } 33.3863% { opacity: 1; } 47%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-            [data-ira-stroke-reveal="location-heart"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-location-heart-1 2.65s linear infinite; }
+            @keyframes ira-stroke-location-heart-0 { 0% { stroke-dashoffset: 1; opacity: 0; } 0.4% { opacity: 1; } 39.3129%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="location-heart"] [data-ira-line="0"] { stroke-dasharray: 1 1; animation: ira-stroke-location-heart-0 2.4s linear infinite; }
+            @keyframes ira-stroke-location-heart-1 { 0%, 39.3129% { stroke-dashoffset: 1; opacity: 0; } 39.7129% { opacity: 1; } 60%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+            [data-ira-stroke-reveal="location-heart"] [data-ira-line="1"] { stroke-dasharray: 1 1; animation: ira-stroke-location-heart-1 2.4s linear infinite; }
         }
     </style>
     <g data-ira-stroke-reveal="location-heart"><path data-ira-line="0" pathLength="1" d="M20.2 3.8L14.6 18.6L11.6 12.400000000000002L5.3999999999999995 9.400000000000002L20.2 3.8z"/><path data-ira-line="1" pathLength="1" d="M18.5 21.4L15.8 18.9A1.9 1.9 0 0 1 18.5 16.2A1.9 1.9 0 0 1 21.2 18.9L18.5 21.4z"/></g>
